@@ -1,7 +1,8 @@
 import { Routes, Route, Link, useNavigate } from 'react-router-dom';
 import { useState } from 'react';
 import { APP_NAME, GUIDE_URL } from './config.js';
-import { Aurora, ThemeToggle, Shape } from './ui.jsx';
+import { Aurora, ThemeToggle } from './ui.jsx';
+import { Gem } from './gems.jsx';
 import HostSetup from './HostSetup.jsx';
 import HostLive from './HostLive.jsx';
 import Player from './Player.jsx';
@@ -27,7 +28,7 @@ export function Logo({ small }) {
     <Link to="/" className={`logo ${small ? 'small' : ''}`} aria-label={`${APP_NAME} home`}>
       <span className="logo-shapes" aria-hidden="true">
         {[0, 1, 2, 3].map((i) => (
-          <span key={i} className={`ls t${i}`}><Shape i={i} size={small ? 11 : 16} /></span>
+          <span key={i} className={`ls t${i}`}><Gem i={i} size={small ? 13 : 18} /></span>
         ))}
       </span>
       <span className="serif">{APP_NAME}</span>

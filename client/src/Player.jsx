@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { Logo } from './App.jsx';
-import { ConnectionBanner, Flame, Move, Shape, SHAPE_NAMES, Text, ThemeToggle, TimerRing, Waking, ordinal } from './ui.jsx';
+import { ConnectionBanner, Flame, Move, Text, ThemeToggle, TimerRing, Waking, ordinal } from './ui.jsx';
+import { Gem, GEM_NAMES } from './gems.jsx';
 import { call, getSocket, store, useCountdown, useGameState, useServerAwake } from './net.js';
 import { GUIDE_URL } from './config.js';
 
@@ -273,7 +274,7 @@ function Answer({ state }) {
     return (
       <section className="p-center locked">
         <div className={`locked-shape t${chosen}`}>
-          <Shape i={chosen} size={64} />
+          <Gem i={chosen} size={84} />
         </div>
         <h2>Answer locked in</h2>
         <p className="muted">Waiting for everyone else…</p>
@@ -300,8 +301,8 @@ function Answer({ state }) {
       <ul className="tiles p-tiles">
         {[0, 1, 2, 3].map((i) => (
           <li key={i}>
-            <button className={`tile t${i}`} onClick={() => pickAnswer(i)} aria-label={q.options ? `${SHAPE_NAMES[i]}: ${q.options[i]}` : SHAPE_NAMES[i]}>
-              <Shape i={i} size={q.options ? 26 : 56} />
+            <button className={`tile t${i}`} onClick={() => pickAnswer(i)} aria-label={q.options ? `${GEM_NAMES[i]}: ${q.options[i]}` : GEM_NAMES[i]}>
+              <span className="seat"><Gem i={i} size={q.options ? 30 : 72} /></span>
               {q.options && (
                 <span className="tile-text">
                   <Text>{q.options[i]}</Text>
@@ -331,7 +332,7 @@ function Result({ state }) {
         <p className="lede">
           The answer was{' '}
           <span className={`inline-shape t${r.answer}`}>
-            <Shape i={r.answer} size={18} />
+            <Gem i={r.answer} size={22} />
           </span>
           {r.answerText ? (
             <>
@@ -341,7 +342,7 @@ function Result({ state }) {
               </b>
             </>
           ) : (
-            ` ${SHAPE_NAMES[r.answer]}`
+            ` ${GEM_NAMES[r.answer]}`
           )}
         </p>
       )}
@@ -395,7 +396,7 @@ function Final({ state }) {
               <ul className="review-opts">
                 {it.options.map((o, i) => (
                   <li key={i} className={i === it.answer ? 'right' : i === it.choice ? 'mine' : ''}>
-                    <Shape i={i} size={14} />
+                    <Gem i={i} size={16} />
                     <span>
                       <Text>{o}</Text>
                     </span>

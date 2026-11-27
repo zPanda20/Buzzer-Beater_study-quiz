@@ -10,16 +10,6 @@ export const Aurora = () => (
   </div>
 );
 
-// The four answer shapes, as in every game of this kind: triangle, diamond, circle, square.
-export const SHAPE_NAMES = ['Triangle', 'Diamond', 'Circle', 'Square'];
-export function Shape({ i, size = 28 }) {
-  const p = { width: size, height: size, viewBox: '0 0 24 24', 'aria-hidden': true, className: 'shape' };
-  if (i === 0) return <svg {...p}><path d="M12 3 22 20H2z" /></svg>;
-  if (i === 1) return <svg {...p}><path d="M12 2 22 12 12 22 2 12z" /></svg>;
-  if (i === 2) return <svg {...p}><circle cx="12" cy="12" r="10" /></svg>;
-  return <svg {...p}><rect x="3" y="3" width="18" height="18" rx="2" /></svg>;
-}
-
 export function TimerRing({ ms, total, size = 120 }) {
   const secs = ms == null ? null : Math.ceil(ms / 1000);
   const frac = ms == null || !total ? 1 : Math.max(0, Math.min(1, ms / total));

@@ -1,14 +1,31 @@
 /* =====================================================================
    Buzzer Beater: game layout on top of the study guide's design language
-   (guide.css + skins.css). The four answer colours are jewel tones in the
-   same metallic, glassy finish as the study guide's buttons.
+   (guide.css + skins.css). The four answers are cut gemstones, in the same
+   faceted style as the study guide's final-exam cards:
+     0 amethyst (hexagon cut)   1 aquamarine (emerald cut)
+     2 topaz (pear cut)         3 rose quartz (oval cut)
+   Colour values are bare "r, g, b" triplets where one rule makes every tint.
    ===================================================================== */
 
-:root {
-  --t0a: #f07a8a; --t0b: #c22f4b; --t0c: #8f1d33; /* ruby, triangle */
-  --t1a: #7fa7ff; --t1b: #2f5fd6; --t1c: #1c3c94; /* sapphire, diamond */
-  --t2a: #ffd36e; --t2b: #e19b17; --t2c: #a86a05; /* amber, circle */
-  --t3a: #6fe2b4; --t3b: #1d9e72; --t3c: #0e6e4e; /* emerald, square */
+.t0 {
+  --g1: #8a4bd6; --g2: #7038b8; --g3: #4f2386; --g4: #351660;
+  --ghi: 215, 170, 255; --gfacet: 232, 208, 255; --gshade: 34, 10, 60; --gblack: 20, 4, 38;
+  --gedge: 220, 185, 255; --gglow: 170, 100, 245; --gdrop: 90, 40, 160;
+}
+.t1 {
+  --g1: #18a6bd; --g2: #0c8299; --g3: #075c73; --g4: #043f52;
+  --ghi: 140, 240, 255; --gfacet: 200, 250, 255; --gshade: 2, 40, 52; --gblack: 0, 22, 30;
+  --gedge: 170, 240, 255; --gglow: 60, 210, 235; --gdrop: 8, 100, 125;
+}
+.t2 {
+  --g1: #c96d08; --g2: #a04f02; --g3: #713400; --g4: #4a2100;
+  --ghi: 255, 176, 60; --gfacet: 255, 224, 160; --gshade: 46, 18, 0; --gblack: 28, 10, 0;
+  --gedge: 255, 200, 110; --gglow: 255, 150, 30; --gdrop: 140, 70, 0;
+}
+.t3 {
+  --g1: #d34880; --g2: #ae3064; --g3: #801f49; --g4: #571232;
+  --ghi: 255, 160, 200; --gfacet: 255, 215, 232; --gshade: 60, 6, 30; --gblack: 34, 2, 16;
+  --gedge: 255, 180, 210; --gglow: 245, 100, 160; --gdrop: 150, 20, 80;
 }
 
 #root {
@@ -112,11 +129,7 @@ span.chip { cursor: default; }
   gap: 2px;
 }
 .ls { display: grid; place-items: center; }
-.ls .shape { fill: var(--tc); }
-.ls.t0 { --tc: var(--t0b); }
-.ls.t1 { --tc: var(--t1b); }
-.ls.t2 { --tc: var(--t2b); }
-.ls.t3 { --tc: var(--t3b); }
+.ls .gem-icon { filter: drop-shadow(0 1px 2px rgba(var(--gdrop), 0.45)); }
 
 /* ---------- home and join ---------- */
 .home,
@@ -331,41 +344,78 @@ legend { font-weight: 650; font-size: 0.95rem; margin-bottom: 8px; }
   .setup-side { position: static; }
 }
 
-/* ---------- answer tiles ---------- */
+/* ---------- answer tiles: cut gemstones ---------- */
 .tiles { list-style: none; padding: 0; margin: 0; }
 .tile {
-  --ta: var(--t0a); --tb: var(--t0b); --tcc: var(--t0c);
   position: relative;
+  overflow: hidden;
+  isolation: isolate;
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 16px;
   width: 100%;
-  border: 0;
+  border: 1px solid rgba(var(--gedge), 0.55);
   border-radius: var(--r);
-  padding: 18px 22px;
+  padding: 16px 22px;
   color: #fff;
   text-align: left;
   font-weight: 650;
   line-height: 1.3;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  text-shadow: 0 1px 6px rgba(var(--gblack), 0.55);
   background:
-    radial-gradient(120% 140% at 10% 0%, rgba(255, 255, 255, 0.35), transparent 45%),
-    linear-gradient(160deg, var(--ta) 0%, var(--tb) 55%, var(--tcc) 100%);
+    linear-gradient(118deg, transparent 0 18%, rgba(var(--gfacet), 0.28) 18.4%, transparent 19.6% 41%, rgba(var(--gfacet), 0.2) 41.3%, transparent 42.4% 66%, rgba(var(--gshade), 0.35) 66.3%, transparent 67.5%),
+    linear-gradient(62deg, transparent 0 28%, rgba(var(--gshade), 0.4) 28.3%, transparent 29.5% 55%, rgba(var(--gfacet), 0.22) 55.3%, transparent 56.5% 80%, rgba(var(--gfacet), 0.18) 80.3%, transparent 81.4%),
+    radial-gradient(120% 140% at 12% 0%, rgba(var(--ghi), 0.55) 0%, transparent 46%),
+    radial-gradient(100% 120% at 100% 100%, rgba(var(--gblack), 0.75) 0%, transparent 60%),
+    linear-gradient(135deg, var(--g1) 0%, var(--g2) 38%, var(--g3) 68%, var(--g4) 100%);
   box-shadow:
-    0 14px 28px -12px var(--tcc),
-    inset 0 1.5px 0 rgba(255, 255, 255, 0.6),
-    inset 0 -3px 6px rgba(0, 0, 0, 0.2),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+    inset 0 1px 0 rgba(255, 255, 255, 0.65),
+    inset 0 -14px 30px rgba(var(--gshade), 0.5),
+    0 14px 30px -6px rgba(var(--gdrop), 0.45),
+    0 0 30px rgba(var(--gglow), 0.22);
   transition: transform 0.15s ease, opacity 0.3s ease, filter 0.3s ease;
 }
-.tile.t1 { --ta: var(--t1a); --tb: var(--t1b); --tcc: var(--t1c); }
-.tile.t2 { --ta: var(--t2a); --tb: var(--t2b); --tcc: var(--t2c); }
-.tile.t3 { --ta: var(--t3a); --tb: var(--t3b); --tcc: var(--t3c); }
-.tile .shape { fill: #fff; flex: none; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3)); }
+/* the slow glint that sweeps across each stone, never all at once */
+.tile::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(105deg, transparent 38%, rgba(255, 255, 255, 0.38) 50%, transparent 62%);
+  transform: translateX(-120%);
+  animation: gem-glint 6s ease-in-out infinite;
+  pointer-events: none;
+}
+.tile.t0::before { animation-delay: 0.6s; }
+.tile.t1::before { animation-delay: 2.1s; }
+.tile.t2::before { animation-delay: 3.6s; }
+.tile.t3::before { animation-delay: 5.1s; }
+@keyframes gem-glint {
+  0%, 62% { transform: translateX(-120%); }
+  100% { transform: translateX(120%); }
+}
+/* the gem sits in a pale bezel so it reads on its own colour */
+.seat {
+  flex: none;
+  display: grid;
+  place-items: center;
+  padding: 7px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 28%, rgba(255, 255, 255, 0.95), rgba(var(--gfacet), 0.75) 55%, rgba(var(--gfacet), 0.35));
+  box-shadow: 0 0 0 1.5px rgba(255, 255, 255, 0.7), inset 0 -3px 6px rgba(var(--gshade), 0.35), 0 4px 10px rgba(var(--gblack), 0.45);
+}
+.seat .gem-icon { display: block; filter: drop-shadow(0 1px 1.5px rgba(var(--gblack), 0.5)); }
 button.tile { cursor: pointer; font: inherit; font-weight: 650; }
 button.tile:active { transform: scale(0.97); }
-.tile.dim { opacity: 0.32; filter: saturate(0.5); }
-.tile.right { box-shadow: 0 0 0 4px #fff, 0 0 30px 6px var(--ta), inset 0 1.5px 0 rgba(255, 255, 255, 0.6); }
+.tile.dim { opacity: 0.3; filter: saturate(0.45); }
+.tile.dim::before { animation: none; }
+.tile.right {
+  box-shadow:
+    0 0 0 3px #fff,
+    0 0 34px 8px rgba(var(--gglow), 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65),
+    inset 0 -14px 30px rgba(var(--gshade), 0.5);
+}
 .tick {
   display: inline-grid;
   place-items: center;
@@ -377,7 +427,7 @@ button.tile:active { transform: scale(0.97); }
   height: 34px;
   border-radius: 50%;
   background: #fff;
-  color: var(--tb);
+  color: var(--g3);
   text-shadow: none;
   flex: none;
 }
@@ -605,19 +655,18 @@ button.tile:active { transform: scale(0.97); }
   align-self: end;
   width: 100%;
   border-radius: 12px 12px 4px 4px;
-  background: linear-gradient(180deg, var(--ta), var(--tb));
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  background:
+    linear-gradient(118deg, transparent 0 30%, rgba(var(--gfacet), 0.3) 30.5%, transparent 33% 60%, rgba(var(--gshade), 0.3) 60.5%, transparent 63%),
+    radial-gradient(140% 60% at 20% 0%, rgba(var(--ghi), 0.6), transparent 60%),
+    linear-gradient(180deg, var(--g1), var(--g3));
+  border: 1px solid rgba(var(--gedge), 0.5);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 10px 24px -8px rgba(var(--gdrop), 0.5);
   animation: grow 0.7s cubic-bezier(0.2, 1, 0.3, 1);
   transform-origin: bottom;
 }
-.bar-col.t0 { --ta: var(--t0a); --tb: var(--t0b); }
-.bar-col.t1 { --ta: var(--t1a); --tb: var(--t1b); }
-.bar-col.t2 { --ta: var(--t2a); --tb: var(--t2b); }
-.bar-col.t3 { --ta: var(--t3a); --tb: var(--t3b); }
 .bar-col.wrong { opacity: 0.4; }
 .bar-n { font-size: 1.6rem; font-weight: 750; }
 .bar-shape { display: flex; align-items: center; gap: 4px; }
-.bar-shape .shape { fill: var(--tb); }
 .bar-shape .tick { color: var(--good); font-size: 1.3rem; }
 @keyframes grow { from { transform: scaleY(0); } }
 .reveal-side { display: grid; gap: 16px; align-content: start; }
@@ -683,7 +732,7 @@ button.tile:active { transform: scale(0.97); }
 }
 .step-1 .block { height: 150px; }
 .step-2 .block { height: 115px; }
-.step-3 .block { height: 88px; }
+.step-3 .block { height: 100px; }
 .step .block small { color: var(--muted); font-weight: 600; }
 .medal {
   display: grid;
@@ -720,15 +769,15 @@ button.tile:active { transform: scale(0.97); }
   position: absolute;
   top: -20px;
   left: var(--x);
-  width: 10px;
-  height: 14px;
-  border-radius: 2px;
-  background: var(--t0b);
+  width: 11px;
+  height: 11px;
+  clip-path: polygon(50% 0, 100% 38%, 50% 100%, 0 38%);
+  background: linear-gradient(135deg, #e6ccff, #8a4bd6 55%, #4f2386);
   animation: fall 3.6s var(--d) cubic-bezier(0.3, 0.5, 0.6, 1) both;
 }
-.confetti i[style*='--c: 1'] { background: var(--t1b); }
-.confetti i[style*='--c: 2'] { background: var(--t2b); border-radius: 50%; }
-.confetti i[style*='--c: 3'] { background: var(--t3b); }
+.confetti i[style*='--c: 1'] { background: linear-gradient(135deg, #c4f8ff, #18a6bd 55%, #075c73); }
+.confetti i[style*='--c: 2'] { background: linear-gradient(135deg, #ffe9a8, #c96d08 55%, #713400); }
+.confetti i[style*='--c: 3'] { background: linear-gradient(135deg, #ffd3e3, #d34880 55%, #801f49); }
 @keyframes fall {
   from { transform: translateY(0) rotate(0); }
   to { transform: translateY(110vh) rotate(720deg); opacity: 0.8; }
@@ -766,17 +815,13 @@ button.tile:active { transform: scale(0.97); }
 .p-tiles li { display: flex; }
 .shapes-only .p-tiles { grid-template-columns: 1fr 1fr; }
 .shapes-only .tile { justify-content: center; min-height: 34vh; }
+.shapes-only .seat { padding: 12px; }
 .with-text .tile { min-height: 72px; font-size: 1rem; padding: 14px 16px; }
-.locked-shape { display: grid; place-items: center; width: 120px; height: 120px; border-radius: 28px; }
-.locked-shape .shape { fill: #fff; }
-.locked-shape, .inline-shape { background: linear-gradient(160deg, var(--ta), var(--tb)); }
-.locked-shape.t0, .inline-shape.t0 { --ta: var(--t0a); --tb: var(--t0b); }
-.locked-shape.t1, .inline-shape.t1 { --ta: var(--t1a); --tb: var(--t1b); }
-.locked-shape.t2, .inline-shape.t2 { --ta: var(--t2a); --tb: var(--t2b); }
-.locked-shape.t3, .inline-shape.t3 { --ta: var(--t3a); --tb: var(--t3b); }
-.locked-shape { animation: pop 0.4s cubic-bezier(0.2, 1.6, 0.4, 1); box-shadow: 0 16px 30px -10px var(--tb); }
-.inline-shape { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; vertical-align: -6px; }
-.inline-shape .shape { fill: #fff; }
+.locked-shape { display: grid; place-items: center; width: 130px; height: 130px; animation: pop 0.4s cubic-bezier(0.2, 1.6, 0.4, 1); }
+.locked-shape .gem-icon { filter: drop-shadow(0 12px 18px rgba(var(--gdrop), 0.55)) drop-shadow(0 0 22px rgba(var(--gglow), 0.5)); animation: gem-turn 3s ease-in-out infinite; }
+@keyframes gem-turn { 50% { transform: translateY(-6px) rotate(-4deg); } }
+.inline-shape { display: inline-grid; place-items: center; vertical-align: -5px; }
+.inline-shape .gem-icon { filter: drop-shadow(0 1px 2px rgba(var(--gdrop), 0.5)); }
 .result-badge {
   display: grid;
   place-items: center;
@@ -788,8 +833,8 @@ button.tile:active { transform: scale(0.97); }
   color: #fff;
   animation: pop 0.45s cubic-bezier(0.2, 1.6, 0.4, 1);
 }
-.result.good .result-badge { background: linear-gradient(160deg, var(--t3a), var(--t3b)); box-shadow: 0 16px 40px -8px var(--t3b); }
-.result.bad .result-badge { background: linear-gradient(160deg, var(--t0a), var(--t0b)); box-shadow: 0 16px 40px -8px var(--t0b); }
+.result.good .result-badge { background: linear-gradient(160deg, #6fe2b4, #1d9e72); box-shadow: 0 16px 40px -8px #1d9e72; }
+.result.bad .result-badge { background: linear-gradient(160deg, #f0909c, #b0372d); box-shadow: 0 16px 40px -8px #b0372d; }
 .result.good h1 { color: var(--good); }
 .result.bad h1 { color: var(--bad); }
 .result .lede { color: var(--ink); font-weight: 650; font-size: 1.4rem; }
@@ -825,7 +870,7 @@ button.tile:active { transform: scale(0.97); }
 .review-opts { list-style: none; padding: 0; display: grid; gap: 6px; }
 .review-opts li {
   display: grid;
-  grid-template-columns: 16px 1fr auto;
+  grid-template-columns: 18px 1fr auto;
   gap: 8px;
   align-items: start;
   padding: 8px 10px;
@@ -833,11 +878,10 @@ button.tile:active { transform: scale(0.97); }
   font-size: 0.95rem;
   line-height: 1.35;
 }
-.review-opts li .shape { fill: var(--muted); margin-top: 3px; }
+.review-opts li .gem-icon { margin-top: 2px; }
+.review-opts li:not(.right):not(.mine) .gem-icon { opacity: 0.55; filter: saturate(0.4); }
 .review-opts li.right { background: var(--good-soft); }
-.review-opts li.right .shape { fill: var(--good); }
 .review-opts li.mine { background: var(--bad-soft); }
-.review-opts li.mine .shape { fill: var(--bad); }
 .review-opts small { font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; }
 .review-opts li.right small { color: var(--good); }
 .review-opts li.mine small { color: var(--bad); }
@@ -845,6 +889,7 @@ button.tile:active { transform: scale(0.97); }
 .review-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 
 @media (prefers-reduced-motion: reduce) {
+  .tile::before { animation: none; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
   .read-bar span { animation: none; }
 }

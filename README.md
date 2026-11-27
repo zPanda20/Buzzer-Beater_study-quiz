@@ -19,7 +19,8 @@ Only small game messages go through Render; GitHub Pages serves all the pages an
 - **Host setup:** choose courses or single topics (or "My bookmarked topics" from the study guide), 5 to 30 questions, 10 to 60 seconds each
 - **Lobby:** a big PIN, a QR code, players appearing as they join, removing a player, locking the game
 - **Each question:** reading time first, then the answers open with a countdown. Ends early when everyone has answered
-- **Two display modes:** questions on every phone (good for remote players), or only the four shapes on phones so everyone looks at the big screen
+- **Gemstone answers:** amethyst, aquamarine, topaz and rose quartz, each with its own cut (hexagon, emerald, pear, oval), so they can be told apart without colour. Same faceted style as the study guide's final-exam cards
+- **Two display modes:** questions on every phone (good for remote players), or only the four gems on phones so everyone looks at the big screen
 - **Scoring:** 500 to 1,000 points for a right answer depending on speed, plus a streak bonus of +100 per answer in a row (up to +500)
 - **After each question:** the right answer, how the room answered, the fastest correct player and the explanation, then the standings with up/down arrows and streak flames
 - **End:** a podium, everyone's ranking, the three toughest questions. Each phone lists that player's missed questions with the explanation, a link to the topic in the study guide, and "Ask ChatGPT" / "Ask Perplexity" buttons with the question filled in

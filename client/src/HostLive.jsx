@@ -2,7 +2,8 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import QRCode from 'qrcode';
 import { Logo } from './App.jsx';
-import { ConnectionBanner, Flame, Move, Shape, Text, ThemeToggle, TimerRing, Waking, ordinal } from './ui.jsx';
+import { ConnectionBanner, Flame, Move, Text, ThemeToggle, TimerRing, Waking, ordinal } from './ui.jsx';
+import { Gem } from './gems.jsx';
 import { Mascot, moodFor } from './mascots.jsx';
 import { call, getSocket, store, useCountdown, useGameState, useServerAwake } from './net.js';
 
@@ -274,7 +275,7 @@ function Question({ state }) {
       <ul className="tiles host-tiles">
         {q.options.map((o, i) => (
           <li key={i} className={`tile t${i}`}>
-            <Shape i={i} size={34} />
+            <span className="seat"><Gem i={i} size={40} /></span>
             <span className="tile-text">
               <Text>{o}</Text>
             </span>
@@ -300,7 +301,7 @@ function Reveal({ state, hosts }) {
           <ul className="tiles host-tiles compact">
             {q.options.map((o, i) => (
               <li key={i} className={`tile t${i} ${i === r.answer ? 'right' : 'dim'}`}>
-                <Shape i={i} size={26} />
+                <span className="seat"><Gem i={i} size={28} /></span>
                 <span className="tile-text">
                   <Text>{o}</Text>
                 </span>
@@ -331,7 +332,7 @@ function Reveal({ state, hosts }) {
               <span className="bar-n">{n}</span>
               <span className="bar" style={{ height: n ? `${12 + (88 * n) / max}%` : '3%' }} />
               <span className="bar-shape">
-                <Shape i={i} size={22} />
+                <Gem i={i} size={30} />
                 {i === r.answer && <span className="tick" aria-label="Correct">✓</span>}
               </span>
             </div>
