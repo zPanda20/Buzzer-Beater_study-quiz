@@ -1,0 +1,35 @@
+# Keeps the quiz questions in step with the study guide.
+# Every night (and whenever you press "Run workflow") it rebuilds server/bank.json from the study guide's
+# question files. If anything changed it commits the new file, and Render redeploys the server with it.
+name: Update question bank
+
+on:
+  schedule:
+    - cron: '41 3 * * *' # 03:41 UTC, when nobody is playing
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/build-bank.mjs
+      - name: Commit if the questions changed
+        run: |
+          # Ignore the timestamp line when deciding whether anything really changed.
+          if git diff --quiet -I '"generatedAt"' -- server/bank.json; then
+            echo "No question changes."
+            git checkout -- server/bank.json
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add server/bank.json
+          git commit -m "Update question bank from the study guide"
+          git push

@@ -1,0 +1,18 @@
+# Render Blueprint for the game server (New -> Blueprint -> pick this repo).
+# Only changes under server/ trigger a redeploy, so editing the game screens never restarts live games.
+services:
+  - type: web
+    name: buzzer-beater-server
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
+    autoDeploy: true
+    buildFilter:
+      paths:
+        - server/**
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://zpanda20.github.io

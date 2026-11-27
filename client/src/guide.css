@@ -1,0 +1,612 @@
+/* Copied from the study guide (src/styles.css: tokens, base, aurora, surfaces, buttons) so both apps look the same. */
+/* =====================================================================
+   Design language
+   - Liquid glass: navigation, header, floating bars, callouts, the "stage"
+   - Neumorphism: content panels, tiles, buttons, inputs, progress tracks
+   - Iridescence: hover / focus / active edges (animated conic gradient)
+   - Light: soft drifting aurora behind everything; accent glow marks
+     where to look next. Text contrast stays strong in both themes.
+   ===================================================================== */
+
+@property --angle {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+@property --spot {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0;
+}
+
+/* ---------- tokens ---------- */
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #e5e6f2;
+  --bg-2: #f2edf6;
+  --bg-grad: linear-gradient(135deg, #f1e4ef 0%, #e6e5f3 42%, #dae5f3 100%);
+  --nm-bg: #eaecf5;
+  --nm-light: rgba(255, 255, 255, 0.95);
+  --nm-dark: rgba(148, 150, 192, 0.46);
+  --ink: #1b2034;
+  --muted: #53586e;
+  --line: rgba(27, 32, 52, 0.1);
+
+  --glass-a: rgba(255, 255, 255, 0.62);
+  --glass-b: rgba(255, 255, 255, 0.22);
+  --glass-c: rgba(255, 255, 255, 0.4);
+  --glass-border: rgba(255, 255, 255, 0.8);
+  --glass-edge: rgba(255, 255, 255, 0.9);
+  --glass-shadow: 0 14px 44px rgba(88, 90, 150, 0.17);
+  --glass-solid: rgba(246, 246, 252, 0.94);
+  /* thick liquid-glass rim: light from the top-left, emerald and copper dispersion */
+  --g-tint-a: rgba(176, 236, 218, 0.34);
+  --g-tint-b: rgba(246, 205, 180, 0.3);
+  --g-hi: rgba(255, 255, 255, 0.95);
+  --g-hi2: rgba(255, 255, 255, 0.75);
+  --g-disp-a: rgba(47, 210, 154, 0.3);
+  --g-disp-b: rgba(226, 149, 92, 0.3);
+  --g-drop: rgba(88, 96, 170, 0.22);
+  --g-drop2: rgba(226, 149, 92, 0.16);
+  --metal: linear-gradient(180deg, #c9f7e3 0%, #5fe0b0 22%, #25b886 48%, #1c9f76 52%, #3cc99b 78%, #a6efd0 100%);
+  --metal-edge: rgba(8, 80, 58, 0.45);
+  --metal-glow: rgba(30, 165, 125, 0.4);
+  --on-metal: #03241b;
+
+  --accent: #0f7a5e;
+  --accent-b: #0a6a62;
+  --accent-ink: #0b6a50;
+  --accent-soft: rgba(15, 122, 94, 0.12);
+  --glow: rgba(30, 165, 125, 0.34);
+  --on-accent: #ffffff;
+  --copper: #b3622b;
+  --copper-ink: #944f1f;
+
+  --good: #17724a;
+  --good-soft: rgba(23, 114, 74, 0.13);
+  --bad: #b0372d;
+  --bad-soft: rgba(176, 55, 45, 0.12);
+  --warm: #8f4f1f;
+  --warm-soft: rgba(214, 140, 80, 0.18);
+
+  /* iridescence: emerald and copper */
+  --i1: #2fd29a;
+  --i2: #a9f2d4;
+  --i3: #e2955c;
+  --i4: #f4cda3;
+  --i5: #17a97c;
+
+  --orb1: rgba(100, 205, 172, 0.42);
+  --orb2: rgba(236, 156, 196, 0.36);
+  --orb3: rgba(230, 168, 120, 0.34);
+
+  --r: 22px;
+  --r-sm: 14px;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b0d1d;
+  --bg-2: #1a1631;
+  --bg-grad: linear-gradient(135deg, #1b1330 0%, #11142b 45%, #0b1630 100%);
+  --nm-bg: #141729;
+  --nm-light: rgba(130, 160, 255, 0.075);
+  --nm-dark: rgba(0, 0, 0, 0.62);
+  --ink: #eceef8;
+  --muted: #b1b5cd;
+  --line: rgba(190, 205, 255, 0.12);
+
+  --glass-a: rgba(255, 255, 255, 0.1);
+  --glass-b: rgba(255, 255, 255, 0.03);
+  --glass-c: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(255, 255, 255, 0.16);
+  --glass-edge: rgba(255, 255, 255, 0.3);
+  --glass-shadow: 0 14px 44px rgba(0, 0, 0, 0.5);
+  --glass-solid: rgba(20, 28, 52, 0.96);
+  --g-tint-a: rgba(80, 200, 165, 0.14);
+  --g-tint-b: rgba(230, 150, 100, 0.12);
+  --g-hi: rgba(255, 255, 255, 0.42);
+  --g-hi2: rgba(255, 255, 255, 0.2);
+  --g-disp-a: rgba(60, 210, 160, 0.3);
+  --g-disp-b: rgba(237, 162, 108, 0.28);
+  --g-drop: rgba(0, 0, 0, 0.5);
+  --g-drop2: rgba(60, 210, 160, 0.1);
+
+  --accent: #4fd6a5;
+  --accent-b: #2db58c;
+  --accent-ink: #84e9c6;
+  --accent-soft: rgba(79, 214, 165, 0.14);
+  --glow: rgba(60, 210, 160, 0.38);
+  --on-accent: #03221a;
+  --copper: #eda26c;
+  --copper-ink: #f5bc92;
+
+  --good: #7fe0a8;
+  --good-soft: rgba(127, 224, 168, 0.14);
+  --bad: #ff9a8f;
+  --bad-soft: rgba(255, 154, 143, 0.14);
+  --warm: #f2b585;
+  --warm-soft: rgba(237, 162, 108, 0.14);
+
+  --orb1: rgba(40, 170, 130, 0.26);
+  --orb2: rgba(80, 100, 210, 0.34);
+  --orb3: rgba(190, 105, 150, 0.22);
+}
+
+[data-course='strategy'] {
+  --accent: #9a5222;
+  --accent-b: #7e4118;
+  --accent-ink: #8a4719;
+  --accent-soft: rgba(154, 82, 34, 0.12);
+  --glow: rgba(214, 130, 70, 0.34);
+  --metal: linear-gradient(180deg, #fbdcbc 0%, #eba877 20%, #d08046 47%, #bb6c34 52%, #d68f58 80%, #f3c79d 100%);
+  --metal-edge: rgba(100, 46, 12, 0.5);
+  --metal-glow: rgba(214, 130, 70, 0.42);
+  --on-metal: #2a1204;
+}
+:root[data-theme='dark'] [data-course='strategy'] {
+  --accent: #f0a572;
+  --accent-b: #d9814a;
+  --accent-ink: #f7be94;
+  --accent-soft: rgba(240, 165, 114, 0.15);
+  --glow: rgba(240, 160, 100, 0.4);
+  --on-accent: #2b1405;
+}
+
+/* ---------- skins: Market Research, dark sapphire ----------
+   Accent colors apply anywhere inside a [data-course] area. The page background, glow and
+   header follow the course too, through data-skin on <html> (set in App.jsx). */
+[data-course='market-research'],
+:root[data-skin='market-research'] {
+  --accent: #1b3f9e;
+  --accent-b: #12307f;
+  --accent-ink: #17368f;
+  --accent-soft: rgba(27, 63, 158, 0.12);
+  --glow: rgba(52, 96, 214, 0.38);
+  --metal: linear-gradient(180deg, #a9c0ff 0%, #5a82e6 20%, #2a50b8 47%, #183791 52%, #3459c8 80%, #97b2f7 100%);
+  --metal-edge: rgba(6, 18, 70, 0.6);
+  --metal-glow: rgba(40, 80, 200, 0.45);
+  --on-metal: #ffffff;
+  --copper: #4a5fc4;
+  --copper-ink: #3a4cab;
+  --i1: #4d7bff;
+  --i2: #b6caff;
+  --i3: #8f7bff;
+  --i4: #d6dcff;
+  --i5: #2b56d6;
+  --g-tint-a: rgba(160, 190, 255, 0.32);
+  --g-tint-b: rgba(190, 175, 255, 0.26);
+  --g-disp-a: rgba(70, 120, 240, 0.3);
+  --g-disp-b: rgba(140, 120, 255, 0.28);
+  --g-drop: rgba(40, 60, 160, 0.24);
+  --g-drop2: rgba(70, 120, 240, 0.16);
+  --side-l1: rgba(80, 130, 255, 0.5);
+  --side-l2: rgba(140, 120, 255, 0.42);
+  --side-l3: rgba(90, 170, 255, 0.42);
+}
+:root[data-skin='market-research'] {
+  --bg: #dfe5f6;
+  --bg-2: #e9ebf8;
+  --bg-grad: linear-gradient(135deg, #e8e6f7 0%, #dce4f7 42%, #cddbf5 100%);
+  --nm-bg: #e4e9f7;
+  --orb1: rgba(80, 125, 240, 0.4);
+  --orb2: rgba(150, 140, 250, 0.34);
+  --orb3: rgba(110, 160, 235, 0.32);
+}
+:root[data-theme='dark'] [data-course='market-research'],
+:root[data-theme='dark'][data-skin='market-research'] {
+  --accent: #86a8ff;
+  --accent-b: #5b84f0;
+  --accent-ink: #a9c2ff;
+  --accent-soft: rgba(134, 168, 255, 0.16);
+  --glow: rgba(90, 130, 255, 0.42);
+  --on-accent: #06113a;
+  --copper: #a9b8ff;
+  --copper-ink: #c4cfff;
+  --g-tint-a: rgba(90, 130, 255, 0.16);
+  --g-tint-b: rgba(130, 110, 255, 0.12);
+  --g-disp-a: rgba(80, 130, 255, 0.32);
+  --g-disp-b: rgba(150, 120, 255, 0.26);
+  --g-drop: rgba(0, 0, 0, 0.55);
+  --g-drop2: rgba(80, 130, 255, 0.12);
+}
+:root[data-theme='dark'][data-skin='market-research'] {
+  --bg: #050a22;
+  --bg-2: #0a1342;
+  --bg-grad: linear-gradient(135deg, #0a1448 0%, #07103a 46%, #040a26 100%);
+  --nm-bg: #0b1336;
+  --nm-light: rgba(120, 160, 255, 0.08);
+  --glass-solid: rgba(10, 20, 60, 0.96);
+  --orb1: rgba(30, 80, 220, 0.4);
+  --orb2: rgba(60, 120, 255, 0.28);
+  --orb3: rgba(110, 90, 230, 0.24);
+}
+:is([data-course='market-research'], :root[data-skin='market-research']) :is(.button:not(.secondary), .arrow-btn.primary) {
+  text-shadow: 0 1px 1px rgba(5, 15, 60, 0.6);
+}
+
+/* ---------- base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  background: var(--bg);
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  background: var(--bg-grad), var(--bg);
+  background-attachment: fixed;
+}
+h1,
+h2,
+.serif {
+  font-family: 'Fraunces Variable', 'Iowan Old Style', Georgia, serif;
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  margin: 0;
+  font-variation-settings: 'opsz' 48;
+}
+h1 {
+  font-size: clamp(1.9rem, 5.5vw, 2.8rem);
+}
+h2 {
+  font-size: clamp(1.4rem, 3.5vw, 1.8rem);
+}
+h3,
+.h3 {
+  font-size: 1.1rem;
+  font-weight: 650;
+  margin: 0;
+  line-height: 1.35;
+}
+p {
+  margin: 0;
+}
+ul,
+ol,
+dl,
+dd {
+  margin: 0;
+}
+a {
+  color: var(--accent-ink);
+  text-underline-offset: 3px;
+}
+button,
+select,
+input {
+  font: inherit;
+  color: inherit;
+}
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+[tabindex='-1']:focus {
+  outline: none;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 8px;
+  z-index: 50;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--glass-solid);
+}
+.skip:focus {
+  left: 8px;
+}
+
+/* ---------- aurora (light behind the glass) ---------- */
+.aurora {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  will-change: transform;
+}
+.orb.a {
+  width: 52vmax;
+  height: 52vmax;
+  left: -16vmax;
+  top: -20vmax;
+  background: var(--orb1);
+  animation: drift-a 32s ease-in-out infinite alternate;
+}
+.orb.b {
+  width: 46vmax;
+  height: 46vmax;
+  right: -14vmax;
+  top: 8vmax;
+  background: var(--orb2);
+  animation: drift-b 38s ease-in-out infinite alternate;
+}
+.orb.c {
+  width: 40vmax;
+  height: 40vmax;
+  left: 22vmax;
+  bottom: -22vmax;
+  background: var(--orb3);
+  animation: drift-c 44s ease-in-out infinite alternate;
+}
+@keyframes drift-a {
+  to {
+    transform: translate(10vmax, 8vmax) scale(1.12);
+  }
+}
+@keyframes drift-b {
+  to {
+    transform: translate(-9vmax, 10vmax) scale(0.92);
+  }
+}
+@keyframes drift-c {
+  to {
+    transform: translate(-8vmax, -9vmax) scale(1.1);
+  }
+}
+@media (max-width: 640px) {
+  .orb {
+    filter: blur(48px);
+  }
+}
+
+/* ---------- surfaces ---------- */
+.glass {
+  background-image:
+    radial-gradient(34px 18px at calc(100% - 30px) 9px, rgba(255, 255, 255, 0.8), transparent 72%),
+    radial-gradient(
+      280px circle at var(--mx, 50%) var(--my, -30%),
+      rgba(255, 255, 255, calc(var(--spot) * 0.55)),
+      transparent 70%
+    ),
+    linear-gradient(150deg, var(--g-tint-a) 0%, rgba(255, 255, 255, 0.1) 38%, rgba(255, 255, 255, 0.06) 62%, var(--g-tint-b) 100%);
+  -webkit-backdrop-filter: blur(24px) saturate(185%);
+  backdrop-filter: blur(24px) saturate(185%);
+  border: 0;
+  box-shadow:
+    0 22px 34px -14px var(--g-drop),
+    0 8px 16px -8px var(--g-drop2),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.5),
+    inset 3px 4px 6px -2px var(--g-hi),
+    inset -3px -4px 6px -2px var(--g-hi2),
+    inset 9px 11px 22px -10px var(--g-disp-a),
+    inset -9px -11px 22px -10px var(--g-disp-b),
+    inset 0 0 20px rgba(255, 255, 255, 0.18);
+  border-radius: var(--r);
+  transition: --spot 0.35s ease;
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass {
+    background: var(--glass-solid);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass {
+    background: var(--glass-solid);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+[data-glow]:hover {
+  --spot: 1;
+}
+
+.nm {
+  background: var(--nm-bg);
+  border-radius: var(--r);
+  box-shadow: 9px 9px 22px var(--nm-dark), -9px -9px 22px var(--nm-light);
+}
+.nm-sm {
+  background: var(--nm-bg);
+  border-radius: var(--r-sm);
+  box-shadow: 5px 5px 12px var(--nm-dark), -5px -5px 12px var(--nm-light);
+}
+.nm-inset {
+  background: var(--nm-bg);
+  border-radius: var(--r-sm);
+  box-shadow: inset 4px 4px 10px var(--nm-dark), inset -4px -4px 10px var(--nm-light);
+}
+
+/* iridescent edge: appears on hover, focus and active */
+.irid {
+  position: relative;
+}
+.irid::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.5px;
+  background:
+    linear-gradient(110deg, transparent 38%, rgba(255, 255, 255, 0.85) 50%, transparent 62%),
+    linear-gradient(
+      110deg,
+      var(--i1) 0%,
+      var(--i2) 14%,
+      var(--i3) 30%,
+      var(--i4) 42%,
+      var(--i5) 56%,
+      var(--i2) 70%,
+      var(--i3) 84%,
+      var(--i1) 100%
+    );
+  background-size: 260% 100%, 320% 100%;
+  background-position: 120% 0, 0% 0;
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+  animation: wave 9s ease-in-out infinite alternate;
+}
+.irid:hover::before,
+.irid:focus-visible::before,
+.irid.is-on::before {
+  opacity: 1;
+}
+/* iridescence travels across the edge in slow waves: a highlight sweeps one way while the colours drift the other */
+@keyframes wave {
+  from {
+    background-position: 120% 0, 0% 0;
+  }
+  to {
+    background-position: -20% 0, 100% 0;
+  }
+}
+@keyframes wave-text {
+  from {
+    background-position: 0% 0;
+  }
+  to {
+    background-position: 100% 0;
+  }
+}
+.irid-text {
+  background: linear-gradient(100deg, var(--accent), var(--accent-b) 25%, var(--copper) 50%, var(--accent-b) 75%, var(--accent));
+  background-size: 220% 100%;
+  animation: wave-text 10s ease-in-out infinite alternate;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---------- buttons, pills ---------- */
+.button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 999px;
+  font-weight: 650;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+  color: var(--on-metal);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45);
+  background:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 4px),
+    var(--metal);
+  box-shadow:
+    0 10px 24px var(--metal-glow),
+    0 0 0 1px var(--metal-edge),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.85),
+    inset 0 -2px 3px rgba(0, 0, 0, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+/* a pale band of light slides across the metal */
+.button:not(.secondary)::after,
+.arrow-btn.primary::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(105deg, transparent 36%, rgba(255, 255, 255, 0.65) 50%, transparent 64%);
+  background-size: 260% 100%;
+  background-position: 160% 0;
+  transition: background-position 0.9s ease;
+  pointer-events: none;
+}
+.button:not(.secondary):hover::after,
+.arrow-btn.primary:hover::after {
+  background-position: -60% 0;
+}
+.button:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 14px 30px var(--metal-glow),
+    0 0 0 1px var(--metal-edge),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -2px 3px rgba(0, 0, 0, 0.22);
+}
+.button:active {
+  transform: translateY(1px);
+}
+.button.secondary {
+  color: var(--ink);
+  background: var(--nm-bg);
+  box-shadow: 6px 6px 14px var(--nm-dark), -6px -6px 14px var(--nm-light);
+}
+.button.secondary:hover {
+  transform: none;
+}
+.button.secondary:active {
+  box-shadow: inset 3px 3px 8px var(--nm-dark), inset -3px -3px 8px var(--nm-light);
+}
+.button.small {
+  min-height: 40px;
+  padding: 0 18px;
+  font-size: 0.92rem;
+}
+.button[disabled] {
+  opacity: 0.5;
+  cursor: default;
+}
+.fit {
+  width: fit-content;
+}
+.text-link {
+  display: inline-block;
+  min-height: 44px;
+  padding-top: 8px;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  color: var(--muted);
+  background: var(--nm-bg);
+  box-shadow: inset 2px 2px 5px var(--nm-dark), inset -2px -2px 5px var(--nm-light);
+}
+.pill.ready {
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+  box-shadow: none;
+}
+.pill.done {
+  color: var(--good);
+  background: var(--good-soft);
+  box-shadow: none;
+}
+

@@ -1,0 +1,10 @@
+{
+  "name": "buzzer-beater",
+  "private": true,
+  "description": "Live multiplayer class quizzes from the Fall Sports Business study guide question bank.",
+  "scripts": {
+    "bank": "node scripts/build-bank.mjs",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev"
+  }
+}
