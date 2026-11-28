@@ -31,18 +31,18 @@ Only small game messages go through Render; GitHub Pages serves all the pages an
 
 ## Setting it up (once)
 
-### 1. Put the code on GitHub
-Create a new **public** repository called `buzzer-beater` and push this folder to it.
+### 1. The code
+It lives in [zPanda20/Buzzer-Beater_study-quiz](https://github.com/zPanda20/Buzzer-Beater_study-quiz).
 
 ### 2. Start the game server on Render
-1. In Render: **New → Blueprint**, pick the `buzzer-beater` repo. It reads `render.yaml` and creates a free web service called `buzzer-beater-server`.
+1. In Render: **New → Blueprint**, pick the `Buzzer-Beater_study-quiz` repo. It reads `render.yaml` and creates a free web service called `buzzer-beater-server`.
 2. When it's live, open `https://<its-address>/health`. You should see `{"ok":true,...}`.
 3. Note its address. If it's exactly `https://buzzer-beater-server.onrender.com`, you're done with this step. If Render gave it a different one, add a repository variable in GitHub: **Settings → Secrets and variables → Actions → Variables → New variable**, name `SERVER_URL`, value the Render address.
 
 ### 3. Publish the game screens on GitHub Pages
 1. In the repo: **Settings → Pages → Source: GitHub Actions**.
 2. Go to **Actions → Deploy game screens to GitHub Pages → Run workflow** (it also runs on every push that changes `client/`).
-3. The game is at `https://zpanda20.github.io/buzzer-beater/`.
+3. The game is at `https://zpanda20.github.io/Buzzer-Beater_study-quiz/`.
 
 ### 4. Keep the questions in step with the study guide
 Nothing to do: **Actions → Update question bank** runs every night. It rebuilds `server/bank.json` from the study guide repo, commits it if any question changed, and Render redeploys. Press **Run workflow** after adding questions to the study guide if you want them straight away.
