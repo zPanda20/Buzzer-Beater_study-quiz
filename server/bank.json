@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-27T18:32:06.110Z",
+ "generatedAt": "2026-11-29T12:35:09.379Z",
  "courses": [
   {
    "id": "accounting",
@@ -916,7 +916,7 @@
    "course": "sport-management",
    "topic": "sport-mgmt-intro",
    "source": "practice",
-   "q": "A group assignment gives students the Nielsen 2025 Global Sports Report and asks for a forecast for 2035. What should the group do with the report?",
+   "q": "A team is asked to forecast the sports industry in 2035 using an industry report such as the Nielsen 2025 Global Sports Report. What should it do with the report?",
    "options": [
     "Use it as a starting point and evaluate its predictions against other evidence",
     "Summarize it section by section",
@@ -924,22 +924,7 @@
     "Copy its predictions as the group’s forecast"
    ],
    "answer": 0,
-   "explanation": "The brief says the task is not to summarize or critique the report. It is to evaluate its predictions, use course concepts, and build an evidence-based forecast."
-  },
-  {
-   "id": "sport-mgmt-intro/q5",
-   "course": "sport-management",
-   "topic": "sport-mgmt-intro",
-   "source": "practice",
-   "q": "In the group assignment on the Nielsen report, the sections are the introduction, key trends, evaluating the evidence, the 2035 forecast and the conclusion. Which two carry the most weight, 30% each?",
-   "options": [
-    "Evaluating the evidence, and Your 2035 forecast",
-    "Introduction, and Conclusion",
-    "Key trends, and Introduction",
-    "Key trends, and Conclusion"
-   ],
-   "answer": 0,
-   "explanation": "Evaluating the evidence and the 2035 forecast are 30% each. Key trends is 20%, and the introduction and conclusion are 10% each."
+   "explanation": "A good forecast does not just summarize the report or critique how it was made. It evaluates the report’s predictions against other evidence, applies sport-business concepts, and builds an evidence-based forecast."
   },
   {
    "id": "sport-mgmt-intro/q6",
@@ -4531,7 +4516,7 @@
    "course": "market-research",
    "topic": "group-project",
    "source": "practice",
-   "q": "Which research question is best suited to the quantitative group project?",
+   "q": "Which research question is best suited to a quantitative two-condition experiment?",
    "options": [
     "Do fans exposed to a scarcity ticket message report different purchase intention than fans who see a neutral message?",
     "How do fans feel about everything the club does?",
@@ -4539,22 +4524,7 @@
     "Why do supporters join online communities, and how do they discuss belonging?"
    ],
    "answer": 0,
-   "explanation": "The project compares two experimental conditions on one main outcome. The last option is a qualitative question."
-  },
-  {
-   "id": "group-project/q2",
-   "course": "market-research",
-   "topic": "group-project",
-   "source": "practice",
-   "q": "How many items does the brief suggest for the main outcome when possible?",
-   "options": [
-    "One",
-    "Three to five",
-    "Ten to fifteen",
-    "As many as possible"
-   ],
-   "answer": 1,
-   "explanation": "Three to five clear items keep the survey short, around five minutes, while still measuring the outcome reasonably."
+   "explanation": "A quantitative experiment compares two conditions on one main outcome. The last option is a qualitative question."
   },
   {
    "id": "group-project/q3",
@@ -4576,7 +4546,7 @@
    "course": "market-research",
    "topic": "group-project",
    "source": "practice",
-   "q": "A group finds p = .30 in its synthetic data. What does the brief advise?",
+   "q": "A student team finds p = .30 when comparing two groups in synthetic test data. What is the right way to handle it?",
    "options": [
     "Rerun the generator until p is below .05",
     "Report it honestly and explain it in plain English; non-significant results are acceptable",
@@ -4584,22 +4554,7 @@
     "Claim the published study was wrong"
    ],
    "answer": 1,
-   "explanation": "The brief says not to worry if the result is not significant. Honest reporting matters more than a significant p value."
-  },
-  {
-   "id": "group-project/q5",
-   "course": "market-research",
-   "topic": "group-project",
-   "source": "practice",
-   "q": "Which of the following is the minimum amount of synthetic material for a qualitative focus group?",
-   "options": [
-    "One transcript with at least 5 distinguishable participant profiles",
-    "Three transcripts with 2 profiles each",
-    "50 online entries",
-    "One interview"
-   ],
-   "answer": 0,
-   "explanation": "The options are 5 interviews, or one focus group with at least 5 distinguishable profiles, or 50 online entries for netnography."
+   "explanation": "A non-significant result is acceptable. Honest reporting matters more than a significant p value, and rerunning until p drops below .05 is p-hacking."
   },
   {
    "id": "group-project/q6",
@@ -4629,37 +4584,52 @@
     "That no real research is needed"
    ],
    "answer": 1,
-   "explanation": "The brief states that matching the original themes is not an empirical replication. AI material is a simulation."
+   "explanation": "Matching the original themes is not an empirical replication. AI material is a simulation."
   },
   {
-   "id": "group-project/q8",
+   "id": "group-project/q11",
    "course": "market-research",
    "topic": "group-project",
    "source": "practice",
-   "q": "Which file is required for the quantitative project but NOT for the qualitative project?",
+   "q": "Fans are randomly shown either a scarcity ticket message or a neutral message, and then rate their purchase intention. What is the independent variable?",
    "options": [
-    "GROUP_XX_REPORT.docx",
-    "GROUP_XX_QUALTRICS.qsf",
-    "GROUP_XX_TAGUETTE_EXPORT.pdf",
-    "GROUP_XX_AI_PROMPTS_OUTPUTS.docx"
+    "Purchase intention",
+    "The type of message shown",
+    "The number of fans",
+    "The survey software"
    ],
    "answer": 1,
-   "explanation": "The quantitative path hands in the report, the jamovi file and the exported Qualtrics survey. The qualitative path has five different files."
+   "explanation": "The independent variable is what the researcher changes: the message. Purchase intention is the outcome (the dependent variable)."
   },
   {
-   "id": "group-project/q9",
+   "id": "group-project/q12",
    "course": "market-research",
    "topic": "group-project",
    "source": "practice",
-   "q": "Which two criteria carry the most points in the grading?",
+   "q": "A researcher reads five fan interviews, labels recurring ideas, and groups the labels into broader patterns. Which analysis is this?",
    "options": [
-    "Files and appendix, and report quality",
-    "Analysis and interpretation (25), then the survey or instrument and the managerial recommendations (20 each)",
-    "Research question only",
-    "Report quality and research question"
+    "A t test",
+    "A regression",
+    "Thematic analysis",
+    "A random sample"
+   ],
+   "answer": 2,
+   "explanation": "Labeling passages with codes and grouping them into themes is thematic analysis, the usual route for qualitative data."
+  },
+  {
+   "id": "group-project/q13",
+   "course": "market-research",
+   "topic": "group-project",
+   "source": "practice",
+   "q": "Why measure the main outcome with three to five related survey items instead of one question?",
+   "options": [
+    "It makes the survey much longer, which improves the data",
+    "Several items averaged together give a steadier, more reliable measure than a single item",
+    "A single item cannot be analyzed in any software",
+    "It guarantees a significant result"
    ],
    "answer": 1,
-   "explanation": "Analysis and interpretation is worth 25 points. The survey or instrument and the managerial recommendations are 20 points each."
+   "explanation": "One item can be swayed by wording or mood. Averaging a few related items reduces that noise, while the survey stays short."
   },
   {
    "id": "what-is-strategy/q1",
