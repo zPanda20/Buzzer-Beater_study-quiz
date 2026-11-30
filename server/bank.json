@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T12:35:09.379Z",
+ "generatedAt": "2026-11-30T14:27:14.040Z",
  "courses": [
   {
    "id": "accounting",
@@ -1066,30 +1066,30 @@
    "course": "sport-management",
    "topic": "sport-industry-ecosystem",
    "source": "practice",
-   "q": "Manchester United’s fiscal 2025 revenue was £666.5 million. Roughly what share came from commercial income of £333.3 million?",
+   "q": "Commercial income was Manchester United’s biggest revenue stream in fiscal 2025. Who pays for it?",
    "options": [
-    "About half",
-    "About a quarter",
-    "About two thirds",
-    "About a tenth"
+    "Sponsors, brand partners and merchandise buyers",
+    "Broadcasters and streaming services, through league and competition deals",
+    "Fans who buy match tickets",
+    "Local governments, through arena subsidies"
    ],
    "answer": 0,
-   "explanation": "333.3 ÷ 666.5 is about 0.50, so commercial income was roughly half of revenue."
+   "explanation": "Commercial income comes from sponsors, brand partners and people who buy merchandise. Broadcasters pay for the broadcasting stream, and fans buying tickets make up matchday income."
   },
   {
    "id": "sport-industry-ecosystem/q5",
    "course": "sport-management",
    "topic": "sport-industry-ecosystem",
    "source": "practice",
-   "q": "Summit Arena has 10,000 seats, 40 home games and a $45 average ticket. What is matchday revenue if every seat sells?",
+   "q": "Summit’s matchday revenue figure assumes every seat sells. Why does that assumption matter to a sport manager?",
    "options": [
-    "$18 million",
-    "$1.8 million",
-    "$4.5 million",
-    "$45 million"
+    "Every empty seat is revenue the club does not earn, so attendance and ticket pricing matter",
+    "Empty seats raise the average ticket price",
+    "Matchday revenue is fixed by the league whatever the crowd",
+    "Only hospitality seats count toward matchday revenue"
    ],
    "answer": 0,
-   "explanation": "10,000 × 40 = 400,000 tickets. 400,000 × $45 = $18,000,000."
+   "explanation": "Matchday revenue depends on how many seats are sold and at what price. A manager who understands this can see what each empty seat costs the club, so filling the arena is a business goal, not only a fan-experience goal."
   },
   {
    "id": "sport-industry-ecosystem/q6",
@@ -1261,45 +1261,45 @@
    "course": "sport-management",
    "topic": "stakeholder-fan-engagement",
    "source": "practice",
-   "q": "Summit plays 40 home games of 2.5 hours. What share of the 8,760 hours in a year is live home-game time?",
+   "q": "Summit’s home games fill only about 1% of the hours in a year. What does that mean for how Summit should engage fans?",
    "options": [
-    "About 1.1%",
-    "About 11%",
-    "About 0.1%",
-    "About 25%"
+    "It has to keep fans engaged beyond live event time, not only on game days",
+    "Game days are the only time engagement matters",
+    "It should play more home games instead of using other platforms",
+    "It can stay quiet between games, because fans will come back anyway"
    ],
    "answer": 0,
-   "explanation": "40 × 2.5 = 100 hours. 100 ÷ 8,760 is about 0.0114, or 1.1%."
+   "explanation": "Live event time is a short window. If Summit only talked to fans during games, it would be silent for about 99% of the year, so most engagement has to happen beyond live event time."
   },
   {
    "id": "stakeholder-fan-engagement/q5",
    "course": "sport-management",
    "topic": "stakeholder-fan-engagement",
    "source": "practice",
-   "q": "The Summit app has 40,000 monthly users and 25% play the fantasy game. How many fantasy players is that?",
+   "q": "Why would a team add a fantasy game to its app?",
    "options": [
-    "10,000",
-    "1,000",
-    "25,000",
-    "16,000"
+    "It turns spectators into active players with a season-long interest, so fans follow more athletes and keep coming back",
+    "It replaces the live game, so the team no longer needs broadcasters",
+    "It stops fans from using a second screen during games",
+    "It lets fans set the team’s ticket prices"
    ],
    "answer": 0,
-   "explanation": "A quarter of 40,000 is 40,000 × 0.25 = 10,000."
+   "explanation": "Fantasy sports turn spectators into active players with a season-long interest. Fans follow individual athletes more, which also boosts athlete engagement."
   },
   {
    "id": "stakeholder-fan-engagement/q6",
    "course": "sport-management",
    "topic": "stakeholder-fan-engagement",
    "source": "practice",
-   "q": "SFIA reported US pickleball players rising from 13.58 million in 2023 to 19.81 million in 2024. About what was the growth?",
+   "q": "US pickleball grew from about 13.6 million players in 2023 to about 19.8 million in 2024. What best explains how a sport like this moves from niche toward emerging?",
    "options": [
-    "46%",
-    "6%",
-    "25%",
-    "100%"
+    "It is easy to join, builds community through local play and clubs, and then attracts professional leagues and sponsors",
+    "It buys mainstream TV coverage first, and players follow",
+    "Its governing body sets a minimum number of players",
+    "It depends on a few global superstars to promote it"
    ],
    "answer": 0,
-   "explanation": "19.81 ÷ 13.58 is about 1.46, so growth was about 46%. The source reports 45.8%."
+   "explanation": "Pickleball fits the small-sport playbook: easy to learn and cheap to start, social local play that spreads by word of mouth, and a professional structure and sponsorships that followed. Niche and emerging sports lack big budgets and TV coverage, so they rely on access and community."
   },
   {
    "id": "stakeholder-fan-engagement/c1",
@@ -1486,15 +1486,15 @@
    "course": "sport-management",
    "topic": "social-responsibility-marketing-intro",
    "source": "practice",
-   "q": "Summit gives $0.50 from each of 400,000 tickets to youth hockey. How much is that?",
+   "q": "Summit gives a fixed amount from every ticket to a free youth hockey program, publishes the total and shares photos of the coaching. Why does this protect it from looking performative?",
    "options": [
-    "$200,000",
-    "$20,000",
-    "$400,000",
-    "$2,000,000"
+    "The commitment is fixed, public and tied to every ticket, so what Summit says matches what it does",
+    "Any donation to a charity is automatically seen as authentic",
+    "Donating through tickets costs less than advertising, so fans do not mind",
+    "Fans rarely check whether a team’s actions match its words"
    ],
    "answer": 0,
-   "explanation": "400,000 × $0.50 = $200,000."
+   "explanation": "Performative efforts get punished when fans spot a gap between words and actions. A fixed, published commitment tied to every ticket, with photos of the result, is consistent: say what you do, and do what you say."
   },
   {
    "id": "social-responsibility-marketing-intro/q7",
@@ -1651,30 +1651,30 @@
    "course": "sport-management",
    "topic": "sports-marketing",
    "source": "practice",
-   "q": "Summit sells 40,000 jerseys at $75 each. What is the jersey revenue?",
+   "q": "Summit sells replica jerseys that carry its main sponsor’s logo. Besides the sales revenue, what does this do for the sponsor?",
    "options": [
-    "$3,000,000",
-    "$300,000",
-    "$30,000,000",
-    "$115,000"
+    "It raises the sponsor’s visibility and value every time a fan wears the jersey",
+    "It lets the sponsor set the team’s ticket prices",
+    "It removes the need for any other marketing",
+    "It guarantees the sponsor a higher league ranking"
    ],
    "answer": 0,
-   "explanation": "40,000 × $75 = $3,000,000."
+   "explanation": "Sponsor logos on products raise the sponsor’s visibility and value. Merchandise turns emotion into identity and identity into revenue, and fans wearing the jersey also spread the sponsor’s brand."
   },
   {
    "id": "sports-marketing/q5",
    "course": "sport-management",
    "topic": "sports-marketing",
    "source": "practice",
-   "q": "Summit emails 50,000 fans. 4% click, 10% of those buy, and each order averages $60. How much does the email earn?",
+   "q": "Summit emails fans about a limited jersey drop and can see how many open the email, click the link and buy. Why is this a strength of digital marketing?",
    "options": [
-    "$12,000",
-    "$120,000",
-    "$2,000",
-    "$1,200"
+    "Every step can be measured, so Summit can test a change and compare the results",
+    "It guarantees that every fan who opens the email will buy",
+    "It removes the need for a clear message to a target group",
+    "It works only for fans who already hold season tickets"
    ],
    "answer": 0,
-   "explanation": "50,000 × 0.04 = 2,000 clicks. 2,000 × 0.10 = 200 orders. 200 × $60 = $12,000."
+   "explanation": "Digital marketing lets a team see each step from email to click to order, so it can test a new subject line and compare the result. Measuring does not guarantee sales, and the message still has to suit the group it targets."
   },
   {
    "id": "sports-marketing/q6",
@@ -1861,45 +1861,45 @@
    "course": "sport-management",
    "topic": "sports-media-rights",
    "source": "practice",
-   "q": "Summit sells four packages: linear $12M, streaming $9M, international $6M and highlights $3M. What is the total?",
+   "q": "Summit keeps its game highlights free on social media while selling its live games to paying partners. Which rights holder objective does this serve most directly?",
    "options": [
-    "$30M",
-    "$24M",
-    "$36M",
-    "$27M"
+    "Reach and engagement: the broadest possible audience across platforms",
+    "Maximizing revenue from every platform",
+    "Protecting intellectual property by limiting who can show clips",
+    "Building a partnership with one sponsor"
    ],
    "answer": 0,
-   "explanation": "Add the four packages: 12 + 9 + 6 + 3 = 30 million dollars."
+   "explanation": "A rights holder wants the broadest audience. Free highlights on social media reach fans who do not pay for live games, which helps grow the fan base. The revenue comes from the paid packages."
   },
   {
    "id": "sports-media-rights/q6",
    "course": "sport-management",
    "topic": "sports-media-rights",
    "source": "practice",
-   "q": "Summit’s linear package falls 10% from $12M and streaming rises 20% from $9M. The other two do not change. What is the new total?",
+   "q": "A streaming service enters a league’s tender for the next rights cycle. What typically happens?",
    "options": [
-    "$30.6M",
-    "$30.0M",
-    "$31.2M",
-    "$29.4M"
+    "The linear broadcaster offers less and the streamer bids more, so the total barely moves but the mix shifts toward streaming",
+    "Both bids rise sharply, so the league’s total income jumps",
+    "The league must sell all its rights to the streamer exclusively",
+    "The linear broadcaster raises its offer to defend its viewers"
    ],
    "answer": 0,
-   "explanation": "Linear: 12 × 0.9 = 10.8. Streaming: 9 × 1.2 = 10.8. Total: 10.8 + 10.8 + 6 + 3 = 30.6."
+   "explanation": "With a new bidder, the linear broadcaster, now facing competition for viewers’ attention, offers less while the streamer bids more. In Summit’s example the total moves by only about 2%, but the mix shifts from linear to streaming."
   },
   {
    "id": "sports-media-rights/q7",
    "course": "sport-management",
    "topic": "sports-media-rights",
    "source": "practice",
-   "q": "The five Premier League UK packages carry 52, 50, 66, 44 and 58 live matches. How many matches is that in total?",
+   "q": "The Premier League sold its UK live rights to Sky Sports and TNT Sports, and gave highlights to BBC Sport. Which way of dividing rights does this show?",
    "options": [
-    "270",
-    "250",
-    "280",
-    "260"
+    "By content: live matches and highlights are sold separately",
+    "By territory: each buyer gets a different country",
+    "By time period: each buyer gets a different season",
+    "By exclusivity: every package is non-exclusive"
    ],
    "answer": 0,
-   "explanation": "52 + 50 + 66 + 44 + 58 = 270."
+   "explanation": "Rights can be divided by territory, time period, platform, content and exclusivity. Here the content is split: live matches go to Sky and TNT, highlights to BBC Sport. All of these are UK rights, and international rights are sold separately."
   },
   {
    "id": "sports-media-rights/c1",
@@ -2041,45 +2041,45 @@
    "course": "sport-management",
    "topic": "media-and-sponsorship-intro",
    "source": "practice",
-   "q": "World Cup 2026 has 104 matches against 64 in 2022, and media rights income rises 32%. What happens to the rights value per match?",
+   "q": "The 2026 World Cup has 104 matches against 64 in 2022. Media rights income rose, but by less than the number of matches. What does this mean for each match?",
    "options": [
-    "It falls about 19%",
-    "It rises 32%",
-    "It stays the same",
-    "It rises 62.5%"
+    "Each match is worth less, even though total rights income is higher",
+    "Each match is worth more, because total income is higher",
+    "The value per match is unchanged",
+    "More matches always raise the value of each one"
    ],
    "answer": 0,
-   "explanation": "104 ÷ 64 = 1.625. Income rose 1.32 times. 1.32 ÷ 1.625 = 0.81, so each match is worth about 19% less."
+   "explanation": "Matches rose 1.625 times (104 ÷ 64) while rights income rose 1.32 times, so the value per match fell, by about 19%. More matches means more rights to sell, but each one is worth less."
   },
   {
    "id": "media-and-sponsorship-intro/q3",
    "course": "sport-management",
    "topic": "media-and-sponsorship-intro",
    "source": "practice",
-   "q": "Amazon paid about $75 million a year for a non-exclusive NFL deal and then about $1 billion a season for exclusive Thursday Night Football. Roughly how many times larger is the second figure?",
+   "q": "Amazon moved from a non-exclusive NFL deal worth about $75 million a year to exclusive Thursday Night Football at about $1 billion a season. What does the jump show about the price of media rights?",
    "options": [
-    "13 times",
-    "3 times",
-    "75 times",
-    "1.3 times"
+    "Exclusive rights to a premium live package, bid for by buyers with deep pockets, cost far more than non-exclusive ones",
+    "Exclusive rights cost about the same as non-exclusive rights",
+    "Prices of rights fall when streamers enter the market",
+    "The price depends only on the number of games"
    ],
    "answer": 0,
-   "explanation": "$1,000M ÷ $75M is about 13.3."
+   "explanation": "Exclusivity and competition between wealthy buyers push the price up sharply. The Thursday Night Football deal has been called “the biggest commitment in the sports rights space”."
   },
   {
    "id": "media-and-sponsorship-intro/q4",
    "course": "sport-management",
    "topic": "media-and-sponsorship-intro",
    "source": "practice",
-   "q": "Netflix reportedly pays $5 billion over 10 years for WWE Raw and related content. What is that per year?",
+   "q": "Netflix reportedly pays about $5 billion over ten years for WWE Raw and related content. How does a streamer earn that money back, compared with a TV network?",
    "options": [
-    "$500 million",
-    "$50 million",
-    "$5 million",
-    "$1.5 billion"
+    "Mainly through subscribers, not ad breaks",
+    "Mainly through ad breaks sold during Raw",
+    "By reselling the rights to a cable network",
+    "By charging subscribers extra for every episode"
    ],
    "answer": 0,
-   "explanation": "$5 billion ÷ 10 = $0.5 billion a year, or $500 million."
+   "explanation": "Netflix earns it back through subscribers rather than ad breaks, and gains a direct customer relationship and viewer data. Subscribers pay nothing extra for the premium events."
   },
   {
    "id": "media-and-sponsorship-intro/q5",
@@ -2101,30 +2101,30 @@
    "course": "sport-management",
    "topic": "media-and-sponsorship-intro",
    "source": "practice",
-   "q": "Summit’s sponsors pay $7M (financial), $6M (telecom), $5M (beverage) and $4M (automotive). What is the total sponsorship income?",
+   "q": "Summit’s telecom sponsor wants new subscribers through the Summit app. Which reason for sponsoring sport is this?",
    "options": [
-    "$22M",
-    "$18M",
-    "$24M",
-    "$20M"
+    "Increase sales",
+    "Brand awareness",
+    "Brand or corporate image",
+    "Customer relations through hospitality"
    ],
    "answer": 0,
-   "explanation": "Add the four industries: 7 + 6 + 5 + 4 = 22 million dollars."
+   "explanation": "Wanting new subscribers is about increasing sales. Beverage sponsors typically want brand awareness, automotive sponsors brand image, and financial sponsors customer relations through hospitality."
   },
   {
    "id": "media-and-sponsorship-intro/q7",
    "course": "sport-management",
    "topic": "media-and-sponsorship-intro",
    "source": "practice",
-   "q": "Summit’s telecom sponsor pays $6M and gains 9,000 customers worth $800 each. What is its return on the $6M?",
+   "q": "A good sponsor asks for a quantifiable return. Which is the best example for Summit’s telecom sponsor?",
    "options": [
-    "20%",
-    "120%",
-    "2%",
-    "1.2%"
+    "New customers signed through the Summit app, and the value they bring over the contract",
+    "The number of fans who say they like the sponsor",
+    "How many times the logo appears on the arena wall",
+    "How many games the team won that season"
    ],
    "answer": 0,
-   "explanation": "9,000 × $800 = $7.2M. ($7.2M − $6M) ÷ $6M = 0.20, or 20%."
+   "explanation": "A quantifiable return is measured against the sponsor’s own goal. A telecom sponsor wants customers, so it can compare their value with what it pays. If the value falls below the cost, the return is negative and the sponsor would walk away."
   },
   {
    "id": "media-and-sponsorship-intro/q8",
@@ -2326,60 +2326,60 @@
    "course": "sport-management",
    "topic": "sports-sponsorship",
    "source": "practice",
-   "q": "Summit’s sponsorship assets are the jersey front ($8M), arena naming ($6M), other partners ($5M) and hospitality and digital ($3M). What is the total?",
+   "q": "A sponsor pays to put its logo on the front of a team’s shirt. Which asset on a team’s sponsorship list is this?",
    "options": [
-    "$22M",
-    "$19M",
-    "$24M",
-    "$16M"
+    "Brand visibility on uniforms",
+    "In-stadium identification",
+    "Hospitality",
+    "The right to sell team merchandise"
    ],
    "answer": 0,
-   "explanation": "Add the four assets: 8 + 6 + 5 + 3 = 22 million dollars."
+   "explanation": "The logo on the team’s shirts is brand visibility on uniforms. In-stadium identification covers signage and naming, hospitality is hosting clients and guests, and merchandise is the right to sell items such as jerseys."
   },
   {
    "id": "sports-sponsorship/q6",
    "course": "sport-management",
    "topic": "sports-sponsorship",
    "source": "practice",
-   "q": "The automotive sponsor’s $4M is $3M cash and $1M in-kind. What share is cash?",
+   "q": "A main sponsor gives a team $3M in cash and $1M in vehicles and travel. Why should the team’s finance staff track the cash share separately?",
    "options": [
-    "75%",
-    "25%",
-    "33%",
-    "60%"
+    "In-kind support lowers costs, but it cannot pay for things like player salaries",
+    "In-kind support is worth nothing to a team",
+    "Only cash counts as sponsorship",
+    "Vehicles and travel can never be valued"
    ],
    "answer": 0,
-   "explanation": "Cash is 3 of the 4 million dollars: 3 ÷ 4 = 0.75, or 75%."
+   "explanation": "In-kind support such as flights and vehicles saves the team real money, but it cannot pay a player’s salary. When you compare deals, ask how much is cash and how much is in kind."
   },
   {
    "id": "sports-sponsorship/q7",
    "course": "sport-management",
    "topic": "sports-sponsorship",
    "source": "practice",
-   "q": "Summit loses its $8M jersey sponsor. Total revenue was $76M. What share of revenue is lost, to one decimal place?",
+   "q": "Summit gets a large share of its sponsorship income from one jersey sponsor. Why does it also sell arena naming and smaller partner packages?",
    "options": [
-    "10.5%",
-    "8.0%",
-    "36.4%",
-    "14.0%"
+    "Relying on one sponsor on one asset is risky, so several assets limit the damage if one sponsor leaves",
+    "Arena naming is cheaper to produce than a shirt deal",
+    "League rules require every team to sell at least four assets",
+    "Smaller partners always pay more than a jersey sponsor"
    ],
    "answer": 0,
-   "explanation": "8 ÷ 76 = 0.105, about 10.5%. The 36.4% option is the loss as a share of sponsorship income (8 ÷ 22), not of total revenue."
+   "explanation": "Losing the jersey deal would remove more than a third of Summit’s sponsorship income. One sponsor on one asset carries a lot of weight, so selling several assets spreads the risk."
   },
   {
    "id": "sports-sponsorship/q8",
    "course": "sport-management",
    "topic": "sports-sponsorship",
    "source": "practice",
-   "q": "In Finance Football’s ranking, four clubs have deals worth €70M and Tottenham’s is €45M. About how many times larger is €70M than €45M?",
+   "q": "A ranking of the ten biggest main-shirt sponsorship deals is made up of global football clubs such as Real Madrid, Barcelona and Manchester United. Which idea does it best illustrate?",
    "options": [
-    "1.6 times",
-    "2.5 times",
-    "0.6 times",
-    "25 times"
+    "Disparity: sponsorship money follows audience size and reach, so big clubs earn far more than small ones",
+    "Shirt advertising is allowed in every sport",
+    "Sponsors pay the same for every team in a league",
+    "Cash matters more than in-kind support"
    ],
    "answer": 0,
-   "explanation": "70 ÷ 45 is about 1.56, so roughly 1.6 times."
+   "explanation": "Big teams with big audiences and global reach attract more sponsorship money, and smaller teams must work harder for less. The list also covers club football, where shirt advertising is allowed."
   },
   {
    "id": "sports-sponsorship/c1",
@@ -2611,30 +2611,30 @@
    "course": "sport-management",
    "topic": "sponsorship-f1-activation",
    "source": "practice",
-   "q": "Summit’s telecom sponsor pays a $6M fee and activates at a 3:1 ratio. What is the total cost to the sponsor?",
+   "q": "Summit has financial, telecom, beverage and automotive sponsors but no technology sponsor. Following the Oracle and Red Bull example, what would a technology sponsor need to show?",
    "options": [
-    "$24M",
-    "$18M",
-    "$36M",
-    "$12M"
+    "How its product genuinely helps the team, as Oracle’s cloud services help Red Bull with simulations and data",
+    "A larger logo than the other sponsors",
+    "That it has never sponsored another team",
+    "A promise to pay the full rights fee up front"
    ],
    "answer": 0,
-   "explanation": "Activation is 3 × $6M = $18M. Add the $6M fee: $24M."
+   "explanation": "A good title sponsor is a company whose product the team can really use. Oracle’s cloud services cut the cost of simulations and improve data analysis for Red Bull, so the partnership benefits both sides."
   },
   {
    "id": "sponsorship-f1-activation/q11",
    "course": "sport-management",
    "topic": "sponsorship-f1-activation",
    "source": "practice",
-   "q": "The sponsor spends $6M on rights and $6M on activation, and gains 9,000 customers worth $800 each. What is its return?",
+   "q": "A sponsor spends as much on activation as on its rights fee but wins no extra customers. What happens to its return, and what does that show?",
    "options": [
-    "−40%",
-    "+20%",
-    "−20%",
-    "+60%"
+    "The return turns negative: activation only pays if it brings more results than it costs",
+    "The return rises, because activation always adds value",
+    "The return is unchanged, because activation is not a cost",
+    "The return is the same as with no activation"
    ],
    "answer": 0,
-   "explanation": "Value is 9,000 × $800 = $7.2M against a cost of $12M. (7.2 − 12) ÷ 12 = −40%. Activation must bring more customers to pay back."
+   "explanation": "Activation doubles the sponsor’s cost with no extra customers, so the value gained falls below the cost and the return is negative. Activation only pays if it brings more results than it costs, which is why sponsorship must be measured."
   },
   {
    "id": "sponsorship-f1-activation/c1",
