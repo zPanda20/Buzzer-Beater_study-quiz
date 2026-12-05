@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T14:27:14.040Z",
+ "generatedAt": "2026-12-05T12:37:09.621Z",
  "courses": [
   {
    "id": "accounting",
@@ -8800,6 +8800,606 @@
    ],
    "answer": 3,
    "explanation": "Customers pay for access during a period, and the hardware comes with it. That ties income to whether people keep finding it useful."
+  },
+  {
+   "id": "why-market-research/exam-m1",
+   "course": "market-research",
+   "topic": "why-market-research",
+   "source": "exam",
+   "q": "A manager receives a statistically significant result and asks whether it matters for a business decision. What distinguishes statistical significance from managerial significance?",
+   "options": [
+    "Effect size is irrelevant to business decisions.",
+    "Any statistically significant result is profitable.",
+    "Managerial significance is the p-value.",
+    "Statistical evidence and practical business value are separate considerations."
+   ],
+   "answer": 3,
+   "explanation": "Statistical significance says the result is unlikely to be pure chance. Managerial significance asks whether the effect is big enough, and worth its cost, to change a decision. A result can pass the first test and fail the second."
+  },
+  {
+   "id": "why-market-research/exam-m2",
+   "course": "market-research",
+   "topic": "why-market-research",
+   "source": "exam",
+   "q": "A researcher fails to detect a statistically significant improvement in customer satisfaction following a new service initiative, although the initiative genuinely improves satisfaction. What type of error has occurred?",
+   "options": [
+    "A Type II error.",
+    "A Type I error.",
+    "No statistical decision error.",
+    "A measurement error."
+   ],
+   "answer": 0,
+   "explanation": "A Type II error is a missed real effect: the test says \"nothing found\" when something is there. A Type I error is the opposite, a false alarm where a result looks significant but there is no real effect."
+  },
+  {
+   "id": "questionnaire-design/exam-m3",
+   "course": "market-research",
+   "topic": "questionnaire-design",
+   "source": "exam",
+   "q": "During a customer interview, a researcher asks “Why was our excellent service so helpful?” What is the main problem with this wording?",
+   "options": [
+    "The wording assumes the participant evaluated the service positively.",
+    "Open-ended wording prevents the question from influencing the response.",
+    "The question is neutral because the participant can disagree.",
+    "The problem is that interview questions cannot ask about service experiences."
+   ],
+   "answer": 0,
+   "explanation": "The words \"excellent\" and \"so helpful\" are built into the question, so it pushes the participant toward a positive answer. A neutral version would simply ask how they found the service."
+  },
+  {
+   "id": "why-market-research/exam-m4",
+   "course": "market-research",
+   "topic": "why-market-research",
+   "source": "exam",
+   "q": "A proposed service change improves average satisfaction by 0.1 points but would be expensive to implement. What additional information is needed to assess whether rollout is worthwhile?",
+   "options": [
+    "Only the number of respondents who completed the study.",
+    "Only whether the estimated change is positive.",
+    "The uncertainty of the effect, implementation costs and practical value.",
+    "Only whether the p-value is below .05."
+   ],
+   "answer": 2,
+   "explanation": "A rollout decision needs three things: how precise the estimate is, what the change costs, and whether the gain is worth having in practice. A positive sign or a small p-value alone says nothing about cost or value."
+  },
+  {
+   "id": "sampling/exam-m5",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "Two studies use comparable sampling designs and have similar variability in their measurements, but one has a larger sample. What is generally expected of the larger study?",
+   "options": [
+    "Greater validity of the measure regardless of its design.",
+    "A larger underlying population effect.",
+    "Elimination of selection bias regardless of recruitment.",
+    "Generally smaller standard errors for comparable estimates."
+   ],
+   "answer": 3,
+   "explanation": "More respondents make an estimate more precise, which means a smaller standard error. A bigger sample does not change the true effect, fix a poorly designed measure, or remove bias that comes from who was recruited."
+  },
+  {
+   "id": "quantitative-overview/exam-m6",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher observes the following values: 2, 3, 5, 7, 10. If the highest value increases from 10 to 100, what happens to the median and the mean?",
+   "options": [
+    "Both increase.",
+    "The mean increases, while the median remains unchanged.",
+    "The median increases, while the mean remains unchanged.",
+    "Both remain unchanged."
+   ],
+   "answer": 1,
+   "explanation": "The median is the middle value (5) and only depends on position, so one extreme value does not move it. The mean uses every value, so a very large one pulls it up. That is why the median is safer when there are outliers."
+  },
+  {
+   "id": "sampling/exam-m7",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "An advertising experiment randomly assigns participants to conditions, but recruits them from a narrow customer group. Which limitation remains when applying the findings to a broader market?",
+   "options": [
+    "Random assignment ensures that the recruited sample represents all customers.",
+    "A narrow sample means participants could not have been randomly assigned.",
+    "The effect may not generalize to the broader target population.",
+    "Random assignment removes the need to define a target population."
+   ],
+   "answer": 2,
+   "explanation": "Random assignment protects the comparison between conditions (internal validity). It does not make a narrow group look like the whole market, so the result may not carry over to other customers."
+  },
+  {
+   "id": "sampling/exam-m8",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "A convenience sample overrepresents highly engaged customers, but an association in the data is statistically significant. What important limitation remains?",
+   "options": [
+    "The small p-value means the recruitment procedure no longer matters.",
+    "The result must be discarded because convenience samples cannot contain associations.",
+    "The significance test corrects the overrepresentation of engaged customers.",
+    "The finding may not generalize to the intended customer population."
+   ],
+   "answer": 3,
+   "explanation": "A significance test only handles chance variation. It cannot repair a sample that over-represents one kind of customer, so the finding may only hold for highly engaged customers."
+  },
+  {
+   "id": "research-question-proposal/exam-m9",
+   "course": "market-research",
+   "topic": "research-question-proposal",
+   "source": "exam",
+   "q": "A researcher wants to distinguish a question about the effect of an intervention from a descriptive question. Which proposed research question is causal?",
+   "options": [
+    "Does showing a free-delivery offer increase purchase intention?",
+    "What was the category’s revenue last year?",
+    "What proportion of customers know the brand?",
+    "How many stores does the competitor have?"
+   ],
+   "answer": 0,
+   "explanation": "A causal question asks whether changing one thing (showing the offer) changes an outcome (purchase intention). The other three just ask for a number or a share that already exists, which makes them descriptive."
+  },
+  {
+   "id": "literature-review/exam-m10",
+   "course": "market-research",
+   "topic": "literature-review",
+   "source": "exam",
+   "q": "A research report uses findings developed with AI assistance. What information should be disclosed so readers can understand the role of AI and human checking?",
+   "options": [
+    "Only the final output, because human review makes disclosure unnecessary.",
+    "Only the researcher’s conclusion, because the analytical process is irrelevant.",
+    "The task performed by AI, relevant tool information and how outputs were checked.",
+    "Only the tool name, without explaining how it was used."
+   ],
+   "answer": 2,
+   "explanation": "Readers need to know what the AI was asked to do, which tool was used and how a person verified the output. A tool name alone, or only the final result, hides how much of the work the AI did."
+  },
+  {
+   "id": "literature-review/exam-m11",
+   "course": "market-research",
+   "topic": "literature-review",
+   "source": "exam",
+   "q": "A researcher cites several academic studies throughout a research proposal but includes only the most important studies in the reference list. What is the methodological problem?",
+   "options": [
+    "All sources cited in the text should be included in the reference list.",
+    "Only directly quoted studies should appear in the reference list.",
+    "References should only include peer-reviewed journal articles.",
+    "Sources cited more than once should be excluded from the reference list."
+   ],
+   "answer": 0,
+   "explanation": "Every source cited in the text must appear in the reference list, so a reader can find it. Leaving some out makes the work harder to check and can look like hiding sources."
+  },
+  {
+   "id": "sampling/exam-m12",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "A researcher uses purposive sampling to recruit people for a study. On what basis should participants be selected in this approach?",
+   "options": [
+    "The same answer as the researcher.",
+    "Experiences relevant to the research question.",
+    "A guaranteed population distribution.",
+    "The highest values on all variables."
+   ],
+   "answer": 1,
+   "explanation": "Purposive sampling picks people on purpose because they have the experience or knowledge the research question needs. It does not aim to mirror the population."
+  },
+  {
+   "id": "literature-review/exam-m13",
+   "course": "market-research",
+   "topic": "literature-review",
+   "source": "exam",
+   "q": "A researcher asks an AI tool to summarize a journal article for a literature review. What should the researcher do before using the summary?",
+   "options": [
+    "Delete the article.",
+    "Assume fluent text is accurate.",
+    "Cite the AI summary as the original article.",
+    "Verify the summary against the original source."
+   ],
+   "answer": 3,
+   "explanation": "AI summaries can sound confident and still be wrong or incomplete. Check the summary against the original article, and cite the article itself, not the AI output."
+  },
+  {
+   "id": "questionnaire-design/exam-m14",
+   "course": "market-research",
+   "topic": "questionnaire-design",
+   "source": "exam",
+   "q": "A researcher wants to measure brand image using a semantic differential scale. Which pair of response anchors is appropriate for this format?",
+   "options": [
+    "Yes – No.",
+    "Unattractive – Attractive.",
+    "Strongly disagree – Strongly agree.",
+    "Never – Always."
+   ],
+   "answer": 1,
+   "explanation": "A semantic differential scale puts two opposite adjectives at either end (unattractive to attractive) and the respondent marks a point between them. Strongly disagree to strongly agree is a Likert scale."
+  },
+  {
+   "id": "questionnaire-design/exam-m15",
+   "course": "market-research",
+   "topic": "questionnaire-design",
+   "source": "exam",
+   "q": "A researcher classifies a numerical variable according to its level of measurement. Which property distinguishes a ratio scale from scales without a meaningful zero?",
+   "options": [
+    "Categories without an inherent order.",
+    "Ordered categories with unequal intervals.",
+    "Equal intervals between values without a meaningful zero point.",
+    "Equal intervals between values and a meaningful zero point."
+   ],
+   "answer": 3,
+   "explanation": "Both interval and ratio scales have equal steps. Only a ratio scale also has a true zero meaning \"none of it\" (such as sales or age), which allows statements like \"twice as much\"."
+  },
+  {
+   "id": "measurement-validity/exam-m16",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "A brand trust scale gives consistent results, but its items mainly capture how familiar customers are with the brand. Which measurement quality is most directly in question?",
+   "options": [
+    "The file type.",
+    "Validity.",
+    "Random assignment.",
+    "The number of references."
+   ],
+   "answer": 1,
+   "explanation": "The scale is reliable (consistent) but it measures familiarity instead of trust, so it is not measuring the intended concept. That is a validity problem."
+  },
+  {
+   "id": "sampling/exam-m17",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "A researcher wants a probability sampling design with known, nonzero inclusion probabilities for population members. Which listed technique fits this requirement?",
+   "options": [
+    "Snowball sampling.",
+    "Convenience sampling.",
+    "Quota sampling.",
+    "Stratified random sampling."
+   ],
+   "answer": 3,
+   "explanation": "Stratified random sampling splits the population into groups and draws at random inside each one, so every member has a known chance of selection. Snowball, convenience and quota sampling are non-probability methods."
+  },
+  {
+   "id": "research-question-proposal/exam-m18",
+   "course": "market-research",
+   "topic": "research-question-proposal",
+   "source": "exam",
+   "q": "A student proposes the research question “How can a brand succeed internationally?” What is the main limitation of this question as currently written?",
+   "options": [
+    "It is too broad without an outcome and scope.",
+    "It has an exact measurable outcome already.",
+    "It is a statistical result.",
+    "It specifies a complete sampling plan."
+   ],
+   "answer": 0,
+   "explanation": "The question does not say what \"succeed\" means, which brands, which markets or what period. A good research question names an outcome and a scope so it can be answered with data."
+  },
+  {
+   "id": "questionnaire-design/exam-m19",
+   "course": "market-research",
+   "topic": "questionnaire-design",
+   "source": "exam",
+   "q": "A hotel survey asks guests to rate a service that some guests never used. Why should the researcher consider including a “not applicable” response?",
+   "options": [
+    "It automatically improves representativeness.",
+    "Some respondents did not use the service.",
+    "It guarantees equal group sizes.",
+    "It forces everyone to rate the service."
+   ],
+   "answer": 1,
+   "explanation": "Guests who never used the service cannot honestly rate it. Without a \"not applicable\" choice they skip the question or guess, which adds bad data."
+  },
+  {
+   "id": "sampling/exam-m20",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "A researcher plans to offer an incentive for completing a survey. Which approach respects voluntary participation and avoids rewarding particular answers?",
+   "options": [
+    "Offering substantial financial rewards regardless of the research context.",
+    "Withholding information about the conditions for receiving the incentive.",
+    "Offering higher rewards to respondents who provide positive feedback.",
+    "Offering a reasonable incentive while ensuring that participation remains voluntary."
+   ],
+   "answer": 3,
+   "explanation": "An incentive should be modest, clearly explained and paid for taking part, not for what is said. Large rewards can pressure people, and paying for positive answers biases the results."
+  },
+  {
+   "id": "measurement-validity/exam-m21",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "A trust measure produces consistent scores, but its questions omit an important part of the concept of trust. Which measurement quality needs particular attention?",
+   "options": [
+    "Test-retest reliability.",
+    "Sampling precision.",
+    "Statistical significance.",
+    "Content validity."
+   ],
+   "answer": 3,
+   "explanation": "Content validity asks whether the items cover the whole concept. Leaving out an important part of trust is a content validity gap, even if the scores are stable over time."
+  },
+  {
+   "id": "quantitative-overview/exam-m22",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher collects 300 survey responses. Some respondents have missing values for several questionnaire items. What is the most methodologically appropriate approach before conducting statistical analysis?",
+   "options": [
+    "Replace all missing values with the mean of the corresponding variable.",
+    "Retain all respondents and replace missing values with zero to preserve the original sample size.",
+    "Delete all respondents with missing values to ensure data quality.",
+    "Examine the extent and pattern of missing values, select an appropriate treatment, and justify the decision."
+   ],
+   "answer": 3,
+   "explanation": "First find out how much is missing and whether there is a pattern, then choose a treatment and explain why. Blanket fixes such as filling in zeros or the mean, or deleting everyone with a gap, can distort the results."
+  },
+  {
+   "id": "literature-review/exam-m23",
+   "course": "market-research",
+   "topic": "literature-review",
+   "source": "exam",
+   "q": "An AI tool suggests a plausible journal article, but the researcher cannot locate it in reliable sources. What should the researcher do before citing it?",
+   "options": [
+    "Use the claimed findings but omit the reference from the bibliography.",
+    "Cite the AI output as if it were the journal article.",
+    "Verify the source independently and exclude it if it cannot be verified.",
+    "Retain the reference if its title closely matches the research topic."
+   ],
+   "answer": 2,
+   "explanation": "AI tools sometimes invent references that look real. If the source cannot be found in a reliable database, leave it out. A believable title is not evidence that the article exists."
+  },
+  {
+   "id": "why-market-research/exam-m24",
+   "course": "market-research",
+   "topic": "why-market-research",
+   "source": "exam",
+   "q": "A statistical test is not significant at the prespecified threshold. Which conclusion is justified without claiming more than the evidence supports?",
+   "options": [
+    "The null has been proved true.",
+    "No further evidence could change the conclusion.",
+    "The data do not provide sufficient evidence against the null at the chosen threshold.",
+    "The effect must be exactly zero."
+   ],
+   "answer": 2,
+   "explanation": "A non-significant result means the data are not strong enough to reject the null. It does not prove the null, and it does not show the effect is zero. It may just mean the study could not detect it."
+  },
+  {
+   "id": "measurement-validity/exam-m25",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "Two researchers independently evaluate customer behaviour using their personal judgment, without standardized coding criteria. Which measurement quality is most directly compromised by this procedure?",
+   "options": [
+    "Objectivity.",
+    "Criterion validity.",
+    "Test-retest reliability.",
+    "Content validity."
+   ],
+   "answer": 0,
+   "explanation": "Objectivity means the result does not depend on who does the measuring. With no shared coding rules, each researcher’s own judgment shapes the result, so objectivity suffers first."
+  },
+  {
+   "id": "sampling/exam-m26",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "A researcher compares customer satisfaction scores from two samples with substantially different demographic characteristics. What is a key limitation of interpreting the difference between their scores?",
+   "options": [
+    "Both samples are representative because their sizes are similar.",
+    "Differences in sample composition may influence the observed results.",
+    "The observed difference can be attributed to satisfaction alone.",
+    "The comparison establishes a causal relationship."
+   ],
+   "answer": 1,
+   "explanation": "If the two groups differ in age, income or other traits, those differences can explain part of the score gap. Similar sample sizes do not make samples representative, and a comparison like this does not prove cause."
+  },
+  {
+   "id": "quantitative-overview/exam-m27",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher estimates a population mean difference of 0.5, with a 95% confidence interval from 0.2 to 0.8. Which statement about this interval is correct?",
+   "options": [
+    "Every individual has a difference between 0.2 and 0.8.",
+    "The interval excludes zero.",
+    "The null value zero is inside the interval.",
+    "The chance that the fixed parameter changes is 95%."
+   ],
+   "answer": 1,
+   "explanation": "The interval runs from 0.2 to 0.8, so zero is not in it. That means \"no difference\" is not a plausible value at the 95% level. The interval is about the population average, not about each individual."
+  },
+  {
+   "id": "measurement-validity/exam-m28",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "A questionnaire contains a leading question that consistently encourages respondents to provide more positive evaluations. What type of measurement error does this represent?",
+   "options": [
+    "Random error.",
+    "Sampling error.",
+    "Non-response error.",
+    "Systematic error."
+   ],
+   "answer": 3,
+   "explanation": "A leading question pushes answers the same way every time, which is a systematic error (bias). Random error scatters in both directions and tends to cancel out."
+  },
+  {
+   "id": "methodology-paradigms/exam-m29",
+   "course": "market-research",
+   "topic": "methodology-paradigms",
+   "source": "exam",
+   "q": "A researcher plans to conduct interviews first and then a survey with a larger sample. Which reason best justifies using the two methods in this sequence?",
+   "options": [
+    "Use interview findings as precise estimates of population percentages.",
+    "Use interview insights to develop relevant survey measures.",
+    "Ensure that survey respondents give the same answers as interviewees.",
+    "Replace survey pretesting with the interview phase."
+   ],
+   "answer": 1,
+   "explanation": "In an exploratory-then-quantitative design, interviews reveal how people think and what words they use. Those insights shape better survey questions, which the larger sample then measures."
+  },
+  {
+   "id": "quantitative-overview/exam-m30",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A simple regression predicts purchase intention using the equation predicted intention = 1.20 + 0.65 × satisfaction. What is the predicted intention when satisfaction equals 4?",
+   "options": [
+    "1.85.",
+    "3.80.",
+    "4.65.",
+    "5.20."
+   ],
+   "answer": 1,
+   "explanation": "Put satisfaction = 4 into the equation: 1.20 + 0.65 × 4 = 1.20 + 2.60 = 3.80."
+  },
+  {
+   "id": "quantitative-overview/exam-m31",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A regression model uses satisfaction to predict purchase intention. What does the outcome variable represent in a regression analysis?",
+   "options": [
+    "A participant’s consent form.",
+    "The variable being predicted.",
+    "The reference manager.",
+    "The list of citations."
+   ],
+   "answer": 1,
+   "explanation": "The outcome (dependent) variable is what the model tries to predict, here purchase intention. The variable used to predict it, satisfaction, is the predictor."
+  },
+  {
+   "id": "sampling/exam-m32",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "A study aims to understand all customers who purchased from a retailer during the previous year. What does the population refer to?",
+   "options": [
+    "Only participants already interviewed.",
+    "The entire group of interest.",
+    "A single sample statistic.",
+    "One level of an independent variable."
+   ],
+   "answer": 1,
+   "explanation": "The population is the whole group the study wants to learn about, here all customers who bought during the year. A sample is the smaller part of it that is actually studied."
+  },
+  {
+   "id": "research-question-proposal/exam-m33",
+   "course": "market-research",
+   "topic": "research-question-proposal",
+   "source": "exam",
+   "q": "A research proposal specifies the objectives of a planned customer study. What should a research objective identify?",
+   "options": [
+    "The information the study needs to obtain.",
+    "The name of the software used.",
+    "The final conclusion before data collection.",
+    "A list of all respondents."
+   ],
+   "answer": 0,
+   "explanation": "A research objective states what information the study has to produce to help the decision. It is set before data collection, so it cannot contain the conclusion."
+  },
+  {
+   "id": "methodology-paradigms/exam-m34",
+   "course": "market-research",
+   "topic": "methodology-paradigms",
+   "source": "exam",
+   "q": "A company wants to compare satisfaction scores across customer groups using numerical measurements. Which research approach is most appropriate?",
+   "options": [
+    "Quantitative research.",
+    "A narrative without observations.",
+    "A literature reference list alone.",
+    "A single open-ended interview alone."
+   ],
+   "answer": 0,
+   "explanation": "Comparing numerical scores across groups is what quantitative research does. Interviews and narratives give depth about experiences but not comparable numbers."
+  },
+  {
+   "id": "why-market-research/exam-m35",
+   "course": "market-research",
+   "topic": "why-market-research",
+   "source": "exam",
+   "q": "Before conducting a statistical test, a researcher specifies a null hypothesis. What role does this hypothesis usually play?",
+   "options": [
+    "Proving the alternative hypothesis true.",
+    "Establishing that the research question is irrelevant.",
+    "Replacing data collection.",
+    "Specifying a reference claim such as no difference."
+   ],
+   "answer": 3,
+   "explanation": "The null hypothesis is the starting claim the test is run against, usually \"no difference\" or \"no effect\". The data are then used to judge how well they fit that claim."
+  },
+  {
+   "id": "literature-review/exam-m36",
+   "course": "market-research",
+   "topic": "literature-review",
+   "source": "exam",
+   "q": "A researcher reviews previous studies before designing a new project. Which description best captures what a literature review should provide?",
+   "options": [
+    "A collection of unrelated quotations.",
+    "A critical synthesis of relevant knowledge.",
+    "A substitute for a research question.",
+    "A list of invented references."
+   ],
+   "answer": 1,
+   "explanation": "A literature review pulls together what is already known, weighs it critically and shows the gap the new study fills. It is not a list of quotes and it does not replace the research question."
+  },
+  {
+   "id": "why-market-research/exam-m37",
+   "course": "market-research",
+   "topic": "why-market-research",
+   "source": "exam",
+   "q": "A company is deciding whether to launch a new service and commissions a market research study. What is the main purpose of this research?",
+   "options": [
+    "Replace every managerial decision.",
+    "Support decisions with systematic evidence.",
+    "Guarantee a successful launch.",
+    "Eliminate all uncertainty."
+   ],
+   "answer": 1,
+   "explanation": "Market research gives managers organized evidence so the decision is better informed. It cannot remove uncertainty, guarantee success or make the decision for them."
+  },
+  {
+   "id": "why-market-research/exam-m38",
+   "course": "market-research",
+   "topic": "why-market-research",
+   "source": "exam",
+   "q": "A researcher uses a statistical test to evaluate a claim about a population. Which statement correctly describes the basis for calculating the p-value?",
+   "options": [
+    "The assumption that sampling has no variation.",
+    "The specified null hypothesis and the assumptions of the statistical model.",
+    "A guarantee that the effect is practically important.",
+    "The assumption that the alternative is certainly true."
+   ],
+   "answer": 1,
+   "explanation": "The p-value is worked out by assuming the null hypothesis and the statistical model are true, then asking how surprising the data would be. It says nothing about practical importance."
+  },
+  {
+   "id": "methodology-paradigms/exam-m39",
+   "course": "market-research",
+   "topic": "methodology-paradigms",
+   "source": "exam",
+   "q": "A researcher wants customers to explain their personal experiences in detail and in their own words. Which method is most suitable?",
+   "options": [
+    "In-depth interviews.",
+    "A histogram alone.",
+    "A p-value alone.",
+    "A table of national sales totals."
+   ],
+   "answer": 0,
+   "explanation": "In-depth interviews let people describe their experiences at length in their own words. A histogram, p-value or sales table gives numbers, not personal explanations."
+  },
+  {
+   "id": "literature-review/exam-m40",
+   "course": "market-research",
+   "topic": "literature-review",
+   "source": "exam",
+   "q": "A student is asked to use APA style when preparing a research report. What does APA style provide for citations and references?",
+   "options": [
+    "A statistical method for analysing quantitative data.",
+    "A standardized system for citing and referencing sources in academic writing.",
+    "A method for evaluating journal quality.",
+    "A technique for conducting systematic literature reviews."
+   ],
+   "answer": 1,
+   "explanation": "APA is a formatting standard: one agreed way to cite sources in the text and list them at the end. It is not a statistical method or a way to judge journals."
   }
  ]
 }
