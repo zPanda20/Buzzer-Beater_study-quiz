@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T12:37:09.621Z",
+ "generatedAt": "2026-12-07T14:12:32.804Z",
  "courses": [
   {
    "id": "accounting",
@@ -9400,6 +9400,921 @@
    ],
    "answer": 1,
    "explanation": "APA is a formatting standard: one agreed way to cite sources in the text and list them at the end. It is not a statistical method or a way to judge journals."
+  },
+  {
+   "id": "measurement-validity/exam-m41",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "A researcher measures customer satisfaction using a scale that consistently produces similar results but actually captures customer loyalty. Which statement is correct?",
+   "options": [
+    "The scale is reliable but lacks validity for the intended construct.",
+    "The scale is valid but lacks reliability for the intended construct.",
+    "The scale is both reliable and valid for measuring customer satisfaction.",
+    "The scale is neither reliable nor valid because it captures loyalty."
+   ],
+   "answer": 0,
+   "explanation": "Similar results every time means the scale is reliable. But it captures loyalty, not satisfaction, so it does not measure the intended concept and lacks validity. A scale can be consistent and still measure the wrong thing."
+  },
+  {
+   "id": "quantitative-overview/exam-m42",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher removes participant names from interview transcripts before using an AI tool. Why should the researcher still review the transcripts for privacy risks?",
+   "options": [
+    "Removing names makes the transcripts unusable for any kind of analysis.",
+    "AI tools only accept transcripts that still contain participant names.",
+    "Anonymized transcripts are exempt from ethical review.",
+    "Other contextual details can still identify participants."
+   ],
+   "answer": 3,
+   "explanation": "Names are only one kind of identifier. Locations, jobs or unusual experiences mentioned in an interview can still point to a person, so the researcher checks the whole transcript before it goes into an AI tool."
+  },
+  {
+   "id": "questionnaire-design/exam-m43",
+   "course": "market-research",
+   "topic": "questionnaire-design",
+   "source": "exam",
+   "q": "A questionnaire asks how many purchases a customer made and offers the categories “0–5” and “5–10”. Why are these response options problematic?",
+   "options": [
+    "The categories are too narrow to capture any purchase counts.",
+    "A respondent with zero purchases fits neither category.",
+    "A respondent with exactly five purchases fits both categories.",
+    "Numerical categories should never be used in a questionnaire."
+   ],
+   "answer": 2,
+   "explanation": "Response categories must not overlap (mutually exclusive). Someone with exactly five purchases could tick either box, so their answer is ambiguous. Non-overlapping ranges such as 0–4 and 5–10 fix this."
+  },
+  {
+   "id": "measurement-validity/exam-m44",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "A researcher wants to measure brand attachment using several questionnaire items. Which statement correctly describes the measurement process?",
+   "options": [
+    "Brand attachment is a manifest variable, while individual item responses are latent variables used to measure it.",
+    "Brand attachment is a latent variable, while individual item responses are manifest variables used to measure it.",
+    "Brand attachment and the individual item responses are both manifest variables that can be observed directly.",
+    "Brand attachment can be observed directly, so no questionnaire items are needed to measure it."
+   ],
+   "answer": 1,
+   "explanation": "A latent variable is a concept you cannot see directly, such as attachment. You measure it through several questionnaire items, and each item response is a manifest (observed) variable."
+  },
+  {
+   "id": "questionnaire-design/exam-m45",
+   "course": "market-research",
+   "topic": "questionnaire-design",
+   "source": "exam",
+   "q": "A questionnaire begins with sensitive personal questions, followed by complex measurement scales, screening questions and an introduction. What is the most appropriate methodological improvement?",
+   "options": [
+    "Place the introduction and screening questions first, begin with easy questions, and move sensitive questions towards the end.",
+    "Keep the sensitive questions first, because respondents are most attentive at the start.",
+    "Move the screening questions to the end so that every respondent completes the full questionnaire.",
+    "Put the complex measurement scales first, then the sensitive questions, and place the introduction last."
+   ],
+   "answer": 0,
+   "explanation": "A good flow starts with the introduction, then screening questions to remove people who do not qualify, then easy questions to build comfort. Sensitive questions go near the end so people do not drop out early."
+  },
+  {
+   "id": "why-market-research/exam-m46",
+   "course": "market-research",
+   "topic": "why-market-research",
+   "source": "exam",
+   "q": "A researcher conducts a two-sided test of a zero mean difference at a significance level of .05. The corresponding 95% confidence interval excludes zero. Using the same statistical method, what does this imply about the p-value?",
+   "options": [
+    "It is above .05.",
+    "It is exactly .05.",
+    "It cannot be determined from the confidence interval.",
+    "It is below .05."
+   ],
+   "answer": 3,
+   "explanation": "For the same two-sided test, a 95% confidence interval that excludes zero and a p-value below .05 say the same thing. If zero were inside the interval, p would be above .05."
+  },
+  {
+   "id": "quantitative-overview/exam-m47",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "Two groups of sports fans have the same mean satisfaction score but different standard deviations. What can the researcher conclude?",
+   "options": [
+    "The group with the higher standard deviation has the higher true mean satisfaction.",
+    "The two groups must have identical distributions of satisfaction scores.",
+    "The group with the higher standard deviation has more heterogeneous satisfaction scores.",
+    "The difference in standard deviations proves that the groups differ significantly."
+   ],
+   "answer": 2,
+   "explanation": "Standard deviation measures spread. With equal means, the group with the larger standard deviation has scores that are more spread out, so its fans are more varied. Equal means do not make the distributions identical."
+  },
+  {
+   "id": "literature-review/exam-m48",
+   "course": "market-research",
+   "topic": "literature-review",
+   "source": "exam",
+   "q": "A student imports a journal article into Zotero before citing it in a proposal. What should be checked before relying on the imported reference?",
+   "options": [
+    "Whether the article is stored in the Zotero library.",
+    "The accuracy of its metadata.",
+    "The number of other researchers who have cited the article.",
+    "Whether the article is available as a PDF."
+   ],
+   "answer": 1,
+   "explanation": "Zotero imports details automatically and sometimes gets them wrong. Before citing, check the authors, title, year, journal and DOI so the reference is accurate."
+  },
+  {
+   "id": "quantitative-overview/exam-m49",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "Before a survey begins, participants need enough information to decide whether to take part. Which practice best supports informed participation?",
+   "options": [
+    "Explain the study and the data collected.",
+    "Disclose only the survey title, to avoid influencing the answers.",
+    "Withhold the study’s purpose until the survey is completed.",
+    "Tell participants which answers the researcher expects."
+   ],
+   "answer": 0,
+   "explanation": "Informed participation means people know what the study is about and what data will be collected before they agree. Hiding the purpose or steering answers undermines both consent and data quality."
+  },
+  {
+   "id": "sampling/exam-m50",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "A researcher compares methods for recruiting participants. Which listed technique is non-probability sampling rather than a probability sampling approach?",
+   "options": [
+    "Simple random sampling.",
+    "Stratified random sampling.",
+    "Cluster sampling.",
+    "Purposive sampling."
+   ],
+   "answer": 3,
+   "explanation": "Purposive sampling means the researcher deliberately chooses participants who fit the study. Without a random, probability-based procedure it is non-probability sampling. The other three use random selection."
+  },
+  {
+   "id": "quantitative-overview/exam-m51",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A survey records each respondent’s preferred brand, without ranking the brands. Which measure identifies the brand selected most frequently?",
+   "options": [
+    "Mean.",
+    "Median.",
+    "Mode.",
+    "Standard deviation."
+   ],
+   "answer": 2,
+   "explanation": "Preferred brand is a nominal variable, so the brands have no order and cannot be averaged. The mode, the most frequent category, is the right measure."
+  },
+  {
+   "id": "methodology-paradigms/exam-m52",
+   "course": "market-research",
+   "topic": "methodology-paradigms",
+   "source": "exam",
+   "q": "A hotel manager knows that some guests find check-in stressful but does not yet understand their reasons. Which initial research step is most suitable?",
+   "options": [
+    "Run a large survey that tests a fixed hypothesis about waiting time.",
+    "Conduct open-ended interviews about their experiences.",
+    "Compare average satisfaction across guest groups with a t-test.",
+    "Fit a regression model predicting check-in stress from guest age."
+   ],
+   "answer": 1,
+   "explanation": "When you do not yet understand why something happens, start with exploratory qualitative research. Open-ended interviews let guests explain the reasons in their own words, which can later shape a survey."
+  },
+  {
+   "id": "why-market-research/exam-m53",
+   "course": "market-research",
+   "topic": "why-market-research",
+   "source": "exam",
+   "q": "A researcher tests a null hypothesis using a two-sided statistical test and obtains p = .04. Which interpretation correctly describes this p-value?",
+   "options": [
+    "Under the null model, the probability of a result at least as extreme is .04.",
+    "The probability that the null hypothesis is true is .04.",
+    "The probability that the alternative hypothesis is false is .04.",
+    "There is a 96% probability that the effect is real."
+   ],
+   "answer": 0,
+   "explanation": "The p-value assumes the null model is true and asks how likely a result at least this extreme would be. It is not the probability that the null (or the alternative) is true."
+  },
+  {
+   "id": "quantitative-overview/exam-m54",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "Two linear regression models are fitted to the same dependent variable using the same dataset. Model A has an R² of .25, while Model B has an R² of .75. What can the researcher conclude?",
+   "options": [
+    "Model B proves that its predictors cause the outcome.",
+    "Model B will predict new data three times better than Model A.",
+    "Every predictor in Model B is statistically significant.",
+    "Model B accounts for a greater proportion of the observed variation in the dependent variable."
+   ],
+   "answer": 3,
+   "explanation": "R² is the share of variation in the outcome that the model accounts for in this dataset: 75% for B against 25% for A. It does not show causation, significance of each predictor, or accuracy on new data."
+  },
+  {
+   "id": "why-market-research/exam-m55",
+   "course": "market-research",
+   "topic": "why-market-research",
+   "source": "exam",
+   "q": "A study reports a statistically significant effect, but the estimated change in customer behaviour is very small. What should a manager assess before acting on it?",
+   "options": [
+    "Only whether the p-value is below .05.",
+    "Only whether the sample size was large.",
+    "The effect size, its uncertainty and its business relevance.",
+    "Only whether the effect is in the expected direction."
+   ],
+   "answer": 2,
+   "explanation": "A significant result can still be too small to matter. A manager needs the size of the effect, how uncertain the estimate is, and whether the change is worth acting on given the cost."
+  },
+  {
+   "id": "measurement-validity/exam-m56",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "A questionnaire uses several items to measure the same construct, such as customer satisfaction. What measurement property does Cronbach’s alpha assess?",
+   "options": [
+    "The validity of the construct being measured.",
+    "The internal consistency of a set of items intended to measure the same construct.",
+    "The size of the difference between two groups.",
+    "The representativeness of the sample."
+   ],
+   "answer": 1,
+   "explanation": "Cronbach’s alpha checks whether items meant to measure the same concept agree with each other. That is internal consistency, a form of reliability, not proof of validity."
+  },
+  {
+   "id": "quantitative-overview/exam-m57",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher calculates a correlation between satisfaction and purchase intention. What kind of relationship does a correlation describe?",
+   "options": [
+    "An association between variables.",
+    "A causal effect of one variable on the other.",
+    "A difference between two group means.",
+    "A guarantee that one variable perfectly predicts the other."
+   ],
+   "answer": 0,
+   "explanation": "A correlation shows that two variables move together, not that one causes the other."
+  },
+  {
+   "id": "quantitative-overview/exam-m58",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher wants to compare mean satisfaction scores from two unrelated groups of customers. Assuming the test conditions are appropriate, which test should be used?",
+   "options": [
+    "Paired-samples t-test.",
+    "Chi-square test of independence.",
+    "Pearson correlation.",
+    "Independent-samples t-test."
+   ],
+   "answer": 3,
+   "explanation": "Two unrelated groups of customers call for an independent-samples t-test. A paired test is for related observations, such as the same people measured twice."
+  },
+  {
+   "id": "measurement-validity/exam-m59",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "A researcher evaluates whether a questionnaire captures the concept it was designed to measure. What does validity refer to in this context?",
+   "options": [
+    "The extent to which a measure gives consistent results when repeated.",
+    "The extent to which a sample represents the target population.",
+    "The extent to which a measure captures the concept it is intended to measure.",
+    "The extent to which a result is unlikely to be due to chance."
+   ],
+   "answer": 2,
+   "explanation": "Validity is about measuring the right concept. Consistency is reliability, representativeness is about the sample, and chance is about significance."
+  },
+  {
+   "id": "measurement-validity/exam-m60",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "Some variables represent concepts measured indirectly, whereas others can be observed directly. Which listed variable is not a latent variable?",
+   "options": [
+    "Brand love.",
+    "Number of products purchased.",
+    "Customer satisfaction.",
+    "Perceived service quality."
+   ],
+   "answer": 1,
+   "explanation": "Purchases can be counted directly, so the number of products purchased is a manifest variable. Brand love, satisfaction and perceived quality are latent: they can only be inferred from several indicators."
+  },
+  {
+   "id": "quantitative-overview/exam-m61",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher reports both the mean and the standard deviation of customers’ monthly spending. What aspect of the data does the standard deviation measure?",
+   "options": [
+    "The dispersion of individual observations around their mean.",
+    "The precision of the sample mean as an estimate of the population mean.",
+    "The most frequently occurring value in the data.",
+    "The strength of the association between spending and satisfaction."
+   ],
+   "answer": 0,
+   "explanation": "Standard deviation shows how spread out individual values are around their mean. The precision of the mean is the standard error."
+  },
+  {
+   "id": "quantitative-overview/exam-m62",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "An experiment presents customers with different advertisements and then measures purchase intention. What does the term dependent variable refer to?",
+   "options": [
+    "The manipulated advertisement.",
+    "The group of customers who were recruited.",
+    "A variable that is held constant across conditions.",
+    "The measured outcome."
+   ],
+   "answer": 3,
+   "explanation": "The dependent variable is the outcome you measure, here purchase intention. The advertisement the researcher changes is the independent variable."
+  },
+  {
+   "id": "quantitative-overview/exam-m63",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher needs to represent membership in one of two categories in a quantitative dataset. Which description correctly defines a dummy variable?",
+   "options": [
+    "A continuous variable that has a true zero and equal intervals.",
+    "A placeholder variable that is left out of the analysis.",
+    "A binary variable coded as 0 or 1 to indicate the absence or presence of a characteristic or condition.",
+    "A variable that measures a latent concept through several indicators."
+   ],
+   "answer": 2,
+   "explanation": "A dummy variable turns a two-category characteristic into numbers, for example 0 = non-member and 1 = member, so it can be used in a regression."
+  },
+  {
+   "id": "why-market-research/exam-m64",
+   "course": "market-research",
+   "topic": "why-market-research",
+   "source": "exam",
+   "q": "A statistical test evaluates a specified null hypothesis. Which option defines a p-value in relation to that null model?",
+   "options": [
+    "Probability that the null hypothesis is true, given the result observed.",
+    "Probability of obtaining a result at least as extreme as observed, under the null model.",
+    "Probability that the same result would be replicated in a new sample.",
+    "Probability of making a Type I error whenever the test is run."
+   ],
+   "answer": 1,
+   "explanation": "The p-value is calculated by assuming the null model holds, then asking how likely a result at least as extreme as the one observed would be. It is not the probability that the null is true."
+  },
+  {
+   "id": "quantitative-overview/exam-m65",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher wants to record a customer interview. Why must informed permission be obtained before recording?",
+   "options": [
+    "To protect participants’ privacy and ensure they knowingly and voluntarily agree to being recorded.",
+    "To guarantee that participants give positive answers during the interview.",
+    "To make the transcript easier to code in a qualitative analysis tool.",
+    "To avoid having to anonymize the recording afterwards."
+   ],
+   "answer": 0,
+   "explanation": "A recording captures a person’s voice and words, so participants must know about it and freely agree. Informed consent protects their privacy and lets them decide."
+  },
+  {
+   "id": "literature-review/exam-m66",
+   "course": "market-research",
+   "topic": "literature-review",
+   "source": "exam",
+   "q": "An AI tool suggests an academic citation for a literature review. Why should the researcher verify it?",
+   "options": [
+    "AI tools only cite sources that are not peer reviewed, so every citation must be replaced.",
+    "Citations from AI tools cannot be formatted in APA style, so they must be retyped.",
+    "Verification is only needed when the AI tool is a free version.",
+    "AI may generate inaccurate or fabricated citations, so verification ensures accuracy and academic credibility."
+   ],
+   "answer": 3,
+   "explanation": "AI tools can produce convincing references that do not exist or contain wrong details. Always confirm the publication exists and that the details and claims are accurate before citing it."
+  },
+  {
+   "id": "literature-review/exam-m67",
+   "course": "market-research",
+   "topic": "literature-review",
+   "source": "exam",
+   "q": "A student uses Zotero while preparing a research proposal. Which option states its main purpose in the research workflow?",
+   "options": [
+    "To build online questionnaires and manage the flow of a survey.",
+    "To code qualitative interview data into themes.",
+    "To collect, organise and manage academic references, and automatically generate citations and bibliographies.",
+    "To run statistical tests on survey data."
+   ],
+   "answer": 2,
+   "explanation": "Zotero is a reference manager: it collects and organizes sources and creates consistent citations and bibliographies. Qualtrics builds surveys, Taguette codes qualitative data and Jamovi runs statistics."
+  },
+  {
+   "id": "literature-review/exam-m68",
+   "course": "market-research",
+   "topic": "literature-review",
+   "source": "exam",
+   "q": "A student prepares a literature review before designing a new customer study. What is a literature review?",
+   "options": [
+    "A list of every source the student has read, in the order they were read.",
+    "A critical summary and evaluation of existing research to identify current knowledge and research gaps.",
+    "A collection of the student’s own survey results and their interpretation.",
+    "A description of the methods that will be used to collect new data."
+   ],
+   "answer": 1,
+   "explanation": "A literature review does more than list sources. It evaluates and synthesizes earlier research to show what is already known and where the gaps are, which justifies the new study."
+  },
+  {
+   "id": "sampling/exam-m69",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "Stratified random sampling vs quota sampling: what is the key difference in how participants are selected?",
+   "options": [
+    "Stratified random sampling uses random selection within groups, whereas quota sampling uses non-random recruitment within predefined categories.",
+    "Stratified random sampling uses non-random recruitment within groups, whereas quota sampling uses random selection within predefined categories.",
+    "Both methods select participants at random, but quota sampling uses larger groups.",
+    "Stratified random sampling does not divide the population into groups, whereas quota sampling does."
+   ],
+   "answer": 0,
+   "explanation": "Both methods split the population into groups. In stratified random sampling people inside each group are picked at random (probability sampling). In quota sampling the researcher fills each group with whoever is available (non-probability sampling)."
+  },
+  {
+   "id": "questionnaire-design/exam-m70",
+   "course": "market-research",
+   "topic": "questionnaire-design",
+   "source": "exam",
+   "q": "Comparing perceptions of two brands across image attributes between opposite characteristics: which measurement approach fits?",
+   "options": [
+    "A Likert agreement scale with different adjectives for each brand.",
+    "A nominal scale that asks respondents to name their favorite brand.",
+    "An open-ended question asking respondents to describe each brand freely.",
+    "A semantic differential scale using the same bipolar adjectives for both brands."
+   ],
+   "answer": 3,
+   "explanation": "A semantic differential places a scale between two opposite adjectives, such as modern and old-fashioned. Using the same pairs for both brands lets you compare the brands attribute by attribute."
+  },
+  {
+   "id": "methodology-paradigms/exam-m71",
+   "course": "market-research",
+   "topic": "methodology-paradigms",
+   "source": "exam",
+   "q": "A researcher first interviews customers, then uses the findings to design a numerical survey. How is this design described?",
+   "options": [
+    "A concurrent mixed-methods design.",
+    "A purely qualitative design.",
+    "A sequential mixed-methods design.",
+    "A randomized experimental design."
+   ],
+   "answer": 2,
+   "explanation": "Interviews (qualitative) come first and their findings shape the survey (quantitative). Doing the methods one after the other like this is a sequential mixed-methods design."
+  },
+  {
+   "id": "quantitative-overview/exam-m72",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "Predicted Y = 1 + 0.7 × X. Which value is the slope coefficient?",
+   "options": [
+    "1",
+    "0.7",
+    "1.7",
+    "0.3"
+   ],
+   "answer": 1,
+   "explanation": "In Y = a + b·X the slope is b, the number multiplying X. Y rises by 0.7 for every 1-unit increase in X. The 1 is the intercept."
+  },
+  {
+   "id": "quantitative-overview/exam-m73",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A linear regression produces R² = .36. What does this indicate?",
+   "options": [
+    "The model explains 36% of observed outcome variation.",
+    "There is a 36% probability that the model is correct.",
+    "A one-unit increase in the predictor raises the outcome by 0.36.",
+    "The predictor causes 36% of the change in the outcome."
+   ],
+   "answer": 0,
+   "explanation": "R² is the proportion of variation in the outcome that the model explains. It says nothing about probability of being correct, the size of a slope, or causation."
+  },
+  {
+   "id": "quantitative-overview/exam-m74",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "Which example uses an appropriate dummy-variable coding scheme?",
+   "options": [
+    "Customer age recorded in years.",
+    "Monthly spending recorded in euros.",
+    "Satisfaction rated on a scale from 1 to 7.",
+    "Subscription status coded as 0 = Non-subscriber and 1 = Subscriber."
+   ],
+   "answer": 3,
+   "explanation": "A dummy variable codes a two-category characteristic as 0 and 1. Age, spending and a rating scale are numerical variables, not binary codes."
+  },
+  {
+   "id": "measurement-validity/exam-m75",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "Which example is a manifest variable rather than a latent variable?",
+   "options": [
+    "Brand attachment.",
+    "Engagement.",
+    "Monthly income.",
+    "Perceived luxury."
+   ],
+   "answer": 2,
+   "explanation": "Monthly income can be observed and recorded directly, so it is manifest. Brand attachment, engagement and perceived luxury are concepts that can only be inferred through several indicators, so they are latent."
+  },
+  {
+   "id": "methodology-paradigms/exam-m76",
+   "course": "market-research",
+   "topic": "methodology-paradigms",
+   "source": "exam",
+   "q": "What is the main role of the interview guide in a semi-structured interview?",
+   "options": [
+    "Fix every question and its order so that all interviews are identical.",
+    "Provide prepared topics while allowing relevant follow-ups.",
+    "Replace the need for the interviewer to listen and follow up.",
+    "Record the participant’s answers as numerical scores."
+   ],
+   "answer": 1,
+   "explanation": "A semi-structured interview is partly planned and partly flexible. The guide lists the topics to cover, while the interviewer can still follow up on interesting answers."
+  },
+  {
+   "id": "methodology-paradigms/exam-m77",
+   "course": "market-research",
+   "topic": "methodology-paradigms",
+   "source": "exam",
+   "q": "\"Could you explain what you mean?\" What is this follow-up, called a probe?",
+   "options": [
+    "A follow-up question that explores an answer.",
+    "A closed question that can only be answered yes or no.",
+    "A leading question that suggests the answer the researcher expects.",
+    "A screening question that checks whether the participant qualifies."
+   ],
+   "answer": 0,
+   "explanation": "A probe invites the participant to say more about something they have already said, without steering the answer."
+  },
+  {
+   "id": "sampling/exam-m78",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "A researcher sets recruitment targets per age group and recruits available participants until each target is reached. Which technique is this?",
+   "options": [
+    "Stratified random sampling.",
+    "Simple random sampling.",
+    "Cluster sampling.",
+    "Quota sampling."
+   ],
+   "answer": 3,
+   "explanation": "Setting a target for each group and filling it with whoever is available, rather than selecting at random, is quota sampling."
+  },
+  {
+   "id": "measurement-validity/exam-m79",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "Cronbach's alpha = .85 for a satisfaction scale. What can be concluded?",
+   "options": [
+    "The scale is valid because its internal consistency is high.",
+    "The scale shows poor internal consistency and should be revised.",
+    "The scale shows good internal consistency, but this alone does not establish validity.",
+    "The scale measures satisfaction in 85% of respondents."
+   ],
+   "answer": 2,
+   "explanation": "An alpha of .85 means the items agree with each other, which is good reliability. Reliability alone does not prove validity, because the items could consistently measure the wrong concept."
+  },
+  {
+   "id": "literature-review/exam-m80",
+   "course": "market-research",
+   "topic": "literature-review",
+   "source": "exam",
+   "q": "How do in-text citations and a reference list differ?",
+   "options": [
+    "An in-text citation gives the full bibliographic details, while a reference only names the author in the text.",
+    "An in-text citation identifies a source within the text, while a reference provides its full bibliographic details.",
+    "They are the same thing, because both give the full bibliographic details.",
+    "An in-text citation is required only for direct quotations, while a reference list is optional."
+   ],
+   "answer": 1,
+   "explanation": "The in-text citation is the short pointer in the text, such as (Smith, 2020). The reference list at the end gives the full details of each source."
+  },
+  {
+   "id": "sampling/exam-m81",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "Customers leaving one Paris store are used to describe consumers across France. What is the main limitation?",
+   "options": [
+    "Customers from one store may differ from the national target population.",
+    "The sample is too large to analyze with standard statistics.",
+    "Customers leaving a store cannot give valid answers.",
+    "The sample size cannot be calculated for a single store."
+   ],
+   "answer": 0,
+   "explanation": "People leaving one Paris store may differ from consumers across France, so the sample is not representative and the results cannot be generalized to the national population."
+  },
+  {
+   "id": "sampling/exam-m82",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "What is a sample?",
+   "options": [
+    "The entire group the study aims to understand.",
+    "The statistical result calculated from the collected data.",
+    "The list of questions given to the participants.",
+    "A subset of the target population selected for the study."
+   ],
+   "answer": 3,
+   "explanation": "A sample is the smaller group actually studied. The population is the whole group of interest that the sample is drawn from."
+  },
+  {
+   "id": "questionnaire-design/exam-m83",
+   "course": "market-research",
+   "topic": "questionnaire-design",
+   "source": "exam",
+   "q": "Which platform is designed to build an online questionnaire and manage survey flow?",
+   "options": [
+    "Zotero.",
+    "Taguette.",
+    "Qualtrics.",
+    "Jamovi."
+   ],
+   "answer": 2,
+   "explanation": "Qualtrics is the online survey platform used to build questionnaires and manage survey flow. Zotero manages references, Taguette codes qualitative data and Jamovi runs statistics."
+  },
+  {
+   "id": "measurement-validity/exam-m84",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "Which property is assessed when evaluating reliability?",
+   "options": [
+    "Whether a measure covers the intended concept.",
+    "Consistency of a measurement.",
+    "The representativeness of the sample.",
+    "The statistical significance of the result."
+   ],
+   "answer": 1,
+   "explanation": "A reliable measure gives consistent, stable results, for example the same result when repeated."
+  },
+  {
+   "id": "methodology-paradigms/exam-m85",
+   "course": "market-research",
+   "topic": "methodology-paradigms",
+   "source": "exam",
+   "q": "Which approaches does mixed-methods research combine?",
+   "options": [
+    "Qualitative and quantitative approaches.",
+    "Probability and non-probability sampling approaches.",
+    "Primary and secondary data sources.",
+    "Descriptive and causal research questions."
+   ],
+   "answer": 0,
+   "explanation": "Mixed-methods research combines qualitative methods (depth and meaning, such as interviews) with quantitative methods (numbers and patterns, such as surveys)."
+  },
+  {
+   "id": "sport-industry-ecosystem/exam-fsm-o1",
+   "course": "sport-management",
+   "topic": "sport-industry-ecosystem",
+   "source": "exam",
+   "q": "Which of the following is NOT one of the five pillars of the sport business ecosystem?",
+   "options": [
+    "Fan and community engagement",
+    "Sports sponsorship",
+    "Player transfers",
+    "Data analytics"
+   ],
+   "answer": 2,
+   "explanation": "The pillars are sports marketing, media rights, data analytics, fan and community engagement, and sports sponsorship."
+  },
+  {
+   "id": "sport-industry-ecosystem/exam-fsm-o2",
+   "course": "sport-management",
+   "topic": "sport-industry-ecosystem",
+   "source": "exam",
+   "q": "What does it mean to call the sport business ecosystem an “interconnected network”?",
+   "options": [
+    "The pillars work separately and never affect each other",
+    "Value created in one pillar feeds the others, for example media audiences attracting sponsors",
+    "Only clubs and leagues are connected to each other",
+    "Every stakeholder earns the same share of the revenue"
+   ],
+   "answer": 1,
+   "explanation": "Each pillar feeds the others, and together they turn sport into value, with fans at the center."
+  },
+  {
+   "id": "sports-media-rights/exam-fsm-o3",
+   "course": "sport-management",
+   "topic": "sports-media-rights",
+   "source": "exam",
+   "q": "Roughly how much were global sports media rights worth in 2025?",
+   "options": [
+    "$5.8 billion",
+    "$58 billion",
+    "$580 billion",
+    "$780 billion"
+   ],
+   "answer": 1,
+   "explanation": "About $58 billion in 2025, projected to grow to over $78 billion by 2030."
+  },
+  {
+   "id": "sport-mgmt-intro/exam-fsm-o4",
+   "course": "sport-management",
+   "topic": "sport-mgmt-intro",
+   "source": "exam",
+   "q": "In Nielsen’s 2025 report, about what share of the global population was interested in women’s sport in 2024?",
+   "options": [
+    "25%",
+    "35%",
+    "50%",
+    "75%"
+   ],
+   "answer": 2,
+   "explanation": "Interest rose from 45% in 2022 to 50% in 2024."
+  },
+  {
+   "id": "sport-mgmt-intro/exam-fsm-o5",
+   "course": "sport-management",
+   "topic": "sport-mgmt-intro",
+   "source": "exam",
+   "q": "Which Grand Slam tennis tournament was first to offer equal prize money to men and women?",
+   "options": [
+    "Wimbledon",
+    "The French Open",
+    "The US Open",
+    "The Australian Open"
+   ],
+   "answer": 2,
+   "explanation": "The US Open introduced equal prize money in 1973, after Billie Jean King threatened a boycott."
+  },
+  {
+   "id": "sports-media-rights/exam-fsm-o6",
+   "course": "sport-management",
+   "topic": "sports-media-rights",
+   "source": "exam",
+   "q": "In 2023, the Women’s World Cup prize money of $110 million compared with $440 million at the 2022 men’s World Cup. About what share of the men’s amount was this?",
+   "options": [
+    "One quarter",
+    "One half",
+    "Three quarters",
+    "The same amount"
+   ],
+   "answer": 0,
+   "explanation": "$110 million is 25% of $440 million. FIFA has said it aims for equal prize money in the future."
+  },
+  {
+   "id": "sports-media-rights/exam-fsm-o7",
+   "course": "sport-management",
+   "topic": "sports-media-rights",
+   "source": "exam",
+   "q": "Which statement best explains why pay in many women’s competitions has been lower than in the men’s equivalent?",
+   "options": [
+    "Pay usually follows revenue from media rights, tickets and sponsors, which has historically been lower for women’s sport",
+    "Women’s leagues are not allowed to sell media rights",
+    "Sponsors are not allowed to invest in women’s sport",
+    "Fans are not interested in women’s sport"
+   ],
+   "answer": 0,
+   "explanation": "Revenue and exposure have lagged, though interest, viewership and sponsor interest are growing."
+  },
+  {
+   "id": "sponsorship-f1-activation/exam-fsm-o8",
+   "course": "sport-management",
+   "topic": "sponsorship-f1-activation",
+   "source": "exam",
+   "q": "In the Oracle and Red Bull Racing partnership, what does Oracle’s cloud infrastructure help Red Bull do?",
+   "options": [
+    "Cut the cost of billions of simulations and make better-informed racing decisions",
+    "Avoid using data in racing decisions",
+    "Remove the need for a title sponsor",
+    "Run its own broadcast network"
+   ],
+   "answer": 0,
+   "explanation": "The cloud also gives Red Bull more flexibility in data analysis, and Oracle gains a showcase for its technology."
+  },
+  {
+   "id": "stakeholder-fan-engagement/exam-fsm-o9",
+   "course": "sport-management",
+   "topic": "stakeholder-fan-engagement",
+   "source": "exam",
+   "q": "What does drone racing add to broadcasts to engage fans?",
+   "options": [
+    "Real-time data overlays and first-person-view footage",
+    "Paper scorecards",
+    "Silent coverage with no commentary",
+    "Only highlights after the event"
+   ],
+   "answer": 0,
+   "explanation": "Real-time speed and position overlays and FPV camera footage combine skill and technology."
+  },
+  {
+   "id": "sports-media-rights/exam-fsm-o10",
+   "course": "sport-management",
+   "topic": "sports-media-rights",
+   "source": "exam",
+   "q": "What is OTT in sports media?",
+   "options": [
+    "Video delivered over the internet, bypassing cable, broadcast and satellite",
+    "A type of stadium ticket",
+    "A league’s ownership of its clubs",
+    "Advertising around the field of play"
+   ],
+   "answer": 0,
+   "explanation": "OTT stands for over the top. Netflix and Amazon Prime Video are examples of OTT streamers."
+  },
+  {
+   "id": "stakeholder-fan-engagement/exam-fsm-o11",
+   "course": "sport-management",
+   "topic": "stakeholder-fan-engagement",
+   "source": "exam",
+   "q": "What is a “second screen” in sports viewing?",
+   "options": [
+    "Using a phone, tablet or laptop while watching sport on another screen",
+    "A second broadcast of the same match on another channel",
+    "A replay shown on the stadium scoreboard",
+    "A backup television in case the first one fails"
+   ],
+   "answer": 0,
+   "explanation": "87% of fans use a second screen during live sport, for social media, statistics, fantasy sports or betting."
+  },
+  {
+   "id": "sport-industry-ecosystem/exam-fsm-o12",
+   "course": "sport-management",
+   "topic": "sport-industry-ecosystem",
+   "source": "exam",
+   "q": "Which statement best describes data analytics in sport?",
+   "options": [
+    "Collecting and examining data to find patterns that support decisions",
+    "Selling tickets at the stadium gate",
+    "Recording a match for television",
+    "Choosing a team’s kit colors"
+   ],
+   "answer": 0,
+   "explanation": "Data analytics is the pillar that turns fan, commercial and performance data into better decisions."
+  },
+  {
+   "id": "sport-industry-ecosystem/exam-fsm-o13",
+   "course": "sport-management",
+   "topic": "sport-industry-ecosystem",
+   "source": "exam",
+   "q": "Which type of fan is the largest group?",
+   "options": [
+    "The diehard fan",
+    "The general sport and entertainment fan",
+    "The business fan",
+    "The club employee"
+   ],
+   "answer": 1,
+   "explanation": "The general sport and entertainment fan seeks entertaining experiences and follows mega-events such as the Olympics and World Cup."
+  },
+  {
+   "id": "sport-industry-ecosystem/exam-fsm-o14",
+   "course": "sport-management",
+   "topic": "sport-industry-ecosystem",
+   "source": "exam",
+   "q": "Which figure describes the size of the broader sports economy, including apparel, fitness, tourism and betting?",
+   "options": [
+    "About $50 billion",
+    "About $500 billion",
+    "About $2.3 trillion",
+    "About $23 trillion"
+   ],
+   "answer": 2,
+   "explanation": "The core sports industry is about $500 billion. The broader economy is about $2.3 trillion."
+  },
+  {
+   "id": "sponsorship-f1-activation/exam-fsm-o15",
+   "course": "sport-management",
+   "topic": "sponsorship-f1-activation",
+   "source": "exam",
+   "q": "Why have more technology and software companies become Formula 1 sponsors?",
+   "options": [
+    "F1 stands for technology and innovation, and sponsors can showcase their capabilities to a wide audience",
+    "F1 bans sponsors from every other industry",
+    "Technology companies receive free media rights",
+    "F1 teams are owned by technology firms"
+   ],
+   "answer": 0,
+   "explanation": "The alignment between F1’s emphasis on technology and the sponsors’ wish to show their products explains the trend, for example Oracle with Red Bull."
+  },
+  {
+   "id": "sports-marketing/exam-fsm-o16",
+   "course": "sport-management",
+   "topic": "sports-marketing",
+   "source": "exam",
+   "q": "What does experiential marketing try to do?",
+   "options": [
+    "Turn fans into participants through live, interactive experiences",
+    "Send one-way messages to a passive audience",
+    "Replace all advertising with price cuts",
+    "Collect data without contacting fans"
+   ],
+   "answer": 0,
+   "explanation": "Experiential marketing creates immersive, emotional experiences that build loyalty and connection with a brand."
   }
  ]
 }
