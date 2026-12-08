@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T14:12:32.804Z",
+ "generatedAt": "2026-12-08T14:54:09.258Z",
  "courses": [
   {
    "id": "accounting",
@@ -113,6 +113,16 @@
    "id": "sports-sponsorship",
    "course": "sport-management",
    "title": "Sponsorship of teams"
+  },
+  {
+   "id": "sponsorship-trends",
+   "course": "sport-management",
+   "title": "Trends in sports sponsorship"
+  },
+  {
+   "id": "athlete-income",
+   "course": "sport-management",
+   "title": "Sources of athlete income and the male and female gap"
   },
   {
    "id": "sponsorship-f1-activation",
@@ -2470,6 +2480,276 @@
    ],
    "answer": 1,
    "explanation": "A team has several assets. If one is limited, it can sell the others."
+  },
+  {
+   "id": "sponsorship-trends/q1",
+   "course": "sport-management",
+   "topic": "sponsorship-trends",
+   "source": "practice",
+   "q": "What best describes the main change in sports sponsorship?",
+   "options": [
+    "A move from logo visibility to relationship-based marketing with measurable outcomes",
+    "A move from long-term deals to one-off deals",
+    "A move away from digital content",
+    "A move from athletes to stadium signage only"
+   ],
+   "answer": 0,
+   "explanation": "Sponsorship is shifting from visibility-based marketing to relationship-based marketing: fan engagement, measurable business outcomes and cultural relevance."
+  },
+  {
+   "id": "sponsorship-trends/q2",
+   "course": "sport-management",
+   "topic": "sponsorship-trends",
+   "source": "practice",
+   "q": "Which metric reflects the newer way of judging sponsorship?",
+   "options": [
+    "Purchase intent and social engagement",
+    "Television audience size alone",
+    "The number of logos on the stadium wall",
+    "The age of the sponsor"
+   ],
+   "answer": 0,
+   "explanation": "With data from digital engagement, brands evaluate awareness, purchase intent, social engagement and personalization, instead of only TV audience size or impressions."
+  },
+  {
+   "id": "sponsorship-trends/q3",
+   "course": "sport-management",
+   "topic": "sponsorship-trends",
+   "source": "practice",
+   "q": "What does “unbundling” mean in women’s sport sponsorship?",
+   "options": [
+    "Selling women’s sport sponsorship separately instead of as part of a men’s package",
+    "Removing sponsors from women’s sport",
+    "Selling all sponsorship as one package",
+    "Paying athletes in equity"
+   ],
+   "answer": 0,
+   "explanation": "Women’s sport was historically bundled with men’s sponsorship. Properties now unbundle it amid rising interest and investment."
+  },
+  {
+   "id": "sponsorship-trends/q4",
+   "course": "sport-management",
+   "topic": "sponsorship-trends",
+   "source": "practice",
+   "q": "What did the research on UK adults find about brands that sponsor women’s sport?",
+   "options": [
+    "More adults felt favorable toward a brand sponsoring women’s sport (30%) than toward a comparable men’s sponsorship (20%)",
+    "Fewer adults felt favorable toward women’s sport sponsors than toward men’s sport sponsors",
+    "There was no difference between the two",
+    "Attitudes toward sponsors were not measured"
+   ],
+   "answer": 0,
+   "explanation": "30% of UK adults felt more favorable toward a brand sponsoring women’s sport, against 20% for a comparable men’s sponsorship."
+  },
+  {
+   "id": "sponsorship-trends/q5",
+   "course": "sport-management",
+   "topic": "sponsorship-trends",
+   "source": "practice",
+   "q": "Which is a driver of the growth in women’s sport sponsorship?",
+   "options": [
+    "Rapid audience growth and expanding broadcast rights",
+    "Fewer televised matches",
+    "A ban on first-time sponsors",
+    "Falling engagement among younger fans"
+   ],
+   "answer": 0,
+   "explanation": "Key drivers are rapid audience growth, expanding broadcast rights, new inventory from league expansion and strong engagement among younger fans."
+  },
+  {
+   "id": "sponsorship-trends/q6",
+   "course": "sport-management",
+   "topic": "sponsorship-trends",
+   "source": "practice",
+   "q": "What happened to crypto and blockchain sponsorship after the 2022 market crash?",
+   "options": [
+    "Many deals were ended or restructured and leagues became more cautious",
+    "Sponsorship spending doubled immediately",
+    "Regulators stopped looking at crypto advertising",
+    "Every crypto sponsor left sport"
+   ],
+   "answer": 0,
+   "explanation": "The landscape cooled, with reduced budgets, more selective partnerships and more regulatory scrutiny. Established players such as Crypto.com and Coinbase stayed."
+  },
+  {
+   "id": "sponsorship-trends/q7",
+   "course": "sport-management",
+   "topic": "sponsorship-trends",
+   "source": "practice",
+   "q": "Which brand activation is part of Louis Vuitton’s Formula 1 partnership?",
+   "options": [
+    "Bespoke trophy trunks for Grand Prix winners",
+    "Ownership of a race team",
+    "Control of F1’s media rights",
+    "Selling cars at the track"
+   ],
+   "answer": 0,
+   "explanation": "Louis Vuitton makes trophy trunks, has trackside branding and title sponsorship of the 2025 Australian GP and 2026 Monaco GP."
+  },
+  {
+   "id": "sponsorship-trends/q8",
+   "course": "sport-management",
+   "topic": "sponsorship-trends",
+   "source": "practice",
+   "q": "Which is a limit of the Louis Vuitton and F1 partnership?",
+   "options": [
+    "There is no public evidence of direct sales growth from it",
+    "It has no visibility",
+    "Formula 1 has no younger fans",
+    "It lasts only one season"
+   ],
+   "answer": 0,
+   "explanation": "It created visibility and cultural relevance, but sales growth is not publicly established, and 63% of UK respondents said such a link would not influence their buying."
+  },
+  {
+   "id": "sponsorship-trends/q9",
+   "course": "sport-management",
+   "topic": "sponsorship-trends",
+   "source": "practice",
+   "q": "Why do luxury brands sponsor sport more strategically now?",
+   "options": [
+    "They are moving from exclusivity toward strategic accessibility, using sport’s universal appeal",
+    "They want to stay hidden from the public",
+    "They avoid younger consumers",
+    "They only sponsor local clubs"
+   ],
+   "answer": 0,
+   "explanation": "Luxury must be desired by all but attainable by few. Sport lets brands reach wider audiences while keeping an air of aspiration, excellence and youthfulness."
+  },
+  {
+   "id": "athlete-income/q1",
+   "course": "sport-management",
+   "topic": "athlete-income",
+   "source": "practice",
+   "q": "Which of the following is NOT one of the six ways athletes are paid?",
+   "options": [
+    "Ownership of the league’s media rights",
+    "Endorsements and corporate sponsorship",
+    "Prize money and appearance fees",
+    "Government funding"
+   ],
+   "answer": 0,
+   "explanation": "The six sources are endorsements, prize money and appearance fees, team contracts, incentives, government funding, and friends and family."
+  },
+  {
+   "id": "athlete-income/q2",
+   "course": "sport-management",
+   "topic": "athlete-income",
+   "source": "practice",
+   "q": "Why do athletes in individual sports rely heavily on prize money?",
+   "options": [
+    "They usually have no fixed contract to compete",
+    "They are banned from sponsorship",
+    "Prize money is always equal for everyone",
+    "They have guaranteed team salaries"
+   ],
+   "answer": 0,
+   "explanation": "Team-sport athletes have a fixed player contract, but individual-sport athletes depend on prize money, which varies with the sport and their results."
+  },
+  {
+   "id": "athlete-income/q3",
+   "course": "sport-management",
+   "topic": "athlete-income",
+   "source": "practice",
+   "q": "What mainly pays for prize money?",
+   "options": [
+    "Media rights deals and sponsorship earned by the federation, league or event",
+    "Athletes’ own fees",
+    "Government taxes only",
+    "Ticket refunds"
+   ],
+   "answer": 0,
+   "explanation": "Prize money is paid mainly thanks to media rights deals and sponsorship."
+  },
+  {
+   "id": "athlete-income/q4",
+   "course": "sport-management",
+   "topic": "athlete-income",
+   "source": "practice",
+   "q": "What happens with prize money at the Olympic Games?",
+   "options": [
+    "None is paid, although some National Olympic Committees pay medal bonuses",
+    "It equals the World Cup prize pool",
+    "Only male athletes receive it",
+    "Winners receive it from the host city"
+   ],
+   "answer": 0,
+   "explanation": "No prize money is paid at the Olympic Games, although some National Olympic Committees pay medal bonuses."
+  },
+  {
+   "id": "athlete-income/q5",
+   "course": "sport-management",
+   "topic": "athlete-income",
+   "source": "practice",
+   "q": "How much prize money does the Six Nations rugby tournament pay its men’s and women’s winners?",
+   "options": [
+    "Men €7.78 million and women €0",
+    "Equal for men and women",
+    "Women €7.78 million and men €0",
+    "Both €0"
+   ],
+   "answer": 0,
+   "explanation": "The tournament’s stance is that prize money for the women’s tournament would increase inequality in female rugby, which is itself a point of debate."
+  },
+  {
+   "id": "athlete-income/q6",
+   "course": "sport-management",
+   "topic": "athlete-income",
+   "source": "practice",
+   "q": "How did the 2023 Women’s World Cup prize pool ($110 million) compare with the 2022 men’s World Cup pool ($440 million)?",
+   "options": [
+    "It was about a quarter of the men’s pool",
+    "It was about half of the men’s pool",
+    "It was equal to the men’s pool",
+    "It was larger than the men’s pool"
+   ],
+   "answer": 0,
+   "explanation": "110 ÷ 440 = 0.25, so 25%. The 2027 women’s pool of $150 million is about 23% of the men’s $655 million in 2026."
+  },
+  {
+   "id": "athlete-income/q7",
+   "course": "sport-management",
+   "topic": "athlete-income",
+   "source": "practice",
+   "q": "Which is an argument FOR equal prize money?",
+   "options": [
+    "Both train just as hard, so the prize recognizes achievement, not gender",
+    "Men’s events always earn less",
+    "Men play more sets",
+    "Women’s sport has no audience"
+   ],
+   "answer": 0,
+   "explanation": "Fairness and equality, symbolic impact, commercial potential and, in some sports, comparable viewership are the main arguments for."
+  },
+  {
+   "id": "athlete-income/q8",
+   "course": "sport-management",
+   "topic": "athlete-income",
+   "source": "practice",
+   "q": "Which is an argument AGAINST equal prize money?",
+   "options": [
+    "Prize money should match the revenue each category generates",
+    "Equal pay promotes gender equality",
+    "Women’s finals draw similar audiences",
+    "Equal pay may grow the sport"
+   ],
+   "answer": 0,
+   "explanation": "The revenue argument says men’s events currently earn more. Others are different event structures, incentives and history."
+  },
+  {
+   "id": "athlete-income/q9",
+   "course": "sport-management",
+   "topic": "athlete-income",
+   "source": "practice",
+   "q": "In the Forbes 2026 data, how does the top female earner compare with the men’s list?",
+   "options": [
+    "The top woman, about $33M, earns less than the 50th man at $54M",
+    "The top woman earns more than the top man",
+    "The top woman earns the same as the top man",
+    "No woman appears in any list"
+   ],
+   "answer": 0,
+   "explanation": "Coco Gauff earned about $33M, against $54M for the 50th man. Nine of the top ten women are tennis players."
   },
   {
    "id": "sponsorship-f1-activation/q1",
@@ -10137,49 +10417,34 @@
    "explanation": "Interest rose from 45% in 2022 to 50% in 2024."
   },
   {
-   "id": "sport-mgmt-intro/exam-fsm-o5",
+   "id": "athlete-income/exam-fsm-o5",
    "course": "sport-management",
-   "topic": "sport-mgmt-intro",
+   "topic": "athlete-income",
    "source": "exam",
-   "q": "Which Grand Slam tennis tournament was first to offer equal prize money to men and women?",
+   "q": "Which of these tennis events pays its men’s and women’s singles winners equally?",
    "options": [
-    "Wimbledon",
-    "The French Open",
-    "The US Open",
-    "The Australian Open"
-   ],
-   "answer": 2,
-   "explanation": "The US Open introduced equal prize money in 1973, after Billie Jean King threatened a boycott."
-  },
-  {
-   "id": "sports-media-rights/exam-fsm-o6",
-   "course": "sport-management",
-   "topic": "sports-media-rights",
-   "source": "exam",
-   "q": "In 2023, the Women’s World Cup prize money of $110 million compared with $440 million at the 2022 men’s World Cup. About what share of the men’s amount was this?",
-   "options": [
-    "One quarter",
-    "One half",
-    "Three quarters",
-    "The same amount"
+    "The Grand Slam tournaments",
+    "The Canadian Open",
+    "No tennis event does",
+    "Only the Davis Cup"
    ],
    "answer": 0,
-   "explanation": "$110 million is 25% of $440 million. FIFA has said it aims for equal prize money in the future."
+   "explanation": "All four Grand Slams pay equally. The Canadian Open paid its men’s winner about $1.124 million and its women’s winner about $752,000."
   },
   {
-   "id": "sports-media-rights/exam-fsm-o7",
+   "id": "athlete-income/exam-fsm-o7",
    "course": "sport-management",
-   "topic": "sports-media-rights",
+   "topic": "athlete-income",
    "source": "exam",
-   "q": "Which statement best explains why pay in many women’s competitions has been lower than in the men’s equivalent?",
+   "q": "Which statement best explains why prize money and pay in many women’s competitions have been lower than the men’s equivalent?",
    "options": [
-    "Pay usually follows revenue from media rights, tickets and sponsors, which has historically been lower for women’s sport",
+    "Pay and prize money follow revenue from media rights, sponsorship and tickets, which has historically been lower for women’s sport",
     "Women’s leagues are not allowed to sell media rights",
     "Sponsors are not allowed to invest in women’s sport",
     "Fans are not interested in women’s sport"
    ],
    "answer": 0,
-   "explanation": "Revenue and exposure have lagged, though interest, viewership and sponsor interest are growing."
+   "explanation": "Prize money is paid mainly thanks to media rights and sponsorship. Revenue and exposure have lagged, though interest, viewership and sponsor interest are growing."
   },
   {
    "id": "sponsorship-f1-activation/exam-fsm-o8",
