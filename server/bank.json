@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T14:54:09.258Z",
+ "generatedAt": "2026-12-09T17:21:54.965Z",
  "courses": [
   {
    "id": "accounting",
@@ -9688,12 +9688,12 @@
    "source": "exam",
    "q": "A researcher measures customer satisfaction using a scale that consistently produces similar results but actually captures customer loyalty. Which statement is correct?",
    "options": [
+    "The scale is neither reliable nor valid.",
     "The scale is reliable but lacks validity for the intended construct.",
-    "The scale is valid but lacks reliability for the intended construct.",
-    "The scale is both reliable and valid for measuring customer satisfaction.",
-    "The scale is neither reliable nor valid because it captures loyalty."
+    "The scale is both reliable and valid.",
+    "The scale is valid but unreliable."
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Similar results every time means the scale is reliable. But it captures loyalty, not satisfaction, so it does not measure the intended concept and lacks validity. A scale can be consistent and still measure the wrong thing."
   },
   {
@@ -9703,12 +9703,12 @@
    "source": "exam",
    "q": "A researcher removes participant names from interview transcripts before using an AI tool. Why should the researcher still review the transcripts for privacy risks?",
    "options": [
-    "Removing names makes the transcripts unusable for any kind of analysis.",
-    "AI tools only accept transcripts that still contain participant names.",
-    "Anonymized transcripts are exempt from ethical review.",
-    "Other contextual details can still identify participants."
+    "Anonymity is guaranteed in every case.",
+    "Other contextual details can still identify participants.",
+    "All data handling rules disappear.",
+    "Consent is no longer relevant."
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Names are only one kind of identifier. Locations, jobs or unusual experiences mentioned in an interview can still point to a person, so the researcher checks the whole transcript before it goes into an AI tool."
   },
   {
@@ -9718,12 +9718,12 @@
    "source": "exam",
    "q": "A questionnaire asks how many purchases a customer made and offers the categories “0–5” and “5–10”. Why are these response options problematic?",
    "options": [
-    "The categories are too narrow to capture any purchase counts.",
-    "A respondent with zero purchases fits neither category.",
     "A respondent with exactly five purchases fits both categories.",
-    "Numerical categories should never be used in a questionnaire."
+    "The categories must have different widths to be valid.",
+    "A purchase frequency question must use agreement responses.",
+    "Purchase counts cannot be recorded using numerical ranges."
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Response categories must not overlap (mutually exclusive). Someone with exactly five purchases could tick either box, so their answer is ambiguous. Non-overlapping ranges such as 0–4 and 5–10 fix this."
   },
   {
@@ -9733,12 +9733,12 @@
    "source": "exam",
    "q": "A researcher wants to measure brand attachment using several questionnaire items. Which statement correctly describes the measurement process?",
    "options": [
-    "Brand attachment is a manifest variable, while individual item responses are latent variables used to measure it.",
-    "Brand attachment is a latent variable, while individual item responses are manifest variables used to measure it.",
-    "Brand attachment and the individual item responses are both manifest variables that can be observed directly.",
-    "Brand attachment can be observed directly, so no questionnaire items are needed to measure it."
+    "Assigning numerical values to the responses makes brand attachment directly observable.",
+    "Brand attachment is a manifest variable, while the individual item responses are latent variables.",
+    "Both brand attachment and the individual item responses are latent variables.",
+    "Brand attachment is a latent variable, while the individual item responses are manifest variables used to measure it."
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "A latent variable is a concept you cannot see directly, such as attachment. You measure it through several questionnaire items, and each item response is a manifest (observed) variable."
   },
   {
@@ -9748,12 +9748,12 @@
    "source": "exam",
    "q": "A questionnaire begins with sensitive personal questions, followed by complex measurement scales, screening questions and an introduction. What is the most appropriate methodological improvement?",
    "options": [
+    "Randomize all questions regardless of their purpose.",
+    "Place screening questions after the core scales, regardless of respondents’ eligibility.",
     "Place the introduction and screening questions first, begin with easy questions, and move sensitive questions towards the end.",
-    "Keep the sensitive questions first, because respondents are most attentive at the start.",
-    "Move the screening questions to the end so that every respondent completes the full questionnaire.",
-    "Put the complex measurement scales first, then the sensitive questions, and place the introduction last."
+    "Keep sensitive questions at the beginning to prevent respondent fatigue."
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "A good flow starts with the introduction, then screening questions to remove people who do not qualify, then easy questions to build comfort. Sensitive questions go near the end so people do not drop out early."
   },
   {
@@ -9763,12 +9763,12 @@
    "source": "exam",
    "q": "A researcher conducts a two-sided test of a zero mean difference at a significance level of .05. The corresponding 95% confidence interval excludes zero. Using the same statistical method, what does this imply about the p-value?",
    "options": [
-    "It is above .05.",
-    "It is exactly .05.",
-    "It cannot be determined from the confidence interval.",
-    "It is below .05."
+    "It is below .05.",
+    "It is equal to .95.",
+    "It gives the probability that the null hypothesis is true.",
+    "It is greater than .05."
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "For the same two-sided test, a 95% confidence interval that excludes zero and a p-value below .05 say the same thing. If zero were inside the interval, p would be above .05."
   },
   {
@@ -9793,12 +9793,12 @@
    "source": "exam",
    "q": "A student imports a journal article into Zotero before citing it in a proposal. What should be checked before relying on the imported reference?",
    "options": [
-    "Whether the article is stored in the Zotero library.",
     "The accuracy of its metadata.",
-    "The number of other researchers who have cited the article.",
-    "Whether the article is available as a PDF."
+    "Whether the sample must be changed.",
+    "Whether the paper supports the expected hypothesis.",
+    "Whether all citations can be removed."
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Zotero imports details automatically and sometimes gets them wrong. Before citing, check the authors, title, year, journal and DOI so the reference is accurate."
   },
   {
@@ -9823,12 +9823,12 @@
    "source": "exam",
    "q": "A researcher compares methods for recruiting participants. Which listed technique is non-probability sampling rather than a probability sampling approach?",
    "options": [
+    "Purposive sampling.",
+    "Systematic sampling with a random starting point.",
     "Simple random sampling.",
-    "Stratified random sampling.",
-    "Cluster sampling.",
-    "Purposive sampling."
+    "Cluster sampling with random cluster selection."
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Purposive sampling means the researcher deliberately chooses participants who fit the study. Without a random, probability-based procedure it is non-probability sampling. The other three use random selection."
   },
   {
@@ -9868,12 +9868,12 @@
    "source": "exam",
    "q": "A researcher tests a null hypothesis using a two-sided statistical test and obtains p = .04. Which interpretation correctly describes this p-value?",
    "options": [
+    "The effect is 4% large.",
+    "There is a 96% chance the study can be replicated.",
     "Under the null model, the probability of a result at least as extreme is .04.",
-    "The probability that the null hypothesis is true is .04.",
-    "The probability that the alternative hypothesis is false is .04.",
-    "There is a 96% probability that the effect is real."
+    "There is a 4% probability that the null is true."
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The p-value assumes the null model is true and asks how likely a result at least this extreme would be. It is not the probability that the null (or the alternative) is true."
   },
   {
@@ -9898,12 +9898,12 @@
    "source": "exam",
    "q": "A study reports a statistically significant effect, but the estimated change in customer behaviour is very small. What should a manager assess before acting on it?",
    "options": [
-    "Only whether the p-value is below .05.",
-    "Only whether the sample size was large.",
-    "The effect size, its uncertainty and its business relevance.",
-    "Only whether the effect is in the expected direction."
+    "The p-value alone, because it determines the benefit of implementation.",
+    "The number of significant results, regardless of their magnitudes.",
+    "The direction of the effect alone, regardless of its size or costs.",
+    "The effect size, its uncertainty and its business relevance."
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "A significant result can still be too small to matter. A manager needs the size of the effect, how uncertain the estimate is, and whether the change is worth acting on given the cost."
   },
   {
@@ -9913,12 +9913,12 @@
    "source": "exam",
    "q": "A questionnaire uses several items to measure the same construct, such as customer satisfaction. What measurement property does Cronbach’s alpha assess?",
    "options": [
-    "The validity of the construct being measured.",
+    "The representativeness of a sample.",
+    "The validity of a measurement scale.",
     "The internal consistency of a set of items intended to measure the same construct.",
-    "The size of the difference between two groups.",
-    "The representativeness of the sample."
+    "The statistical significance of a relationship between two variables."
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Cronbach’s alpha checks whether items meant to measure the same concept agree with each other. That is internal consistency, a form of reliability, not proof of validity."
   },
   {
@@ -9928,12 +9928,12 @@
    "source": "exam",
    "q": "A researcher calculates a correlation between satisfaction and purchase intention. What kind of relationship does a correlation describe?",
    "options": [
+    "An ethical consent procedure.",
     "An association between variables.",
-    "A causal effect of one variable on the other.",
-    "A difference between two group means.",
-    "A guarantee that one variable perfectly predicts the other."
+    "A guarantee that a sample is representative.",
+    "Proof that one variable causes another."
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A correlation shows that two variables move together, not that one causes the other."
   },
   {
@@ -9943,12 +9943,12 @@
    "source": "exam",
    "q": "A researcher wants to compare mean satisfaction scores from two unrelated groups of customers. Assuming the test conditions are appropriate, which test should be used?",
    "options": [
+    "Independent-samples t-test.",
     "Paired-samples t-test.",
-    "Chi-square test of independence.",
-    "Pearson correlation.",
-    "Independent-samples t-test."
+    "A literature search.",
+    "A qualitative codebook."
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Two unrelated groups of customers call for an independent-samples t-test. A paired test is for related observations, such as the same people measured twice."
   },
   {
@@ -9958,12 +9958,12 @@
    "source": "exam",
    "q": "A researcher evaluates whether a questionnaire captures the concept it was designed to measure. What does validity refer to in this context?",
    "options": [
-    "The extent to which a measure gives consistent results when repeated.",
-    "The extent to which a sample represents the target population.",
-    "The extent to which a measure captures the concept it is intended to measure.",
-    "The extent to which a result is unlikely to be due to chance."
+    "The independence of the measurement from the researcher’s personal judgment.",
+    "The number of items included in a measurement scale.",
+    "The consistency of repeated measurements.",
+    "The extent to which a measure captures the concept it is intended to measure."
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Validity is about measuring the right concept. Consistency is reliability, representativeness is about the sample, and chance is about significance."
   },
   {
@@ -10003,9 +10003,9 @@
    "source": "exam",
    "q": "An experiment presents customers with different advertisements and then measures purchase intention. What does the term dependent variable refer to?",
    "options": [
-    "The manipulated advertisement.",
-    "The group of customers who were recruited.",
-    "A variable that is held constant across conditions.",
+    "The source of a bibliography.",
+    "The factor assigned by the researcher.",
+    "The name of a survey platform.",
     "The measured outcome."
    ],
    "answer": 3,
@@ -10018,12 +10018,12 @@
    "source": "exam",
    "q": "A researcher needs to represent membership in one of two categories in a quantitative dataset. Which description correctly defines a dummy variable?",
    "options": [
-    "A continuous variable that has a true zero and equal intervals.",
-    "A placeholder variable that is left out of the analysis.",
-    "A binary variable coded as 0 or 1 to indicate the absence or presence of a characteristic or condition.",
-    "A variable that measures a latent concept through several indicators."
+    "A variable used to replace missing values.",
+    "An ordinal variable that ranks observations.",
+    "A continuous variable that measures numerical differences.",
+    "A binary variable coded as 0 or 1 to indicate the absence or presence of a characteristic or condition."
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "A dummy variable turns a two-category characteristic into numbers, for example 0 = non-member and 1 = member, so it can be used in a regression."
   },
   {
@@ -10106,14 +10106,14 @@
    "course": "market-research",
    "topic": "sampling",
    "source": "exam",
-   "q": "Stratified random sampling vs quota sampling: what is the key difference in how participants are selected?",
+   "q": "Both stratified random sampling and quota sampling can divide participants into predefined categories. What is the key difference in how participants are selected?",
    "options": [
+    "Both techniques require random selection within each category.",
+    "Quota sampling requires larger samples than stratified random sampling.",
     "Stratified random sampling uses random selection within groups, whereas quota sampling uses non-random recruitment within predefined categories.",
-    "Stratified random sampling uses non-random recruitment within groups, whereas quota sampling uses random selection within predefined categories.",
-    "Both methods select participants at random, but quota sampling uses larger groups.",
-    "Stratified random sampling does not divide the population into groups, whereas quota sampling does."
+    "Stratified random sampling does not divide the population into groups."
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Both methods split the population into groups. In stratified random sampling people inside each group are picked at random (probability sampling). In quota sampling the researcher fills each group with whoever is available (non-probability sampling)."
   },
   {
@@ -10121,14 +10121,14 @@
    "course": "market-research",
    "topic": "questionnaire-design",
    "source": "exam",
-   "q": "Comparing perceptions of two brands across image attributes between opposite characteristics: which measurement approach fits?",
+   "q": "A researcher wants to compare consumers’ perceptions of two competing brands across several image attributes. Which measurement approach is most appropriate for capturing perceptions between opposite characteristics?",
    "options": [
-    "A Likert agreement scale with different adjectives for each brand.",
-    "A nominal scale that asks respondents to name their favorite brand.",
-    "An open-ended question asking respondents to describe each brand freely.",
-    "A semantic differential scale using the same bipolar adjectives for both brands."
+    "A ranking scale asking respondents to rank the two brands overall.",
+    "A semantic differential scale using the same bipolar adjectives for both brands.",
+    "A binary response scale asking whether respondents recognize each brand.",
+    "A nominal scale identifying respondents’ preferred brand."
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "A semantic differential places a scale between two opposite adjectives, such as modern and old-fashioned. Using the same pairs for both brands lets you compare the brands attribute by attribute."
   },
   {
@@ -10136,14 +10136,14 @@
    "course": "market-research",
    "topic": "methodology-paradigms",
    "source": "exam",
-   "q": "A researcher first interviews customers, then uses the findings to design a numerical survey. How is this design described?",
+   "q": "A researcher first interviews customers, then uses the findings to design and administer a numerical survey. How should this research design be described?",
    "options": [
-    "A concurrent mixed-methods design.",
-    "A purely qualitative design.",
-    "A sequential mixed-methods design.",
-    "A randomized experimental design."
+    "A single independent-samples t-test.",
+    "A secondary-data comparison only.",
+    "A single qualitative interview.",
+    "A sequential mixed-methods design."
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Interviews (qualitative) come first and their findings shape the survey (quantitative). Doing the methods one after the other like this is a sequential mixed-methods design."
   },
   {
@@ -10151,14 +10151,14 @@
    "course": "market-research",
    "topic": "quantitative-overview",
    "source": "exam",
-   "q": "Predicted Y = 1 + 0.7 × X. Which value is the slope coefficient?",
+   "q": "A simple linear regression model is written as predicted Y = 1 + 0.7 × X. Which value is the slope coefficient?",
    "options": [
-    "1",
-    "0.7",
-    "1.7",
-    "0.3"
+    "0.7.",
+    "1.7.",
+    "The sample size.",
+    "1."
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "In Y = a + b·X the slope is b, the number multiplying X. Y rises by 0.7 for every 1-unit increase in X. The 1 is the intercept."
   },
   {
@@ -10226,14 +10226,14 @@
    "course": "market-research",
    "topic": "methodology-paradigms",
    "source": "exam",
-   "q": "\"Could you explain what you mean?\" What is this follow-up, called a probe?",
+   "q": "During an interview, a researcher asks “Could you explain what you mean?” after a participant gives a brief answer. What is the purpose of this follow-up, sometimes called a probe?",
    "options": [
+    "A method for calculating a confidence interval.",
     "A follow-up question that explores an answer.",
-    "A closed question that can only be answered yes or no.",
-    "A leading question that suggests the answer the researcher expects.",
-    "A screening question that checks whether the participant qualifies."
+    "A participant’s identification number.",
+    "A rule requiring yes-or-no answers only."
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A probe invites the participant to say more about something they have already said, without steering the answer."
   },
   {
@@ -10241,14 +10241,14 @@
    "course": "market-research",
    "topic": "sampling",
    "source": "exam",
-   "q": "A researcher sets recruitment targets per age group and recruits available participants until each target is reached. Which technique is this?",
+   "q": "A researcher sets recruitment targets for different age groups and recruits available participants until each target is reached. Which sampling technique is being used?",
    "options": [
     "Stratified random sampling.",
-    "Simple random sampling.",
-    "Cluster sampling.",
-    "Quota sampling."
+    "Quota sampling.",
+    "Systematic sampling.",
+    "Simple random sampling."
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Setting a target for each group and filling it with whoever is available, rather than selecting at random, is quota sampling."
   },
   {
@@ -10271,12 +10271,12 @@
    "course": "market-research",
    "topic": "literature-review",
    "source": "exam",
-   "q": "How do in-text citations and a reference list differ?",
+   "q": "A student includes both in-text citations and a reference list in a report. How do these two elements differ in their function?",
    "options": [
-    "An in-text citation gives the full bibliographic details, while a reference only names the author in the text.",
+    "Citations are mandatory, whereas references are optional.",
     "An in-text citation identifies a source within the text, while a reference provides its full bibliographic details.",
-    "They are the same thing, because both give the full bibliographic details.",
-    "An in-text citation is required only for direct quotations, while a reference list is optional."
+    "A reference identifies a source in the text, while a citation provides full bibliographic details.",
+    "An in-text citation is used exclusively for direct quotations."
    ],
    "answer": 1,
    "explanation": "The in-text citation is the short pointer in the text, such as (Smith, 2020). The reference list at the end gives the full details of each source."
@@ -10286,14 +10286,14 @@
    "course": "market-research",
    "topic": "sampling",
    "source": "exam",
-   "q": "Customers leaving one Paris store are used to describe consumers across France. What is the main limitation?",
+   "q": "A company surveys customers leaving a single store in Paris and uses the results to describe consumers across France. What is the main sampling limitation?",
    "options": [
+    "Sampling at a physical store prevents collection of quantitative data.",
     "Customers from one store may differ from the national target population.",
-    "The sample is too large to analyze with standard statistics.",
-    "Customers leaving a store cannot give valid answers.",
-    "The sample size cannot be calculated for a single store."
+    "The sample size alone determines whether national conclusions are justified.",
+    "The same questionnaire ensures national representativeness regardless of recruitment."
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "People leaving one Paris store may differ from consumers across France, so the sample is not representative and the results cannot be generalized to the national population."
   },
   {
@@ -10346,15 +10346,390 @@
    "course": "market-research",
    "topic": "methodology-paradigms",
    "source": "exam",
-   "q": "Which approaches does mixed-methods research combine?",
+   "q": "A study uses interviews to understand customer experiences and numerical survey data to examine broader patterns. Which approaches does mixed-methods research combine?",
    "options": [
     "Qualitative and quantitative approaches.",
-    "Probability and non-probability sampling approaches.",
-    "Primary and secondary data sources.",
-    "Descriptive and causal research questions."
+    "Only two statistical tests.",
+    "Only secondary numerical datasets.",
+    "Two versions of the same chart."
    ],
    "answer": 0,
    "explanation": "Mixed-methods research combines qualitative methods (depth and meaning, such as interviews) with quantitative methods (numbers and patterns, such as surveys)."
+  },
+  {
+   "id": "quantitative-overview/exam-m87",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher wants to use an AI tool to analyse interview transcripts containing participant information. What should be checked before uploading the data?",
+   "options": [
+    "Disclose unnecessary participant details.",
+    "Assume removing names guarantees anonymity.",
+    "Follow consent and data-handling arrangements and minimize identifying details.",
+    "Upload all identifiable transcripts to any tool."
+   ],
+   "answer": 2,
+   "explanation": "Removing names alone does not guarantee anonymity. Data should be uploaded only in line with consent and data-protection requirements."
+  },
+  {
+   "id": "why-market-research/exam-m88",
+   "course": "market-research",
+   "topic": "why-market-research",
+   "source": "exam",
+   "q": "A very large study finds a statistically significant difference between two service options. What should a manager examine before treating this finding as a reason to change the service?",
+   "options": [
+    "The size of the estimated effect and its managerial value.",
+    "Whether the p-value is small enough to replace a cost assessment.",
+    "Whether statistical significance removes the need to examine the estimated change.",
+    "Whether the larger sample guarantees higher profits."
+   ],
+   "answer": 0,
+   "explanation": "With a very large sample, even tiny differences become significant, so the manager must check whether the effect is large enough to matter in practice and justify the cost."
+  },
+  {
+   "id": "measurement-validity/exam-m89",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "A researcher considers how random and systematic measurement errors affect a questionnaire. Which statement correctly describes their implications for reliability and validity?",
+   "options": [
+    "Systematic error affects reliability exclusively, whereas random error affects validity exclusively.",
+    "Both types of measurement error can be eliminated by increasing the sample size.",
+    "High reliability guarantees the absence of systematic error.",
+    "Systematic error threatens validity, whereas random error weakens reliability."
+   ],
+   "answer": 3,
+   "explanation": "Random error adds inconsistency (lower reliability), while systematic error biases results in a consistent direction (lower validity)."
+  },
+  {
+   "id": "measurement-validity/exam-m90",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "A researcher codes preferred brands as 1 = Nike, 2 = Adidas, and 3 = Puma. What do these numerical codes represent?",
+   "options": [
+    "Quantitative differences between brands.",
+    "Differences in brand preference intensity.",
+    "An ordinal ranking of brands.",
+    "Numerical labels identifying nominal categories."
+   ],
+   "answer": 3,
+   "explanation": "The numbers are just names for the brands, with no order or magnitude."
+  },
+  {
+   "id": "quantitative-overview/exam-m91",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher plans to compare average responses to two advertisements. Which situation involves independent groups rather than repeated measurements of the same people?",
+   "options": [
+    "The same person’s two interviews are compared.",
+    "The same participants rate an ad twice.",
+    "Each participant rates before and after.",
+    "Different participants are randomly assigned to two ads."
+   ],
+   "answer": 3,
+   "explanation": "Each person sees only one ad, so the groups are independent."
+  },
+  {
+   "id": "quantitative-overview/exam-m92",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A retailer randomly assigns customers to see one of two promotional message versions and then measures purchase intention. Which factor is manipulated?",
+   "options": [
+    "The target population’s true mean.",
+    "The bibliography.",
+    "The message version.",
+    "The observed purchase intention."
+   ],
+   "answer": 2,
+   "explanation": "The retailer controls which message each customer sees. Purchase intention is the measured outcome."
+  },
+  {
+   "id": "measurement-validity/exam-m93",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "A researcher decides which questionnaire items will represent the concept of brand trust. What does operationalization mean in this process?",
+   "options": [
+    "Choosing a sample after seeing results.",
+    "Writing conclusions before the study.",
+    "Changing every response into a name.",
+    "Turning a concept into observable indicators and measures."
+   ],
+   "answer": 3,
+   "explanation": "Operationalization turns an abstract concept such as brand trust into measurable questionnaire items."
+  },
+  {
+   "id": "quantitative-overview/exam-m94",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher must choose a statistical test for a comparison of two means. Which situation calls for a paired-samples t-test rather than an independent-samples t-test?",
+   "options": [
+    "Two unrelated groups each saw one advertisement.",
+    "Two countries are represented by different people.",
+    "Two competitors report yearly revenues.",
+    "The same customers rated a service before and after a change."
+   ],
+   "answer": 3,
+   "explanation": "Repeated measurements on the same people are dependent, which calls for a paired-samples t-test."
+  },
+  {
+   "id": "sampling/exam-m95",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "A company posts a survey link online and allows anyone who sees it to volunteer. Which limitation should the researcher consider when interpreting the results?",
+   "options": [
+    "Self-selection bias.",
+    "A fixed measurement of every consumer.",
+    "Automatic population coverage.",
+    "Guaranteed causal identification."
+   ],
+   "answer": 0,
+   "explanation": "Volunteers differ from people who do not respond, so the sample may not represent the population."
+  },
+  {
+   "id": "quantitative-overview/exam-m98",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A sample mean has a small standard error. Which conclusion is justified about the estimate, without assuming that the sample is representative or the effect significant?",
+   "options": [
+    "The sample is necessarily representative of the population.",
+    "Individual observations necessarily have low variability.",
+    "The results are necessarily statistically significant.",
+    "The estimate of the population mean has relatively high precision."
+   ],
+   "answer": 3,
+   "explanation": "A small standard error means the sample mean varies little from sample to sample. It says nothing about representativeness or significance."
+  },
+  {
+   "id": "quantitative-overview/exam-m99",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A simple regression coefficient has a 95% confidence interval from -0.34 to 0.04. Which statement correctly describes the values included in this interval?",
+   "options": [
+    "Only positive values.",
+    "No uncertainty about the sign.",
+    "Zero and both negative and small positive values.",
+    "Only negative values."
+   ],
+   "answer": 2,
+   "explanation": "The interval runs from -0.34 to 0.04, so it includes zero and the sign of the effect is uncertain."
+  },
+  {
+   "id": "sampling/exam-m101",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "A researcher wants to draw conclusions about a target population from a smaller group of respondents. What should a representative sample approximate?",
+   "options": [
+    "Only the largest competitor.",
+    "The characteristics of its target population.",
+    "The preferences of the researcher.",
+    "The results of every previous study."
+   ],
+   "answer": 1,
+   "explanation": "A representative sample should mirror the population it is drawn from."
+  },
+  {
+   "id": "questionnaire-design/exam-m102",
+   "course": "market-research",
+   "topic": "questionnaire-design",
+   "source": "exam",
+   "q": "Before distributing a questionnaire to the full sample, a researcher tests it with a small group. What is the main purpose of this pretest?",
+   "options": [
+    "Identify problems before full data collection.",
+    "Guarantee statistical significance.",
+    "Make sampling bias impossible.",
+    "Prove every respondent is honest."
+   ],
+   "answer": 0,
+   "explanation": "A pretest catches unclear wording, flawed items or technical issues so they can be fixed beforehand."
+  },
+  {
+   "id": "questionnaire-design/exam-m103",
+   "course": "market-research",
+   "topic": "questionnaire-design",
+   "source": "exam",
+   "q": "A questionnaire presents statements about a brand and asks respondents to indicate their agreement. What is the main purpose of this Likert-style response format?",
+   "options": [
+    "To collect open-ended responses.",
+    "To measure respondents’ level of agreement or disagreement with a statement.",
+    "To rank alternatives according to preference.",
+    "To measure perceptions using pairs of opposite adjectives."
+   ],
+   "answer": 1,
+   "explanation": "This is what a Likert scale does."
+  },
+  {
+   "id": "sampling/exam-m104",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "A research team offers eligible participants a small incentive for completing a survey. What is the main purpose of offering this incentive?",
+   "options": [
+    "To encourage participation and reduce non-response.",
+    "To guarantee a representative sample.",
+    "To influence participants’ answers.",
+    "To eliminate sampling errors."
+   ],
+   "answer": 0,
+   "explanation": "Incentives raise response rates, but they do not guarantee representativeness or eliminate sampling error."
+  },
+  {
+   "id": "quantitative-overview/exam-m105",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A confidence interval for a mean difference extends from a negative value to a positive value. What does this indicate about the uncertainty surrounding the estimated direction?",
+   "options": [
+    "The effect must be positive.",
+    "Both directions are compatible with the interval under the method.",
+    "The effect must be negative.",
+    "The data prove there is no effect."
+   ],
+   "answer": 1,
+   "explanation": "An interval spanning zero means the direction of the effect is uncertain. It does not prove there is no effect."
+  },
+  {
+   "id": "quantitative-overview/exam-m106",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher uses a sample mean to estimate a population mean and reports its standard error. What does a smaller standard error indicate?",
+   "options": [
+    "A more representative sample.",
+    "A smaller population mean.",
+    "A more precise estimate of the population mean.",
+    "Greater variability among individual observations."
+   ],
+   "answer": 2,
+   "explanation": "A smaller standard error means the sample mean varies less from sample to sample, so it estimates the population mean more precisely. It does not guarantee representativeness."
+  },
+  {
+   "id": "questionnaire-design/exam-m107",
+   "course": "market-research",
+   "topic": "questionnaire-design",
+   "source": "exam",
+   "q": "A questionnaire offers satisfaction responses ranging from very dissatisfied to very satisfied. How should these ordered response categories be classified?",
+   "options": [
+    "Ratio measurements with a true zero.",
+    "Unordered brand labels.",
+    "Nominal without order.",
+    "Ordinal."
+   ],
+   "answer": 3,
+   "explanation": "The categories have a clear order, but the distances between them are not necessarily equal."
+  },
+  {
+   "id": "literature-review/exam-m108",
+   "course": "market-research",
+   "topic": "literature-review",
+   "source": "exam",
+   "q": "A student uses APA style consistently throughout a research report. What is the main purpose of following a standardized referencing style?",
+   "options": [
+    "To guarantee the scientific validity of research findings.",
+    "To eliminate the need for a literature review.",
+    "To ensure consistent referencing, acknowledge original authors and help readers locate sources.",
+    "To determine whether a publication is peer-reviewed."
+   ],
+   "answer": 2,
+   "explanation": "Referencing styles standardize citations, credit original authors and let readers find the sources."
+  },
+  {
+   "id": "quantitative-overview/exam-m109",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A linear regression model produces an R2 of .65. How should this value be interpreted?",
+   "options": [
+    "The independent variable causes 65% of the changes in the dependent variable.",
+    "The model accounts for 65% of the observed variation in the dependent variable.",
+    "The correlation coefficient is necessarily .65.",
+    "The model correctly predicts 65% of individual observations."
+   ],
+   "answer": 1,
+   "explanation": "R2 describes explained variance in the sample. It does not show causation, and it is not the share of correctly predicted observations."
+  },
+  {
+   "id": "questionnaire-design/exam-m110",
+   "course": "market-research",
+   "topic": "questionnaire-design",
+   "source": "exam",
+   "q": "A researcher compares interval and ratio levels of measurement. What additional property of a ratio scale makes statements such as “twice as much” meaningful?",
+   "options": [
+    "Only an interval scale allows observations to be ranked.",
+    "An interval scale has equal intervals, whereas a ratio scale does not.",
+    "Only a ratio scale allows differences between values to be calculated.",
+    "A ratio scale has a meaningful zero point, allowing meaningful comparisons of ratios."
+   ],
+   "answer": 3,
+   "explanation": "Both scales have equal intervals and allow differences. Only the ratio scale has a true zero, which makes ratios meaningful."
+  },
+  {
+   "id": "quantitative-overview/exam-m111",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher is deciding how to analyse and report the outcomes of a study. Which practice increases the risk of reporting a false-positive finding?",
+   "options": [
+    "Checking the research design.",
+    "Reporting all planned outcomes.",
+    "Repeatedly testing until a p-value falls below .05.",
+    "Specifying the analysis before examining results."
+   ],
+   "answer": 2,
+   "explanation": "This is p-hacking, which inflates the false-positive rate. Preregistration and full reporting reduce the risk."
+  },
+  {
+   "id": "literature-review/exam-m112",
+   "course": "market-research",
+   "topic": "literature-review",
+   "source": "exam",
+   "q": "A student collects journal articles while preparing a research proposal. How can Zotero help manage this part of the project?",
+   "options": [
+    "Organize sources and create references.",
+    "Prove an experiment is causal.",
+    "Transcribe every interview automatically.",
+    "Recruit a representative sample automatically."
+   ],
+   "answer": 0,
+   "explanation": "Zotero is a reference manager that organizes sources and generates citations and reference lists."
+  },
+  {
+   "id": "quantitative-overview/exam-m113",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "The same customers rate a service before and after a change. Assuming the test conditions are appropriate, which test compares their mean scores?",
+   "options": [
+    "Independent-samples t-test treating observations as unrelated.",
+    "A frequency count of codes.",
+    "A bibliography search.",
+    "Paired-samples t-test."
+   ],
+   "answer": 3,
+   "explanation": "The same people are measured twice, so the observations are related and a paired-samples t-test applies."
+  },
+  {
+   "id": "quantitative-overview/exam-m114",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher conducts a hypothesis test to investigate whether a new advertising campaign increases brand awareness. The result is not statistically significant. What can the researcher conclude?",
+   "options": [
+    "The campaign has no effect on brand awareness.",
+    "The campaign has a negative effect on brand awareness.",
+    "The alternative hypothesis has been proven false.",
+    "There is insufficient statistical evidence to reject the null hypothesis."
+   ],
+   "answer": 3,
+   "explanation": "A non-significant result does not prove the campaign has no effect. It only means the evidence is insufficient to reject the null."
   },
   {
    "id": "sport-industry-ecosystem/exam-fsm-o1",
