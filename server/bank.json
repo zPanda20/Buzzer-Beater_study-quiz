@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T17:21:54.965Z",
+ "generatedAt": "2026-12-10T18:55:54.086Z",
  "courses": [
   {
    "id": "accounting",
@@ -35,6 +35,12 @@
    "id": "techway",
    "title": "Techway",
    "short": "Techway",
+   "noExam": false
+  },
+  {
+   "id": "time-management",
+   "title": "Time Management & Collaborative Work",
+   "short": "Time Management",
    "noExam": false
   }
  ],
@@ -318,6 +324,21 @@
    "id": "mock-exam",
    "course": "techway",
    "title": "Mock exam and final exam preparation"
+  },
+  {
+   "id": "collaboration-communication",
+   "course": "time-management",
+   "title": "Collaboration, communication and talents"
+  },
+  {
+   "id": "behavioral-styles",
+   "course": "time-management",
+   "title": "Behavioral styles: the four colors"
+  },
+  {
+   "id": "motivational-levers",
+   "course": "time-management",
+   "title": "Motivational levers"
   }
  ],
  "questions": [
@@ -8197,6 +8218,576 @@
    "explanation": "Klarna said an over-focus on cost lowered quality, and it moved to ensure customers could always reach a human, which fits the Accelerator pattern and the idea of quality metrics."
   },
   {
+   "id": "collaboration-communication/q1",
+   "course": "time-management",
+   "topic": "collaboration-communication",
+   "source": "practice",
+   "q": "A team keeps hoping its members will help one another, but it only happens when people are in a good mood. Which approach matches the idea that collaboration is “part of the game”?",
+   "options": [
+    "Define concretely what collaboration looks like and treat it as part of the work",
+    "Wait until the team members become less selfish",
+    "Replace the team members who collaborate least",
+    "Tell everyone that collaboration is a moral duty"
+   ],
+   "answer": 0,
+   "explanation": "The idea is that collaboration is not a favor or a moral duty. It has to be defined very concretely and treated as part of the work, not left to individual goodwill."
+  },
+  {
+   "id": "collaboration-communication/q2",
+   "course": "time-management",
+   "topic": "collaboration-communication",
+   "source": "practice",
+   "q": "Which statement best describes communication in a team setting?",
+   "options": [
+    "A dynamic and complex process influenced by many subjective variables",
+    "A direct line that carries information from a sender to a receiver",
+    "A one-way transfer of facts that is complete once the message is sent",
+    "A skill that depends only on the clarity of the words used"
+   ],
+   "answer": 0,
+   "explanation": "Communication is not a simple exchange of information. It is dynamic, complex and shaped by subjective variables, with interconnected dynamics."
+  },
+  {
+   "id": "collaboration-communication/q3",
+   "course": "time-management",
+   "topic": "collaboration-communication",
+   "source": "practice",
+   "q": "A talented team keeps underperforming because players are tense and nobody is sure who calls what. Using “Performance = Potential − Interference”, what is the best description?",
+   "options": [
+    "Potential is high, but interference is lowering performance",
+    "Potential is low, so performance cannot change",
+    "Interference is a measure of talent",
+    "Performance is high because potential is high"
+   ],
+   "answer": 0,
+   "explanation": "Tension and unclear roles are interference. Performance falls below potential when interference is high, and rises when interference is removed."
+  },
+  {
+   "id": "collaboration-communication/q4",
+   "course": "time-management",
+   "topic": "collaboration-communication",
+   "source": "practice",
+   "q": "Which set of questions makes up the engagement rules a person answers before working with a group?",
+   "options": [
+    "What do I need to get the best from this, what can I offer, and what do I need from the others?",
+    "Who is the leader, who is the oldest, and who is the most experienced?",
+    "What is the deadline, what is the budget, and who signs it off?",
+    "What did I do last time, what went wrong, and who is to blame?"
+   ],
+   "answer": 0,
+   "explanation": "The three questions are about conditions for yourself, your own contribution, and what you need from the others."
+  },
+  {
+   "id": "collaboration-communication/q5",
+   "course": "time-management",
+   "topic": "collaboration-communication",
+   "source": "practice",
+   "q": "Which of these is NOT one of the things that make up a person’s communicative signature?",
+   "options": [
+    "The number of followers they have online",
+    "Core values",
+    "The culture they belong to",
+    "Social and professional roles taken on over time"
+   ],
+   "answer": 0,
+   "explanation": "The signature is built from individual personality, personal experience, core values, social and professional roles and culture."
+  },
+  {
+   "id": "collaboration-communication/q6",
+   "course": "time-management",
+   "topic": "collaboration-communication",
+   "source": "practice",
+   "q": "Which of these belongs to the inner game rather than the outer game?",
+   "options": [
+    "Emotional competences",
+    "Technical competences",
+    "Work experience",
+    "A specialized qualification"
+   ],
+   "answer": 0,
+   "explanation": "The outer game is competences: technical and cognitive skills, abilities and experience. The inner game is relational skills built on needs, values, emotions, beliefs and behaviors."
+  },
+  {
+   "id": "collaboration-communication/q7",
+   "course": "time-management",
+   "topic": "collaboration-communication",
+   "source": "practice",
+   "q": "Two colleagues watch the same presentation and describe the speaker very differently. Which idea best explains this?",
+   "options": [
+    "Each looks through lenses such as expectations, culture, past experiences and emotional state",
+    "One of them must have heard a different presentation",
+    "Presentations are always judged the same way by people who pay attention",
+    "The speaker’s communication style does not matter to the audience"
+   ],
+   "answer": 0,
+   "explanation": "Who we are shapes how we see others. Expectations, cultural background, biases, past experiences and emotional state act as lenses."
+  },
+  {
+   "id": "collaboration-communication/q8",
+   "course": "time-management",
+   "topic": "collaboration-communication",
+   "source": "practice",
+   "q": "Which of these is a fact rather than a judgment?",
+   "options": [
+    "He did not answer when two teammates asked him a question",
+    "He is arrogant",
+    "He does not respect the team",
+    "He is difficult to work with"
+   ],
+   "answer": 0,
+   "explanation": "A fact can be observed or checked. The other statements are interpretations that reflect the person making them."
+  },
+  {
+   "id": "collaboration-communication/q9",
+   "course": "time-management",
+   "topic": "collaboration-communication",
+   "source": "practice",
+   "q": "In the study of collaborative work, what is a talent?",
+   "options": [
+    "An aptitude, a predisposition, something I am good at",
+    "A job title that describes what I do",
+    "A qualification gained by passing an exam",
+    "A skill I can only use in a sport"
+   ],
+   "answer": 0,
+   "explanation": "A talent is an aptitude, a predisposition or a gift, something you are good at. It can be personal, interpersonal, academic, sporting or artistic."
+  },
+  {
+   "id": "collaboration-communication/q10",
+   "course": "time-management",
+   "topic": "collaboration-communication",
+   "source": "practice",
+   "q": "Why are students asked to introduce themselves through their talents?",
+   "options": [
+    "People usually say what they do, not who they are, and talents show who they are",
+    "Talents are easier to measure than skills",
+    "It lets the instructor rank the students",
+    "It avoids having to listen to other people’s stories"
+   ],
+   "answer": 0,
+   "explanation": "We usually introduce ourselves by what we do. Talents show who we are and let us meet others through their uniqueness."
+  },
+  {
+   "id": "collaboration-communication/q11",
+   "course": "time-management",
+   "topic": "collaboration-communication",
+   "source": "practice",
+   "q": "Which of these is listed as an interpersonal talent?",
+   "options": [
+    "Listening",
+    "Skating",
+    "Painting",
+    "Mathematical thinking"
+   ],
+   "answer": 0,
+   "explanation": "Interpersonal talents include caring for others, leadership, listening, public speaking and teamwork. Skating is sporting, painting is artistic and mathematical thinking is academic."
+  },
+  {
+   "id": "collaboration-communication/q12",
+   "course": "time-management",
+   "topic": "collaboration-communication",
+   "source": "practice",
+   "q": "The setter assumed a middle blocker would make an important call, the middle blocker assumed the libero would, and nobody did. What does this show?",
+   "options": [
+    "Collaboration was left to goodwill instead of being defined as part of the work",
+    "The team lacked talented players",
+    "Communication is a straight line that failed at one point",
+    "The players did not try hard enough"
+   ],
+   "answer": 0,
+   "explanation": "Nobody owned the call. Defining concretely who does what is how collaboration becomes part of the game."
+  },
+  {
+   "id": "behavioral-styles/q1",
+   "course": "time-management",
+   "topic": "behavioral-styles",
+   "source": "practice",
+   "q": "Which statement best describes how collaborative work begins?",
+   "options": [
+    "With an accurate perception of oneself and of others",
+    "With a written contract between team members",
+    "With choosing a leader who decides for everyone",
+    "With finding the people who think the same way"
+   ],
+   "answer": 0,
+   "explanation": "Collaborative work begins with an accurate perception of yourself and of others: how you see yourself, how others see you, and who you are."
+  },
+  {
+   "id": "behavioral-styles/q2",
+   "course": "time-management",
+   "topic": "behavioral-styles",
+   "source": "practice",
+   "q": "Which pair correctly describes temperament and character?",
+   "options": [
+    "Temperament is innate. Character is acquired through education and life experience.",
+    "Temperament is acquired through life experience. Character is innate.",
+    "Both are learned entirely at work.",
+    "Both are fixed at birth and cannot be influenced by experience."
+   ],
+   "answer": 0,
+   "explanation": "Temperament is the natural, innate part of personality (described as genetic). Character comes from education and life experience (described as epigenetic)."
+  },
+  {
+   "id": "behavioral-styles/q3",
+   "course": "time-management",
+   "topic": "behavioral-styles",
+   "source": "practice",
+   "q": "Which two parameters decide a person’s behavioral style?",
+   "options": [
+    "Thought or feelings, and extroverted or introverted",
+    "Age and experience",
+    "Rank in the team and length of service",
+    "Fast or slow learner, and strong or weak memory"
+   ],
+   "answer": 0,
+   "explanation": "Style comes from how you decide (thought or feelings) and where your energy comes from (extroverted or introverted)."
+  },
+  {
+   "id": "behavioral-styles/q4",
+   "course": "time-management",
+   "topic": "behavioral-styles",
+   "source": "practice",
+   "q": "A person decides mostly with facts, data and procedures, and gets energy from action, speed and risk. Which style is this?",
+   "options": [
+    "Red",
+    "Yellow",
+    "Green",
+    "Blue"
+   ],
+   "answer": 0,
+   "explanation": "Thought plus extroverted is red, which Marston labeled Dominance."
+  },
+  {
+   "id": "behavioral-styles/q5",
+   "course": "time-management",
+   "topic": "behavioral-styles",
+   "source": "practice",
+   "q": "A person decides mostly by gut feeling and values, and gets energy from reflection, calm and silence. Which style is this?",
+   "options": [
+    "Green",
+    "Red",
+    "Yellow",
+    "Blue"
+   ],
+   "answer": 0,
+   "explanation": "Feelings plus introverted is green, which Marston labeled Submission."
+  },
+  {
+   "id": "behavioral-styles/q6",
+   "course": "time-management",
+   "topic": "behavioral-styles",
+   "source": "practice",
+   "q": "During a crisis meeting, one member suggests an unexpected idea: buy a start-up to relaunch production. Which style does this reaction most likely show?",
+   "options": [
+    "Yellow",
+    "Blue",
+    "Green",
+    "Red"
+   ],
+   "answer": 0,
+   "explanation": "Yellow combines feelings and extroverted energy, and is linked to innovating and managing change. In the exercise, buying the start-up is the yellow reaction."
+  },
+  {
+   "id": "behavioral-styles/q7",
+   "course": "time-management",
+   "topic": "behavioral-styles",
+   "source": "practice",
+   "q": "A manager studies the whole situation, sells only part of the company and calls several meetings to justify the decision with data. Which style is this?",
+   "options": [
+    "Blue",
+    "Red",
+    "Yellow",
+    "Green"
+   ],
+   "answer": 0,
+   "explanation": "Blue combines thought and introverted energy: planning, studying and organizing. In the exercise this is a blue reaction."
+  },
+  {
+   "id": "behavioral-styles/q8",
+   "course": "time-management",
+   "topic": "behavioral-styles",
+   "source": "practice",
+   "q": "Which typical problem is linked with each of the four colors, in the order red, yellow, green, blue?",
+   "options": [
+    "Impatient, incoherent, afraid of conflicts, rigid",
+    "Rigid, impatient, incoherent, afraid of conflicts",
+    "Afraid of conflicts, rigid, impatient, incoherent",
+    "Incoherent, afraid of conflicts, rigid, impatient"
+   ],
+   "answer": 0,
+   "explanation": "Red is impatient, yellow incoherent, green afraid of conflicts and blue rigid."
+  },
+  {
+   "id": "behavioral-styles/q9",
+   "course": "time-management",
+   "topic": "behavioral-styles",
+   "source": "practice",
+   "q": "Which managerial qualities are linked with the green style?",
+   "options": [
+    "Moderator, cooperator, coach",
+    "Pioneer, motivator, crisis manager",
+    "Communicator, innovator, change manager",
+    "Planner, strategic thinker, organizer"
+   ],
+   "answer": 0,
+   "explanation": "Green is moderator, cooperator and coach. Red is pioneer, motivator and crisis manager. Yellow is communicator, innovator and change manager. Blue is planner, strategic thinker and organizer."
+  },
+  {
+   "id": "behavioral-styles/q10",
+   "course": "time-management",
+   "topic": "behavioral-styles",
+   "source": "practice",
+   "q": "Which description fits an extroverted person?",
+   "options": [
+    "Gets energy from action, movement, speed, risk and change",
+    "Gets energy from reflection, calm and solitude",
+    "Prefers to keep private ideas and opinions to themselves",
+    "Needs time to think carefully before speaking"
+   ],
+   "answer": 0,
+   "explanation": "Extroverted energy comes from action, movement, speed, risk and change. The other options describe introverted tendencies."
+  },
+  {
+   "id": "behavioral-styles/q11",
+   "course": "time-management",
+   "topic": "behavioral-styles",
+   "source": "practice",
+   "q": "How do thought-oriented people tend to see their environment, and how do they build trust?",
+   "options": [
+    "As hostile, so they are formal and trust only after careful evaluation",
+    "As favorable, so they are informal and open",
+    "As irrelevant, so they ignore other people",
+    "As uncertain, so they ask everyone to decide for them"
+   ],
+   "answer": 0,
+   "explanation": "Thought types focus on task and processes, see the environment as hostile, and trust after careful evaluation. Feelings types see it as favorable, and are informal, open and trusting."
+  },
+  {
+   "id": "behavioral-styles/q12",
+   "course": "time-management",
+   "topic": "behavioral-styles",
+   "source": "practice",
+   "q": "In the colors version of Marston’s model, which label matches blue?",
+   "options": [
+    "Compliance",
+    "Dominance",
+    "Influence",
+    "Submission"
+   ],
+   "answer": 0,
+   "explanation": "The slide lines up red with Dominance, yellow with Influence, green with Submission and blue with Compliance."
+  },
+  {
+   "id": "behavioral-styles/q13",
+   "course": "time-management",
+   "topic": "behavioral-styles",
+   "source": "practice",
+   "q": "In the four-color model, which element and which humor match red?",
+   "options": [
+    "Fire and choleric",
+    "Air and sanguine",
+    "Water and phlegmatic",
+    "Earth and melancholic"
+   ],
+   "answer": 0,
+   "explanation": "Red is fire and choleric, yellow is air and sanguine, green is water and phlegmatic, blue is earth and melancholic."
+  },
+  {
+   "id": "behavioral-styles/q14",
+   "course": "time-management",
+   "topic": "behavioral-styles",
+   "source": "practice",
+   "q": "The head coach announces a plan without hearing the players’ views. Which typical problem does this show?",
+   "options": [
+    "Impatience, typical of red",
+    "Rigidity, typical of blue",
+    "Fear of conflicts, typical of green",
+    "Incoherence, typical of yellow"
+   ],
+   "answer": 0,
+   "explanation": "Red acts quickly and decides, so its typical problem is impatience. Blue is rigid, green avoids conflict and yellow can be incoherent."
+  },
+  {
+   "id": "motivational-levers/q1",
+   "course": "time-management",
+   "topic": "motivational-levers",
+   "source": "practice",
+   "q": "Which statement correctly describes the motivational levers worksheet?",
+   "options": [
+    "A self-reflection tool with no right or wrong answers, which is not a validated test",
+    "A validated test that gives a score for each lever",
+    "A selection test used to decide which students pass",
+    "A permanent description of your personality that cannot change"
+   ],
+   "answer": 0,
+   "explanation": "The worksheet is a self-reflection tool inspired by Spranger and later models. It is not a validated test, has no right or wrong answers and describes preferences today, which may change."
+  },
+  {
+   "id": "motivational-levers/q2",
+   "course": "time-management",
+   "topic": "motivational-levers",
+   "source": "practice",
+   "q": "A student says: “I struggle to commit to a task if I do not understand the point of it. I want to know why.” Which lever is this?",
+   "options": [
+    "Theoretical",
+    "Traditional",
+    "Aesthetic",
+    "Social"
+   ],
+   "answer": 0,
+   "explanation": "The theoretical lever is about understanding and improving oneself: knowing why, exploring in depth and learning."
+  },
+  {
+   "id": "motivational-levers/q3",
+   "course": "time-management",
+   "topic": "motivational-levers",
+   "source": "practice",
+   "q": "A player is most motivated by the club’s history, its rules, its rituals and the values handed down to her. Which lever is this?",
+   "options": [
+    "Traditional",
+    "Theoretical",
+    "Aesthetic",
+    "Social"
+   ],
+   "answer": 0,
+   "explanation": "The traditional lever is about belonging to something with a history, with rules, rituals and values handed down."
+  },
+  {
+   "id": "motivational-levers/q4",
+   "course": "time-management",
+   "topic": "motivational-levers",
+   "source": "practice",
+   "q": "Someone works best with balance, elegance and a fluid way of working, and needs room to express themselves. Which lever is this?",
+   "options": [
+    "Aesthetic",
+    "Traditional",
+    "Theoretical",
+    "Social"
+   ],
+   "answer": 0,
+   "explanation": "The aesthetic lever is about beauty and harmony: balance, elegance, a fluid way of working and room for self-expression."
+  },
+  {
+   "id": "motivational-levers/q5",
+   "course": "time-management",
+   "topic": "motivational-levers",
+   "source": "practice",
+   "q": "A student commits fully when the work will help classmates, teachers or supporters. Which lever is this?",
+   "options": [
+    "Social",
+    "Aesthetic",
+    "Theoretical",
+    "Traditional"
+   ],
+   "answer": 0,
+   "explanation": "The social lever is about being useful to others and the good that one’s work can do."
+  },
+  {
+   "id": "motivational-levers/q6",
+   "course": "time-management",
+   "topic": "motivational-levers",
+   "source": "practice",
+   "q": "Which of these lists contains the six motivational levers?",
+   "options": [
+    "Theoretical, traditional, aesthetic, social, individual, utilitarian",
+    "Theoretical, practical, emotional, social, political, religious",
+    "Red, yellow, green, blue, orange, purple",
+    "Technical, cognitive, relational, human, cultural, personal"
+   ],
+   "answer": 0,
+   "explanation": "The six levers given in class were theoretical, traditional, aesthetic, social, individual and utilitarian."
+  },
+  {
+   "id": "motivational-levers/q7",
+   "course": "time-management",
+   "topic": "motivational-levers",
+   "source": "practice",
+   "q": "In exercise 1, two descriptions seem equally true of you. What should you do?",
+   "options": [
+    "Choose an order anyway and note the doubt",
+    "Leave both out of the ranking",
+    "Give them the same rank",
+    "Ask a classmate which one fits you better"
+   ],
+   "answer": 0,
+   "explanation": "The worksheet asks you to rank all six from most to least like you. If two seem equal, choose an order anyway and note the doubt."
+  },
+  {
+   "id": "motivational-levers/q8",
+   "course": "time-management",
+   "topic": "motivational-levers",
+   "source": "practice",
+   "q": "A person worked on a project, did everything right, and still lost motivation. According to the logic of the levers exercise, what is the most useful question?",
+   "options": [
+    "Which of my levers was being ignored?",
+    "Why did I not try harder?",
+    "Which lever should I give up?",
+    "Who else is to blame for the project?"
+   ],
+   "answer": 0,
+   "explanation": "The exercise asks what was missing and which description was ignored. Motivation can fade when the situation does not take into account what matters to you."
+  },
+  {
+   "id": "motivational-levers/q9",
+   "course": "time-management",
+   "topic": "motivational-levers",
+   "source": "practice",
+   "q": "How does the list-of-values exercise work?",
+   "options": [
+    "Circle the 10 values that resonate most, then choose and order your top 3",
+    "Circle every value you have, then count them",
+    "Choose one value and defend it to the class",
+    "Rank all 200 values from first to last"
+   ],
+   "answer": 0,
+   "explanation": "You circle the 10 values that resonate most with you, then pick your top 3 in order."
+  },
+  {
+   "id": "motivational-levers/q10",
+   "course": "time-management",
+   "topic": "motivational-levers",
+   "source": "practice",
+   "q": "A coach gives one speech about fame to a team in which each player is driven by different levers. What principle does this break?",
+   "options": [
+    "Awareness of others: people are not necessarily moved by what moves you",
+    "Performance equals potential minus interference",
+    "Facts must be separated from judgments",
+    "A team must always have a single behavioral style"
+   ],
+   "answer": 0,
+   "explanation": "Different people are moved by different levers. Collaboration needs awareness of others, so one message built on one lever will miss most of the team."
+  },
+  {
+   "id": "motivational-levers/q11",
+   "course": "time-management",
+   "topic": "motivational-levers",
+   "source": "practice",
+   "q": "Which description matches a person whose strongest lever is being recognized and standing out?",
+   "options": [
+    "Values prestige and success, wants to be among the best, and finds it hard to go unnoticed",
+    "Feels at ease knowing the rules and rituals handed down",
+    "Is energized by learning why something works",
+    "Commits mainly for the benefit of classmates and supporters"
+   ],
+   "answer": 0,
+   "explanation": "Being recognized and standing out is about prestige, success and being among the best or one of a kind. It weighs on this person to go unnoticed."
+  },
+  {
+   "id": "motivational-levers/q12",
+   "course": "time-management",
+   "topic": "motivational-levers",
+   "source": "practice",
+   "q": "Which statement about Eduard Spranger is supported by the sources in this guide?",
+   "options": [
+    "He published a typology of six value orientations in 1914",
+    "He published the four-color behavioral model in 1928",
+    "He invented the list of values handout",
+    "He proved that levers cannot change over time"
+   ],
+   "answer": 0,
+   "explanation": "Spranger published Lebensformen in 1914, describing six value orientations. The four-color model is linked to Marston. The class worksheet is only inspired by Spranger."
+  },
+  {
    "id": "what-is-strategy/exam-w1",
    "course": "strategy",
    "topic": "what-is-strategy",
@@ -9809,9 +10400,9 @@
    "q": "Before a survey begins, participants need enough information to decide whether to take part. Which practice best supports informed participation?",
    "options": [
     "Explain the study and the data collected.",
-    "Disclose only the survey title, to avoid influencing the answers.",
-    "Withhold the study’s purpose until the survey is completed.",
-    "Tell participants which answers the researcher expects."
+    "Conceal every use of data without reason.",
+    "Share identifiable records freely.",
+    "Collect identifiers that the project does not need."
    ],
    "answer": 0,
    "explanation": "Informed participation means people know what the study is about and what data will be collected before they agree. Hiding the purpose or steering answers undermines both consent and data quality."
@@ -10166,12 +10757,12 @@
    "course": "market-research",
    "topic": "quantitative-overview",
    "source": "exam",
-   "q": "A linear regression produces R² = .36. What does this indicate?",
+   "q": "A linear regression fitted to a customer dataset produces R² = .36. What does this value indicate about the model’s fit to that dataset?",
    "options": [
     "The model explains 36% of observed outcome variation.",
-    "There is a 36% probability that the model is correct.",
-    "A one-unit increase in the predictor raises the outcome by 0.36.",
-    "The predictor causes 36% of the change in the outcome."
+    "36% of respondents purchased.",
+    "The model is correct with 36% probability.",
+    "The predictor causes a 36% increase."
    ],
    "answer": 0,
    "explanation": "R² is the proportion of variation in the outcome that the model explains. It says nothing about probability of being correct, the size of a slope, or causation."
@@ -10181,14 +10772,14 @@
    "course": "market-research",
    "topic": "quantitative-overview",
    "source": "exam",
-   "q": "Which example uses an appropriate dummy-variable coding scheme?",
+   "q": "A researcher wants to include a binary characteristic in a dataset using a dummy variable. Which example uses an appropriate coding scheme?",
    "options": [
-    "Customer age recorded in years.",
-    "Monthly spending recorded in euros.",
-    "Satisfaction rated on a scale from 1 to 7.",
-    "Subscription status coded as 0 = Non-subscriber and 1 = Subscriber."
+    "Number of purchases made during the last month.",
+    "Subscription status coded as 0 = Non-subscriber and 1 = Subscriber.",
+    "Customer satisfaction measured on a scale from 1 to 7.",
+    "Monthly expenditure measured in euros."
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "A dummy variable codes a two-category characteristic as 0 and 1. Age, spending and a rating scale are numerical variables, not binary codes."
   },
   {
@@ -10196,14 +10787,14 @@
    "course": "market-research",
    "topic": "measurement-validity",
    "source": "exam",
-   "q": "Which example is a manifest variable rather than a latent variable?",
+   "q": "A researcher distinguishes directly observed variables from concepts inferred through indicators. Which listed example is a manifest variable rather than a latent variable?",
    "options": [
-    "Brand attachment.",
-    "Engagement.",
+    "Customer engagement.",
     "Monthly income.",
-    "Perceived luxury."
+    "Perceived luxury.",
+    "Brand attachment."
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Monthly income can be observed and recorded directly, so it is manifest. Brand attachment, engagement and perceived luxury are concepts that can only be inferred through several indicators, so they are latent."
   },
   {
@@ -10256,12 +10847,12 @@
    "course": "market-research",
    "topic": "measurement-validity",
    "source": "exam",
-   "q": "Cronbach's alpha = .85 for a satisfaction scale. What can be concluded?",
+   "q": "A researcher obtains a Cronbach’s alpha of .85 for a scale designed to measure customer satisfaction. What can the researcher conclude?",
    "options": [
-    "The scale is valid because its internal consistency is high.",
-    "The scale shows poor internal consistency and should be revised.",
+    "The results are statistically significant.",
+    "The scale necessarily measures customer satisfaction accurately.",
     "The scale shows good internal consistency, but this alone does not establish validity.",
-    "The scale measures satisfaction in 85% of respondents."
+    "The sample is representative of the target population."
    ],
    "answer": 2,
    "explanation": "An alpha of .85 means the items agree with each other, which is good reliability. Reliability alone does not prove validity, because the items could consistently measure the wrong concept."
@@ -10316,14 +10907,14 @@
    "course": "market-research",
    "topic": "questionnaire-design",
    "source": "exam",
-   "q": "Which platform is designed to build an online questionnaire and manage survey flow?",
+   "q": "A researcher needs to build an online questionnaire, display response options and manage survey flow. Which listed platform is designed for this task?",
    "options": [
-    "Zotero.",
-    "Taguette.",
+    "A reference list.",
     "Qualtrics.",
-    "Jamovi."
+    "Zotero.",
+    "Taguette."
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Qualtrics is the online survey platform used to build questionnaires and manage survey flow. Zotero manages references, Taguette codes qualitative data and Jamovi runs statistics."
   },
   {
@@ -10331,14 +10922,14 @@
    "course": "market-research",
    "topic": "measurement-validity",
    "source": "exam",
-   "q": "Which property is assessed when evaluating reliability?",
+   "q": "A researcher evaluates the reliability of a questionnaire measure. Which measurement property is the researcher assessing?",
    "options": [
-    "Whether a measure covers the intended concept.",
+    "Whether a result is profitable.",
+    "Whether two variables are causal.",
     "Consistency of a measurement.",
-    "The representativeness of the sample.",
-    "The statistical significance of the result."
+    "Whether a sample contains all customers."
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "A reliable measure gives consistent, stable results, for example the same result when repeated."
   },
   {
@@ -10646,7 +11237,7 @@
    "course": "market-research",
    "topic": "quantitative-overview",
    "source": "exam",
-   "q": "A linear regression model produces an R2 of .65. How should this value be interpreted?",
+   "q": "A linear regression model produces an R² of .65. How should this value be interpreted?",
    "options": [
     "The independent variable causes 65% of the changes in the dependent variable.",
     "The model accounts for 65% of the observed variation in the dependent variable.",
@@ -10654,7 +11245,7 @@
     "The model correctly predicts 65% of individual observations."
    ],
    "answer": 1,
-   "explanation": "R2 describes explained variance in the sample. It does not show causation, and it is not the share of correctly predicted observations."
+   "explanation": "R² describes explained variance in the sample. It does not show causation, and it is not the share of correctly predicted observations."
   },
   {
    "id": "questionnaire-design/exam-m110",
@@ -10730,6 +11321,201 @@
    ],
    "answer": 3,
    "explanation": "A non-significant result does not prove the campaign has no effect. It only means the evidence is insufficient to reject the null."
+  },
+  {
+   "id": "research-question-proposal/exam-m115",
+   "course": "market-research",
+   "topic": "research-question-proposal",
+   "source": "exam",
+   "q": "A student needs a research question with a defined relationship, outcome and population. Which proposed question provides the clearest focus?",
+   "options": [
+    "Is perceived packaging sustainability associated with purchase intention among French shoppers?",
+    "How can every company always succeed everywhere?",
+    "Why is marketing important?",
+    "What is the best product for everyone?"
+   ],
+   "answer": 0,
+   "explanation": "Option a names a relationship (association), an outcome (purchase intention), and a population (French shoppers). The others are vague or unfocused."
+  },
+  {
+   "id": "quantitative-overview/exam-m116",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A dataset of customer spending contains a few exceptionally large values. What is an advantage of using the median rather than the mean to describe a typical value?",
+   "options": [
+    "It measures the dispersion of observations.",
+    "It takes the magnitude of every observation into account.",
+    "It is less sensitive to extreme values.",
+    "It identifies the most frequently observed value."
+   ],
+   "answer": 2,
+   "explanation": "A few very large values pull the mean upward but barely move the median, which depends only on the middle position. Dispersion is not measured by the median, and the most frequent value is the mode."
+  },
+  {
+   "id": "methodology-paradigms/exam-m117",
+   "course": "market-research",
+   "topic": "methodology-paradigms",
+   "source": "exam",
+   "q": "A research proposal describes both the procedures used and the reasoning behind the study design. What distinguishes a research method from methodology?",
+   "options": [
+    "A method is a population; methodology is a sample.",
+    "A method is a hypothesis; methodology is a result.",
+    "They both mean the study’s final answer.",
+    "A method is a practical procedure; methodology explains the overall rationale."
+   ],
+   "answer": 3,
+   "explanation": "Methods are the concrete techniques and procedures used. Methodology is the broader reasoning and justification behind the choice of those methods."
+  },
+  {
+   "id": "literature-review/exam-m118",
+   "course": "market-research",
+   "topic": "literature-review",
+   "source": "exam",
+   "q": "A researcher identifies several credible secondary data sources, but none directly addresses a critical aspect of the research question. What is the most appropriate next step?",
+   "options": [
+    "Increase the number of secondary sources regardless of their relevance.",
+    "Collect targeted primary data to address the remaining information gap.",
+    "Discard all secondary data and restart the research process.",
+    "Draw conclusions based exclusively on the available secondary data."
+   ],
+   "answer": 1,
+   "explanation": "When secondary data leave a gap, the sensible step is to collect targeted primary data for that gap while still using the relevant secondary data."
+  },
+  {
+   "id": "research-question-proposal/exam-m119",
+   "course": "market-research",
+   "topic": "research-question-proposal",
+   "source": "exam",
+   "q": "A student searches one academic database and finds no previous article on a topic. What conclusion is justified by this search result?",
+   "options": [
+    "A single unsuccessful search is sufficient to establish a research gap.",
+    "The search found no article there; other databases or search terms may be needed.",
+    "The topic has never been investigated.",
+    "The lack of results provides evidence for the proposed hypothesis."
+   ],
+   "answer": 1,
+   "explanation": "One search in one database cannot show that a topic is unstudied. Other databases, keywords, or sources may hold relevant work."
+  },
+  {
+   "id": "literature-review/exam-m120",
+   "course": "market-research",
+   "topic": "literature-review",
+   "source": "exam",
+   "q": "A literature review identifies studies that reach conflicting conclusions about the same relationship. What should the researcher examine before deciding how to interpret the disagreement?",
+   "options": [
+    "Resolve the disagreement by counting papers supporting each conclusion alone.",
+    "Compare the samples, settings, measures and methods used in the studies.",
+    "Exclude findings that contradict the proposed hypothesis.",
+    "Prefer the findings from the most recently published study without examining its design."
+   ],
+   "answer": 1,
+   "explanation": "Differences in samples, settings, measures, and methods often explain conflicting findings. Vote-counting, excluding contrary results, or favouring recency alone are poor practice."
+  },
+  {
+   "id": "research-question-proposal/exam-m121",
+   "course": "market-research",
+   "topic": "research-question-proposal",
+   "source": "exam",
+   "q": "A retailer wants to test whether offering free delivery changes purchase intention. Which design provides the strongest evidence of a causal effect among the options?",
+   "options": [
+    "Observe delivery and intention in a voluntary survey only.",
+    "Randomly assign comparable participants to offer conditions.",
+    "Interview one manager about their intuition.",
+    "Compare two unrelated markets without controls."
+   ],
+   "answer": 1,
+   "explanation": "Random assignment makes the groups comparable on average, so differences in intention can be attributed to the offer. The other designs are open to confounding and self-selection."
+  },
+  {
+   "id": "measurement-validity/exam-m122",
+   "course": "market-research",
+   "topic": "measurement-validity",
+   "source": "exam",
+   "q": "A study investigates brand trust, which cannot be observed directly in the same way as a purchase count. What is a construct in this context?",
+   "options": [
+    "A file format.",
+    "An abstract concept of interest.",
+    "A statistical software menu.",
+    "A completed spreadsheet row."
+   ],
+   "answer": 1,
+   "explanation": "A construct is a theoretical, abstract concept that cannot be observed directly and has to be measured indirectly through indicators."
+  },
+  {
+   "id": "sampling/exam-m123",
+   "course": "market-research",
+   "topic": "sampling",
+   "source": "exam",
+   "q": "A researcher builds a Qualtrics survey in which later questions depend on respondents’ earlier answers. What is the purpose of Skip Logic?",
+   "options": [
+    "To automatically remove incomplete responses from the dataset.",
+    "To require respondents to answer every question.",
+    "To randomly change the order of survey questions.",
+    "To allow respondents to skip specific questions based on their previous answers."
+   ],
+   "answer": 3,
+   "explanation": "Skip Logic routes respondents past questions that do not apply to them, depending on earlier answers."
+  },
+  {
+   "id": "quantitative-overview/exam-m124",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A statistical test leads a researcher to reject a null hypothesis. Under which circumstance would this decision be a Type I error?",
+   "options": [
+    "When a false null hypothesis is rejected.",
+    "When a true null hypothesis is not rejected.",
+    "When a true null hypothesis is rejected.",
+    "When a false null hypothesis is not rejected."
+   ],
+   "answer": 2,
+   "explanation": "A Type I error is a false positive: rejecting a null hypothesis that is actually true. Option d describes a Type II error."
+  },
+  {
+   "id": "methodology-paradigms/exam-m125",
+   "course": "market-research",
+   "topic": "methodology-paradigms",
+   "source": "exam",
+   "q": "Before collecting new information, a researcher looks for data that already exist. Which of the following is a source of secondary data?",
+   "options": [
+    "A survey designed and fielded for this project.",
+    "A new interview conducted for this project.",
+    "An existing national statistics dataset.",
+    "A new experiment conducted for this project."
+   ],
+   "answer": 2,
+   "explanation": "Secondary data were collected earlier by someone else, such as an existing national statistics dataset. The other options are primary data collected for this project."
+  },
+  {
+   "id": "quantitative-overview/exam-m126",
+   "course": "market-research",
+   "topic": "quantitative-overview",
+   "source": "exam",
+   "q": "A researcher has collected numerical survey responses and wants to run statistical analyses. Which listed software is appropriate for this task?",
+   "options": [
+    "jamovi.",
+    "Zotero.",
+    "An interview guide.",
+    "Taguette."
+   ],
+   "answer": 0,
+   "explanation": "jamovi is statistical software for analysing numerical data. Zotero manages references, an interview guide is not software, and Taguette is for qualitative coding."
+  },
+  {
+   "id": "why-market-research/exam-m127",
+   "course": "market-research",
+   "topic": "why-market-research",
+   "source": "exam",
+   "q": "Before analysing the data, a researcher sets the significance level at .05. The statistical test returns p = .03. What is the usual decision?",
+   "options": [
+    "Fail to reject the null at the .05 level.",
+    "Reject the null at the .05 level.",
+    "Conclude that the null hypothesis has been proven false with certainty.",
+    "Change the significance level to .03 and test again."
+   ],
+   "answer": 1,
+   "explanation": "The result of .03 is below the .05 level that was set before the analysis, so the usual decision is to reject the null. That makes the result statistically significant, but it does not prove the null is false with certainty."
   },
   {
    "id": "sport-industry-ecosystem/exam-fsm-o1",
